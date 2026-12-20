@@ -1,0 +1,4802 @@
+[
+  {
+    "type": "word",
+    "native_text": "வணக்கம்",
+    "pronunciation": {
+      "english": "vanakkam",
+      "hindi": "வணக்கம்"
+    },
+    "meaning": {
+      "english": "Hello / Greetings",
+      "hindi": "नमस्ते"
+    },
+    "id": "ta_b857c937e698a0f1318b75a3",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எப்படி இருக்கீங்க?",
+    "pronunciation": {
+      "english": "eppadi irukkinga?",
+      "hindi": "ఎప్పడి ఇరుక్కింగ?"
+    },
+    "meaning": {
+      "english": "How are you?",
+      "hindi": "आप कैसे हैं?"
+    },
+    "id": "ta_d7e0fe7ad10d94ca4eb1dd26",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நன்றி",
+    "pronunciation": {
+      "english": "nandri",
+      "hindi": "நன்றி"
+    },
+    "meaning": {
+      "english": "Thank you",
+      "hindi": "धन्यवाद"
+    },
+    "id": "ta_ede3b004fbdda89e05b0b311",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பரவாயில்லை",
+    "pronunciation": {
+      "english": "paravaillai",
+      "hindi": "பரவாயில்லை"
+    },
+    "meaning": {
+      "english": "You're welcome / No problem",
+      "hindi": "कोई बात नहीं / स्वागत है"
+    },
+    "id": "ta_d12fbac08313d3b745a8cf81",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மன்னிக்கவும்",
+    "pronunciation": {
+      "english": "mannikkavum",
+      "hindi": "மன்னிக்கவும்"
+    },
+    "meaning": {
+      "english": "Sorry / Excuse me",
+      "hindi": "क्षमा करें"
+    },
+    "id": "ta_f960f105ea462fbb1010727e",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களுக்கு எப்படி வாழ்த்துவது?",
+    "pronunciation": {
+      "english": "ungalukku eppadi vaazhthuvathu?",
+      "hindi": "उंगलुककु एपपदी वाळथुवथु?"
+    },
+    "meaning": {
+      "english": "How are you doing?",
+      "hindi": "आप कैसे हैं?"
+    },
+    "id": "ta_804ff0acd16194e3bbeb5c93",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சரி",
+    "pronunciation": {
+      "english": "sari",
+      "hindi": "सरी"
+    },
+    "meaning": {
+      "english": "Okay",
+      "hindi": "ठीक है"
+    },
+    "id": "ta_18dabe33a8b0afba9617e345",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "போயிட்டு வருகிறேன்",
+    "pronunciation": {
+      "english": "poyittu varugiren",
+      "hindi": "पोयिट्टु वरूगिरें"
+    },
+    "meaning": {
+      "english": "Goodbye (lit. I will go and come back)",
+      "hindi": "अलविदा (मैं जाकर आता हूँ)"
+    },
+    "id": "ta_6dbcd71a5ce35ce24d66b132",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "தயவுசெய்து",
+    "pronunciation": {
+      "english": "thayavuseydhu",
+      "hindi": "थयवुसेयुथु"
+    },
+    "meaning": {
+      "english": "Please",
+      "hindi": "कृपया"
+    },
+    "id": "ta_a6e69e64c9a08a142f83c56f",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வரவேற்கிறோம்",
+    "pronunciation": {
+      "english": "varaverkirom",
+      "hindi": "वरवेरकिरोम"
+    },
+    "meaning": {
+      "english": "Welcome",
+      "hindi": "स्वागत है"
+    },
+    "id": "ta_745715ed6548d87f09d23269",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஒன்று",
+    "pronunciation": {
+      "english": "ondru",
+      "hindi": "ओन्द्रु"
+    },
+    "meaning": {
+      "english": "one",
+      "hindi": "एक"
+    },
+    "id": "ta_958162d89e6f85f40b6bff05",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ரண்டு",
+    "pronunciation": {
+      "english": "randu",
+      "hindi": "रन्दु"
+    },
+    "meaning": {
+      "english": "two",
+      "hindi": "दो"
+    },
+    "id": "ta_f8ebba12cb7484f54e8dc08c",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மூன்று",
+    "pronunciation": {
+      "english": "moondru",
+      "hindi": "मून्द्रु"
+    },
+    "meaning": {
+      "english": "three",
+      "hindi": "तीन"
+    },
+    "id": "ta_052c25b366fb4eaedfa4f6f7",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எவ்வளவு விலை?",
+    "pronunciation": {
+      "english": "evlavu vilai?",
+      "hindi": "एवलावु विलाइ?"
+    },
+    "meaning": {
+      "english": "how much is the price?",
+      "hindi": "कीमत कितनी है?"
+    },
+    "id": "ta_df9ac4e00f2dea6f543085af",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "கொஞ்சம் போதும்",
+    "pronunciation": {
+      "english": "konjam podhum",
+      "hindi": "कोन्जम पोधुम"
+    },
+    "meaning": {
+      "english": "a little is enough",
+      "hindi": "थोड़ा काफी है"
+    },
+    "id": "ta_d541737a10c51d238c6bcf42",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நீர்",
+    "pronunciation": {
+      "english": "neer",
+      "hindi": "नीरी"
+    },
+    "meaning": {
+      "english": "water",
+      "hindi": "पानी"
+    },
+    "id": "ta_de47d57d6bc78cc89ed805bc",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சோறு",
+    "pronunciation": {
+      "english": "soru",
+      "hindi": "सोरु"
+    },
+    "meaning": {
+      "english": "rice",
+      "hindi": "चावल"
+    },
+    "id": "ta_e2096e3f995d795d6ca0a5d1",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "முன்னே பௌங்க",
+    "pronunciation": {
+      "english": "munne pounga",
+      "hindi": "मुन्ने पोउण्ग"
+    },
+    "meaning": {
+      "english": "go ahead",
+      "hindi": "आगे बढ़ें"
+    },
+    "id": "ta_65980a5743c9db919edac142",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "யார்",
+    "pronunciation": {
+      "english": "yaar",
+      "hindi": "यार्"
+    },
+    "meaning": {
+      "english": "who",
+      "hindi": "कौन"
+    },
+    "id": "ta_959b62ae1f78d03786077554",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "இங்கே",
+    "pronunciation": {
+      "english": "ingae",
+      "hindi": "इंगे"
+    },
+    "meaning": {
+      "english": "here",
+      "hindi": "यहां"
+    },
+    "id": "ta_289ff61890794897590e4211",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது என்ன?",
+    "pronunciation": {
+      "english": "Idhu enna?",
+      "hindi": "इधु एन्ना?"
+    },
+    "meaning": {
+      "english": "What is this?",
+      "hindi": "यह क्या है?"
+    },
+    "id": "ta_021b001e24c0c2ff02a5d10b",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "விலை என்ன?",
+    "pronunciation": {
+      "english": "Vilai enna?",
+      "hindi": "विलै एन्ना?"
+    },
+    "meaning": {
+      "english": "What is the price?",
+      "hindi": "कीमत क्या है?"
+    },
+    "id": "ta_8cf964a43c0d6a3a1d2568a7",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எங்கே போறீங்க?",
+    "pronunciation": {
+      "english": "Enge poringa?",
+      "hindi": "एंगे पोरिंगा?"
+    },
+    "meaning": {
+      "english": "Where are you going?",
+      "hindi": "आप कहाँ जा रहे हैं?"
+    },
+    "id": "ta_b4bff24adffced34e6e50e20",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நேரம் என்ன?",
+    "pronunciation": {
+      "english": "Neram enna?",
+      "hindi": "नेरम एन्ना?"
+    },
+    "meaning": {
+      "english": "What is the time?",
+      "hindi": "समय क्या है?"
+    },
+    "id": "ta_31453b15b7fdf061eccdeb42",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "புரிகிறதா?",
+    "pronunciation": {
+      "english": "Purigiradha?",
+      "hindi": "पुरिगिरधा?"
+    },
+    "meaning": {
+      "english": "Do you understand?",
+      "hindi": "क्या आपको समझ आया?"
+    },
+    "id": "ta_856554bcf8d4f9a62512802d",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என் பெயர் அருண்",
+    "pronunciation": {
+      "english": "En peyar arun",
+      "hindi": "एन पेयर अरुण"
+    },
+    "meaning": {
+      "english": "My name is Arun",
+      "hindi": "मेरा नाम अरुण है"
+    },
+    "id": "ta_0edecedb7f9279d62b838253",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்க பெயர் என்ன?",
+    "pronunciation": {
+      "english": "Unka peyar enna?",
+      "hindi": "उंगा पेयर एन्ना?"
+    },
+    "meaning": {
+      "english": "What is your name?",
+      "hindi": "आपका नाम क्या है?"
+    },
+    "id": "ta_f6851394a0991e7ad3ec824d",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் இந்தியாவைச் சேர்ந்தவன்",
+    "pronunciation": {
+      "english": "Naan indiyavaich serndhavan",
+      "hindi": "नान इंडियावैच सेर्ंधवन"
+    },
+    "meaning": {
+      "english": "I am from India",
+      "hindi": "मैं भारत से हूँ"
+    },
+    "id": "ta_dada4c3eee992bb1dd4bef67",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களைச் சந்தித்ததில் மகிழ்ச்சி",
+    "pronunciation": {
+      "english": "Unkalaiச் sandithathil makizhchi",
+      "hindi": "उंगलाई संदिथथिल मकिझ्ची"
+    },
+    "meaning": {
+      "english": "Nice to meet you",
+      "hindi": "आपसे मिलकर खुशी हुई"
+    },
+    "id": "ta_f561e425a3ddf4fb42c812af",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பேசலாம்",
+    "pronunciation": {
+      "english": "Pesalaam",
+      "hindi": "पेसलाम्"
+    },
+    "meaning": {
+      "english": "Let's talk",
+      "hindi": "चलो बात करते हैं"
+    },
+    "id": "ta_ba65249650618087068c83bc",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வலது பக்கம் திரும்புங்க",
+    "pronunciation": {
+      "english": "valadhu pakkam thirumbunga",
+      "hindi": "वलदु पक्कम तिरुबुंगा"
+    },
+    "meaning": {
+      "english": "Turn right",
+      "hindi": "दाएं मुड़िए"
+    },
+    "id": "ta_e1aa748689d43b8b40c1cfd0",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இடது பக்கம் திரும்புங்க",
+    "pronunciation": {
+      "english": "idadhu pakkam thirumbunga",
+      "hindi": "इददु पक्कम तिरुबुंगा"
+    },
+    "meaning": {
+      "english": "Turn left",
+      "hindi": "बाएं मुड़िए"
+    },
+    "id": "ta_1c6248de981c8a6fe9e9c160",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நேராகப் போங்க",
+    "pronunciation": {
+      "english": "neraaga ponga",
+      "hindi": "नेरागा पोंगा"
+    },
+    "meaning": {
+      "english": "Go straight",
+      "hindi": "सीधे जाइए"
+    },
+    "id": "ta_834a8588a440a585ebd4e9c5",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பேருந்து நிலையம் எங்கே இருக்கு?",
+    "pronunciation": {
+      "english": "perundhu nilaiyam enge irukku?",
+      "hindi": "पेरुन्दु निलयम एंगे इरुक्कु?"
+    },
+    "meaning": {
+      "english": "Where is the bus station?",
+      "hindi": "बस स्टैंड कहाँ है?"
+    },
+    "id": "ta_84132b5e890a2e0be3856f60",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ரயில் நிலையம் எங்கே இருக்கு?",
+    "pronunciation": {
+      "english": "rayil nilaiyam enge irukku?",
+      "hindi": "रयिल निलयम एंगे इरुक्कु?"
+    },
+    "meaning": {
+      "english": "Where is the railway station?",
+      "hindi": "रेलवे स्टेशन कहाँ है?"
+    },
+    "id": "ta_75b88776fdcf1bf64f1a5b5e",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "தண்ணீர்",
+    "pronunciation": {
+      "english": "thanneer",
+      "hindi": "थन्नीर्"
+    },
+    "meaning": {
+      "english": "water",
+      "hindi": "पानी"
+    },
+    "id": "ta_4ef40a8283c83afd104d6858",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சாப்பாடு",
+    "pronunciation": {
+      "english": "sappadu",
+      "hindi": "साप्पाडु"
+    },
+    "meaning": {
+      "english": "food",
+      "hindi": "खाना"
+    },
+    "id": "ta_3cf76dbeb5ef5817ea937da9",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "விலை அதிகம்",
+    "pronunciation": {
+      "english": "vilai athigam",
+      "hindi": "विलै अधिगम"
+    },
+    "meaning": {
+      "english": "expensive",
+      "hindi": "कीमत ज्यादा है"
+    },
+    "id": "ta_40f550e20aff52f7494a5f24",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பைய தாரும்",
+    "pronunciation": {
+      "english": "pai tharum",
+      "hindi": "पै तारुम्"
+    },
+    "meaning": {
+      "english": "give a bag",
+      "hindi": "थैली दीजिए"
+    },
+    "id": "ta_4a1d6bae99c6124d722ecad6",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பழங்கள்",
+    "pronunciation": {
+      "english": "pazhangal",
+      "hindi": "पझंगल"
+    },
+    "meaning": {
+      "english": "fruits",
+      "hindi": "फल"
+    },
+    "id": "ta_cce7573125141333440d4d48",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "வாடகை",
+    "pronunciation": {
+      "english": "Vaadakai",
+      "hindi": "वाड़कै"
+    },
+    "meaning": {
+      "english": "Rent",
+      "hindi": "किराया"
+    },
+    "id": "ta_73ddf90a714ca198b0d40e36",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "வீடு",
+    "pronunciation": {
+      "english": "Veedu",
+      "hindi": "वीडु"
+    },
+    "meaning": {
+      "english": "House",
+      "hindi": "घर"
+    },
+    "id": "ta_583c915a18f0316f87a27764",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சாவி",
+    "pronunciation": {
+      "english": "Saavi",
+      "hindi": "सावी"
+    },
+    "meaning": {
+      "english": "Key",
+      "hindi": "चाबी"
+    },
+    "id": "ta_38e91c5473d348487445363c",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வாடகை எவ்வளவு?",
+    "pronunciation": {
+      "english": "Vaadakai evvalavu?",
+      "hindi": "वाड़कै एव्वलवु?"
+    },
+    "meaning": {
+      "english": "How much is the rent?",
+      "hindi": "किराया कितना है?"
+    },
+    "id": "ta_e31beb8bf6e016f495ff8c99",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "தண்ணீர் வசதி இருக்கா?",
+    "pronunciation": {
+      "english": "Thanneer vasathi irukkaa?",
+      "hindi": "तண்ணीर वसति इरुक्का?"
+    },
+    "meaning": {
+      "english": "Is there water facility?",
+      "hindi": "क्या पानी की सुविधा है?"
+    },
+    "id": "ta_a41a1169442b66511a813ee4",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உதவி!",
+    "pronunciation": {
+      "english": "Udhavi!",
+      "hindi": "उदवि!"
+    },
+    "meaning": {
+      "english": "Help!",
+      "hindi": "मदद!"
+    },
+    "id": "ta_693f8e8bd6c5e9481a58f5c4",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "காவல்துறையை அழைக்கவும்!",
+    "pronunciation": {
+      "english": "Kavalthuraiyai azhaikkavum!",
+      "hindi": "कावलथुरैयाै अलािक्कवुम्!"
+    },
+    "meaning": {
+      "english": "Call the police!",
+      "hindi": "पुलिस को बुलाओ!"
+    },
+    "id": "ta_c5b4a93a53b6d4b8e4590bd9",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மருத்துவர் தேவை!",
+    "pronunciation": {
+      "english": "Maruthuvar thevai!",
+      "hindi": "मरुथुवर् तेवै!"
+    },
+    "meaning": {
+      "english": "Need a doctor!",
+      "hindi": "डॉक्टर की जरूरत है!"
+    },
+    "id": "ta_fd99564ca3f84c2e8d33c401",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நெருப்பு!",
+    "pronunciation": {
+      "english": "Neruppu!",
+      "hindi": "नेरुप्पु!"
+    },
+    "meaning": {
+      "english": "Fire!",
+      "hindi": "आग!"
+    },
+    "id": "ta_96aa61d8e3bb053e837620e3",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என்னை காப்பாற்றுங்கள்!",
+    "pronunciation": {
+      "english": "Ennai kaappattrungal!",
+      "hindi": "एन्नै काप्पट्रुङ्गल्!"
+    },
+    "meaning": {
+      "english": "Save me!",
+      "hindi": "मुझे बचाओ!"
+    },
+    "id": "ta_70fb1b313072a705f707dbdb",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சாப்பிடு",
+    "pronunciation": {
+      "english": "sappidu",
+      "hindi": "साप्पिडु"
+    },
+    "meaning": {
+      "english": "eat",
+      "hindi": "खाओ"
+    },
+    "id": "ta_f568f575cc8c02cc8f5fb7b6",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "குடி",
+    "pronunciation": {
+      "english": "kudi",
+      "hindi": "कुडि"
+    },
+    "meaning": {
+      "english": "drink",
+      "hindi": "पियो"
+    },
+    "id": "ta_e7abe8083e9d7b4579019a32",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நட",
+    "pronunciation": {
+      "english": "nada",
+      "hindi": "नड"
+    },
+    "meaning": {
+      "english": "walk",
+      "hindi": "चलो"
+    },
+    "id": "ta_2693ab9c1bbdeacbfe104a80",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பார்",
+    "pronunciation": {
+      "english": "paar",
+      "hindi": "पार"
+    },
+    "meaning": {
+      "english": "look / see",
+      "hindi": "देखो"
+    },
+    "id": "ta_56368e48b3169b92077ad96f",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "கேள்",
+    "pronunciation": {
+      "english": "kel",
+      "hindi": "केल"
+    },
+    "meaning": {
+      "english": "listen / hear",
+      "hindi": "सुनो"
+    },
+    "id": "ta_49a723453ba2e16b8f3b2186",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மீண்டும் சந்திப்போம்",
+    "pronunciation": {
+      "english": "meendum sandhippom",
+      "hindi": "मीन्डुम सान्दिप्पोम"
+    },
+    "meaning": {
+      "english": "See you again",
+      "hindi": "फिर मिलेंगे"
+    },
+    "id": "ta_5ec108d258e8bf7162c63cc6",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "கவலைப்படாதீங்க",
+    "pronunciation": {
+      "english": "kavalaippadainge",
+      "hindi": "कवलैप्पाडैंगे"
+    },
+    "meaning": {
+      "english": "Don't worry",
+      "hindi": "चिंता मत करो"
+    },
+    "id": "ta_15f66353c7ca6a8775a17e42",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நல்லது",
+    "pronunciation": {
+      "english": "nalladhu",
+      "hindi": "नल्लदु"
+    },
+    "meaning": {
+      "english": "Good / Very well",
+      "hindi": "अच्छा"
+    },
+    "id": "ta_05a783b34fbfc4041d2e394c",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "போய் வாருங்கள்",
+    "pronunciation": {
+      "english": "poyi vaarungal",
+      "hindi": "पोयी वारुंगल"
+    },
+    "meaning": {
+      "english": "Goodbye (to someone leaving)",
+      "hindi": "अलविदा"
+    },
+    "id": "ta_284430965c9ff3b3a38fb10b",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களுக்கு உதவட்டுமா?",
+    "pronunciation": {
+      "english": "ungalukku udhavattumaa?",
+      "hindi": "उंगलुक्कु उधवटुमा?"
+    },
+    "meaning": {
+      "english": "May I help you?",
+      "hindi": "क्या मैं आपकी मदद कर सकता हूँ?"
+    },
+    "id": "ta_becb27d9823f73f710e9af6e",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சரிங்க",
+    "pronunciation": {
+      "english": "saringa",
+      "hindi": "सारिंगा"
+    },
+    "meaning": {
+      "english": "Okay / Alright",
+      "hindi": "ठीक है"
+    },
+    "id": "ta_84256a12c9a1faa57e13ba6e",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மகிழ்ச்சி",
+    "pronunciation": {
+      "english": "magizhchi",
+      "hindi": "मಗಿழ்ச்சி"
+    },
+    "meaning": {
+      "english": "Joy / Pleased",
+      "hindi": "ख़ुशी"
+    },
+    "id": "ta_687b5c4fdfb8b1bd050f773d",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மிக நன்று",
+    "pronunciation": {
+      "english": "miga nandru",
+      "hindi": "मिगा नन्द्रु"
+    },
+    "meaning": {
+      "english": "Very good",
+      "hindi": "बहुत अच्छा"
+    },
+    "id": "ta_ede2c7bad09ba6ad293c6baa",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பரவாயில்லை விடுங்க",
+    "pronunciation": {
+      "english": "paravaillai vidunga",
+      "hindi": "परवैल्लै विडुंगा"
+    },
+    "meaning": {
+      "english": "Never mind / Leave it",
+      "hindi": "कोई बात नहीं, छोड़िए"
+    },
+    "id": "ta_ff521ceea79c8be49c4c0cf1",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "அப்படியா?",
+    "pronunciation": {
+      "english": "appadiya?",
+      "hindi": "अपडिया?"
+    },
+    "meaning": {
+      "english": "Is that so?",
+      "hindi": "ऐसा क्या?"
+    },
+    "id": "ta_38a5dcd3c71d9cb2f229538f",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "காலை வணக்கம்",
+    "pronunciation": {
+      "english": "Kaalai vanakkam",
+      "hindi": "कालै वनक्कम"
+    },
+    "meaning": {
+      "english": "Good morning",
+      "hindi": "सुप्रभात"
+    },
+    "id": "ta_d5b244eaa0f01c76f1693ae4",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மாலை வணக்கம்",
+    "pronunciation": {
+      "english": "Maalai vanakkam",
+      "hindi": "मालै वनक्कम"
+    },
+    "meaning": {
+      "english": "Good evening",
+      "hindi": "शुभ संध्या"
+    },
+    "id": "ta_f4405b9ba42b0b13f112ed6d",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "அப்புறம் பார்க்கலாம்",
+    "pronunciation": {
+      "english": "Appuram paarkalaam",
+      "hindi": "अप्पुरम पार्कलम"
+    },
+    "meaning": {
+      "english": "See you later",
+      "hindi": "फिर मिलते हैं"
+    },
+    "id": "ta_d100a8f7001730411d9c280b",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ரொம்ப நன்றி",
+    "pronunciation": {
+      "english": "Romba nandri",
+      "hindi": "रोम्बा नन्द्री"
+    },
+    "meaning": {
+      "english": "Thank you very much",
+      "hindi": "बहुत बहुत धन्यवाद"
+    },
+    "id": "ta_f7f1e1d32f61dbc2de58ccdf",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வணக்கம் ஐயா",
+    "pronunciation": {
+      "english": "vanakkam aiya",
+      "hindi": "வணக்கம் ஐயா"
+    },
+    "meaning": {
+      "english": "Hello sir",
+      "hindi": "नमस्ते सर"
+    },
+    "id": "ta_95b106f83155938665a00d60",
+    "language": "ta",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நான்கு",
+    "pronunciation": {
+      "english": "naanku",
+      "hindi": "नानकु"
+    },
+    "meaning": {
+      "english": "four",
+      "hindi": "चार"
+    },
+    "id": "ta_87d04524e56dbe6e15474771",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஐந்து",
+    "pronunciation": {
+      "english": "ainthu",
+      "hindi": "ऐंतु"
+    },
+    "meaning": {
+      "english": "five",
+      "hindi": "पाँच"
+    },
+    "id": "ta_aec0b5ff9d56275d7dd7c515",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஆறு",
+    "pronunciation": {
+      "english": "aaru",
+      "hindi": "आरु"
+    },
+    "meaning": {
+      "english": "six",
+      "hindi": "छह"
+    },
+    "id": "ta_505e0e7bb5ea070b986d5774",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஏழு",
+    "pronunciation": {
+      "english": "ezhu",
+      "hindi": "एझु"
+    },
+    "meaning": {
+      "english": "seven",
+      "hindi": "सात"
+    },
+    "id": "ta_7a330dac3ecc09ca557c0096",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "எட்டு",
+    "pronunciation": {
+      "english": "ettu",
+      "hindi": "एट्टु"
+    },
+    "meaning": {
+      "english": "eight",
+      "hindi": "आठ"
+    },
+    "id": "ta_2e91ead4c74e310390a6c026",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஒன்பது",
+    "pronunciation": {
+      "english": "onpathu",
+      "hindi": "ओनबथु"
+    },
+    "meaning": {
+      "english": "nine",
+      "hindi": "नौ"
+    },
+    "id": "ta_245e601f2648911831cd9da1",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பத்து",
+    "pronunciation": {
+      "english": "paththu",
+      "hindi": "पथ्तु"
+    },
+    "meaning": {
+      "english": "ten",
+      "hindi": "दस"
+    },
+    "id": "ta_5e474bff31c924d66162de54",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நூறு",
+    "pronunciation": {
+      "english": "nooru",
+      "hindi": "नूरु"
+    },
+    "meaning": {
+      "english": "hundred",
+      "hindi": "सौ"
+    },
+    "id": "ta_141736b82b00b2f6dfffe040",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "கொஞ்சம்",
+    "pronunciation": {
+      "english": "konjam",
+      "hindi": "कोंजम"
+    },
+    "meaning": {
+      "english": "a little",
+      "hindi": "थोड़ा"
+    },
+    "id": "ta_09c5cc40c8ab28e6ce5a88a0",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நிறைய",
+    "pronunciation": {
+      "english": "niraiya",
+      "hindi": "निरैया"
+    },
+    "meaning": {
+      "english": "a lot",
+      "hindi": "बहुत सारा"
+    },
+    "id": "ta_70fb34ca93dfb34376f9cf5b",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஆயிரம்",
+    "pronunciation": {
+      "english": "aayiram",
+      "hindi": "आयिरम्"
+    },
+    "meaning": {
+      "english": "thousand",
+      "hindi": "हजार"
+    },
+    "id": "ta_13ae0b1cc4006ae7c22a61df",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "அரை",
+    "pronunciation": {
+      "english": "arai",
+      "hindi": "अरै"
+    },
+    "meaning": {
+      "english": "half",
+      "hindi": "आधा"
+    },
+    "id": "ta_7d59a0e89ea49e180716bc0b",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "கால்",
+    "pronunciation": {
+      "english": "kaal",
+      "hindi": "काल्"
+    },
+    "meaning": {
+      "english": "quarter",
+      "hindi": "पौना"
+    },
+    "id": "ta_6121e00fb2d419ba918166c9",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "முக்கால்",
+    "pronunciation": {
+      "english": "mukaal",
+      "hindi": "मुक्काल्"
+    },
+    "meaning": {
+      "english": "three-quarters",
+      "hindi": "सौन"
+    },
+    "id": "ta_e397b3d7da58314f1efc5004",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இரண்டு கிலோ",
+    "pronunciation": {
+      "english": "irandu kilo",
+      "hindi": "इरन्दु किलो"
+    },
+    "meaning": {
+      "english": "two kilos",
+      "hindi": "दो किलो"
+    },
+    "id": "ta_b754d5c7cc2ccdf1d98945d3",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ஒரு லிட்டர்",
+    "pronunciation": {
+      "english": "oru litar",
+      "hindi": "ोरु लिटर्"
+    },
+    "meaning": {
+      "english": "one litre",
+      "hindi": "एक लीटर"
+    },
+    "id": "ta_af95d520b42126ce38630a6a",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பத்து ரூபாய்",
+    "pronunciation": {
+      "english": "pathu roopai",
+      "hindi": "पत्थु रूपाय्"
+    },
+    "meaning": {
+      "english": "ten rupees",
+      "hindi": "दस रुपये"
+    },
+    "id": "ta_58160096a37d44c0f8480b6a",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ஐந்து பேர்",
+    "pronunciation": {
+      "english": "ainthu per",
+      "hindi": "ऐन्थु पेर्"
+    },
+    "meaning": {
+      "english": "five people",
+      "hindi": "पाँच लोग"
+    },
+    "id": "ta_61ce25d4126e68089a56e540",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஒவ்வொன்று",
+    "pronunciation": {
+      "english": "ovvondru",
+      "hindi": "ओव्वोन्द्रु"
+    },
+    "meaning": {
+      "english": "each one",
+      "hindi": "प्रत्येक"
+    },
+    "id": "ta_a0c727e574618afafce7721a",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "அதிகம்",
+    "pronunciation": {
+      "english": "athigam",
+      "hindi": "अतिगम्"
+    },
+    "meaning": {
+      "english": "more / too much",
+      "hindi": "अधिक / बहुत"
+    },
+    "id": "ta_a736fc9ec72eb71af3db4c42",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "இரண்டு",
+    "pronunciation": {
+      "english": "irandu",
+      "hindi": "इरन्दु"
+    },
+    "meaning": {
+      "english": "two",
+      "hindi": "दो"
+    },
+    "id": "ta_9a8b17b7005dc0c97fac63df",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பாதி",
+    "pronunciation": {
+      "english": "paadhi",
+      "hindi": "पाधि"
+    },
+    "meaning": {
+      "english": "half",
+      "hindi": "आधा"
+    },
+    "id": "ta_6dc2e2cb3e6afbff80bb2b46",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ஒரு பங்கு",
+    "pronunciation": {
+      "english": "oru pangu",
+      "hindi": "ोरु पंगु"
+    },
+    "meaning": {
+      "english": "one share / one part",
+      "hindi": "एक हिस्सा"
+    },
+    "id": "ta_2d231f7ea3de6dc7a3a0bb19",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இரண்டு பங்கு",
+    "pronunciation": {
+      "english": "irandu pangu",
+      "hindi": "रंडु पंगु"
+    },
+    "meaning": {
+      "english": "two parts",
+      "hindi": "दो हिस्से"
+    },
+    "id": "ta_126a4a93003d2c886360f1fa",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மொத்தம்",
+    "pronunciation": {
+      "english": "motham",
+      "hindi": "मोत्तम"
+    },
+    "meaning": {
+      "english": "total",
+      "hindi": "कुल"
+    },
+    "id": "ta_89152d1bcad3d572ad57a621",
+    "language": "ta",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பால்",
+    "pronunciation": {
+      "english": "Paal",
+      "hindi": "पाल"
+    },
+    "meaning": {
+      "english": "Milk",
+      "hindi": "दूध"
+    },
+    "id": "ta_5bab471766d5b7a36e93c580",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "தேநீர்",
+    "pronunciation": {
+      "english": "Theneer",
+      "hindi": "थेनेर"
+    },
+    "meaning": {
+      "english": "Tea",
+      "hindi": "चाय"
+    },
+    "id": "ta_dd4e9a187ba7040e9f377a92",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "காபி",
+    "pronunciation": {
+      "english": "Kaapi",
+      "hindi": "कापी"
+    },
+    "meaning": {
+      "english": "Coffee",
+      "hindi": "कॉफ़ी"
+    },
+    "id": "ta_b661e6643dce0ff9da748e6a",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பழம்",
+    "pronunciation": {
+      "english": "Pazham",
+      "hindi": "पझम"
+    },
+    "meaning": {
+      "english": "Fruit",
+      "hindi": "फल"
+    },
+    "id": "ta_24d887283f360ed00c8626e2",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "காய்கறி",
+    "pronunciation": {
+      "english": "Kaaykari",
+      "hindi": "कायकरी"
+    },
+    "meaning": {
+      "english": "Vegetable",
+      "hindi": "सब्जी"
+    },
+    "id": "ta_216483d561aa6f4564ed7eeb",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உணவு மிகவும் சுவையாக இருக்கிறது",
+    "pronunciation": {
+      "english": "Unavu migavum suvaiyaaga irukkiradhu",
+      "hindi": "उनवु मिगावुम सुवैयाग इरुक्किरधु"
+    },
+    "meaning": {
+      "english": "The food is very tasty",
+      "hindi": "खाना बहुत स्वादिष्ट है"
+    },
+    "id": "ta_74ed8b659c42fa7c1880f37e",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு பசிக்கிறது",
+    "pronunciation": {
+      "english": "Enakku pasikkiradhu",
+      "hindi": "एनाक्कु पसिक्किरधु"
+    },
+    "meaning": {
+      "english": "I am hungry",
+      "hindi": "मुझे भूख लगी है"
+    },
+    "id": "ta_136fef43d3e1699269d20191",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு தாகமாக இருக்கிறது",
+    "pronunciation": {
+      "english": "Enakku thaagamaaga irukkiradhu",
+      "hindi": "एनाक्कु थागामागा इरुक्किरधु"
+    },
+    "meaning": {
+      "english": "I am thirsty",
+      "hindi": "मुझे प्यास लगी है"
+    },
+    "id": "ta_e47fbb33031eef395a45926f",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "கடை",
+    "pronunciation": {
+      "english": "Kadai",
+      "hindi": "कडई"
+    },
+    "meaning": {
+      "english": "Shop",
+      "hindi": "दुकान"
+    },
+    "id": "ta_6e9b3f422330c4c89e518650",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பணம்",
+    "pronunciation": {
+      "english": "Panam",
+      "hindi": "पणम"
+    },
+    "meaning": {
+      "english": "Money",
+      "hindi": "पैसा"
+    },
+    "id": "ta_ac6524ec3ff2eac0c835818f",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சுகம்",
+    "pronunciation": {
+      "english": "Sugam",
+      "hindi": "सुगम"
+    },
+    "meaning": {
+      "english": "Comfort / Well-being",
+      "hindi": "आराम / सुख"
+    },
+    "id": "ta_bfc42f626c0466a5e6a82955",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நாளை",
+    "pronunciation": {
+      "english": "Naalai",
+      "hindi": "नाळै"
+    },
+    "meaning": {
+      "english": "Tomorrow",
+      "hindi": "कल (आने वाला)"
+    },
+    "id": "ta_d7205ce003be550e185443de",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நேற்று",
+    "pronunciation": {
+      "english": "Netru",
+      "hindi": "नेत्रु"
+    },
+    "meaning": {
+      "english": "Yesterday",
+      "hindi": "कल (बीता हुआ)"
+    },
+    "id": "ta_26cb60eec77bc3dcd0f61797",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "இன்று",
+    "pronunciation": {
+      "english": "Indru",
+      "hindi": "इन्द्रु"
+    },
+    "meaning": {
+      "english": "Today",
+      "hindi": "आज"
+    },
+    "id": "ta_e45445af24de1b75bf7f3fd6",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பள்ளி",
+    "pronunciation": {
+      "english": "Palli",
+      "hindi": "पळ्ळी"
+    },
+    "meaning": {
+      "english": "School",
+      "hindi": "स्कूल / विद्यालय"
+    },
+    "id": "ta_7e261b2297cffd91e78c8328",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "வேலை",
+    "pronunciation": {
+      "english": "Velai",
+      "hindi": "वेलै"
+    },
+    "meaning": {
+      "english": "Work / Job",
+      "hindi": "काम"
+    },
+    "id": "ta_f7dfdfc7a45c943f7e8e9469",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உள்ளே வாருங்கள்",
+    "pronunciation": {
+      "english": "Ulla vaarungal",
+      "hindi": "उळ्ळे वारुंगल"
+    },
+    "meaning": {
+      "english": "Come inside",
+      "hindi": "अंदर आइए"
+    },
+    "id": "ta_0d2add734c2146ed3ff6db43",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வெளியே போங்கள்",
+    "pronunciation": {
+      "english": "VeliyE pOngal",
+      "hindi": "वेलिये पोंगल"
+    },
+    "meaning": {
+      "english": "Go outside",
+      "hindi": "बाहर जाइए"
+    },
+    "id": "ta_3657b2050dcec8e66567ad2b",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "தயவுசெய்து உட்காருங்கள்",
+    "pronunciation": {
+      "english": "Thayavu seidhu udkaarungal",
+      "hindi": "தயவுசெய்து உட்கारुंगल"
+    },
+    "meaning": {
+      "english": "Please sit down",
+      "hindi": "कृपया बैठिए"
+    },
+    "id": "ta_71f04f80fedba12974f58573",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "அப்பா",
+    "pronunciation": {
+      "english": "appa",
+      "hindi": "अप्पा"
+    },
+    "meaning": {
+      "english": "father",
+      "hindi": "पिता"
+    },
+    "id": "ta_69747a54fcd8e243367b7200",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "அம்மா",
+    "pronunciation": {
+      "english": "amma",
+      "hindi": "अम्मा"
+    },
+    "meaning": {
+      "english": "mother",
+      "hindi": "माता"
+    },
+    "id": "ta_15ce686a24214e290dd7c833",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மகன்",
+    "pronunciation": {
+      "english": "magan",
+      "hindi": "मगन"
+    },
+    "meaning": {
+      "english": "son",
+      "hindi": "बेटा"
+    },
+    "id": "ta_03b13fadd1e36d612640b126",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மகள்",
+    "pronunciation": {
+      "english": "magal",
+      "hindi": "मगल"
+    },
+    "meaning": {
+      "english": "daughter",
+      "hindi": "बेटी"
+    },
+    "id": "ta_f391d004084b0af2db2d29a9",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நண்பன்",
+    "pronunciation": {
+      "english": "nanban",
+      "hindi": "नणबन"
+    },
+    "meaning": {
+      "english": "friend",
+      "hindi": "मित्र"
+    },
+    "id": "ta_4e21a6621b906caf90eb99b4",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு புரியவில்லை",
+    "pronunciation": {
+      "english": "enakku puriyavillai",
+      "hindi": "एनक्कु पुरियविल्लै"
+    },
+    "meaning": {
+      "english": "I do not understand",
+      "hindi": "मुझे समझ नहीं आया"
+    },
+    "id": "ta_cf5b6799ce9e5839ba2da8c1",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "கொஞ்சம் பொறுங்கள்",
+    "pronunciation": {
+      "english": "konjam porungal",
+      "hindi": "कोन्जम पोरुंगल"
+    },
+    "meaning": {
+      "english": "wait a little",
+      "hindi": "थोड़ा रुको"
+    },
+    "id": "ta_6d1d01a01eb4a5afa0fee45c",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உள்ளே வா",
+    "pronunciation": {
+      "english": "ullae va",
+      "hindi": "उल्लै वा"
+    },
+    "meaning": {
+      "english": "come inside",
+      "hindi": "अंदर आओ"
+    },
+    "id": "ta_844676ae012863f0af285780",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வெளியே போ",
+    "pronunciation": {
+      "english": "veliyae po",
+      "hindi": "वेलियै पो"
+    },
+    "meaning": {
+      "english": "go outside",
+      "hindi": "बाहर जाओ"
+    },
+    "id": "ta_4c9a633bd6d24649dbc93d3a",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பேச வேண்டாம்",
+    "pronunciation": {
+      "english": "pesa vendam",
+      "hindi": "पेसा वेन्दम"
+    },
+    "meaning": {
+      "english": "do not talk",
+      "hindi": "बात मत करो"
+    },
+    "id": "ta_7be04bfe2e9d7b51c77c44f4",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சகோதரன்",
+    "pronunciation": {
+      "english": "Sagodharan",
+      "hindi": "सगोदरन"
+    },
+    "meaning": {
+      "english": "Brother",
+      "hindi": "भाई"
+    },
+    "id": "ta_72ae69b7a9823cd696efd974",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சகோதரி",
+    "pronunciation": {
+      "english": "Sagodhari",
+      "hindi": "सगोदरी"
+    },
+    "meaning": {
+      "english": "Sister",
+      "hindi": "बहन"
+    },
+    "id": "ta_d3847e415b87622d89279d03",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மருத்துவம்",
+    "pronunciation": {
+      "english": "Maruthuvam",
+      "hindi": "மருத்துவம்"
+    },
+    "meaning": {
+      "english": "Medicine",
+      "hindi": "दवा / चिकित्सा"
+    },
+    "id": "ta_0fc4a56215346ee7cd30712e",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மருத்துவமனை",
+    "pronunciation": {
+      "english": "Maruthuvamanai",
+      "hindi": "மருத்துவமனை"
+    },
+    "meaning": {
+      "english": "Hospital",
+      "hindi": "अस्पताल"
+    },
+    "id": "ta_cde138983ad7dacc65d25d7a",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பேருந்து",
+    "pronunciation": {
+      "english": "Perundhu",
+      "hindi": "पेरुन्दु"
+    },
+    "meaning": {
+      "english": "Bus",
+      "hindi": "बस"
+    },
+    "id": "ta_f166c6f457e7778d9a7bc26e",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ரயில்",
+    "pronunciation": {
+      "english": "Rail",
+      "hindi": "रेल"
+    },
+    "meaning": {
+      "english": "Train",
+      "hindi": "ट्रेन"
+    },
+    "id": "ta_88e1a39e92d0551adb975a5c",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு பிடிக்கவில்லை",
+    "pronunciation": {
+      "english": "Enakku pidikkavillai",
+      "hindi": "எனக்கு பிடிக்கவில்லை"
+    },
+    "meaning": {
+      "english": "I don't like it",
+      "hindi": "मुझे पसंद नहीं है"
+    },
+    "id": "ta_4f3c4c383299d7980820a8a1",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு பிடிக்கும்",
+    "pronunciation": {
+      "english": "Enakku pidikkum",
+      "hindi": "எனக்கு பிடிக்கும்"
+    },
+    "meaning": {
+      "english": "I like it",
+      "hindi": "मुझे पसंद है"
+    },
+    "id": "ta_a3fd0bddf0cd3c78e82ad1ce",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "புத்தகம்",
+    "pronunciation": {
+      "english": "Puthagam",
+      "hindi": "புத்தகம்"
+    },
+    "meaning": {
+      "english": "Book",
+      "hindi": "किताब"
+    },
+    "id": "ta_fe34bac79cb6faec9c0a2a04",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பேனா",
+    "pronunciation": {
+      "english": "Pena",
+      "hindi": "पेना"
+    },
+    "meaning": {
+      "english": "Pen",
+      "hindi": "कलम"
+    },
+    "id": "ta_ae4c11ac6293c3cc02b0df48",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சந்தை",
+    "pronunciation": {
+      "english": "sandhai",
+      "hindi": "सन्दै"
+    },
+    "meaning": {
+      "english": "market",
+      "hindi": "बाज़ार"
+    },
+    "id": "ta_ba180daf1967f115e463d909",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சுகாதாரம",
+    "pronunciation": {
+      "english": "sugatharam",
+      "hindi": "सुगाथारम"
+    },
+    "meaning": {
+      "english": "health / hygiene",
+      "hindi": "स्वास्थ्य"
+    },
+    "id": "ta_5a3b804f5db00960c4eaba55",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு வழி காட்டுங்கள்",
+    "pronunciation": {
+      "english": "enakku vazhi kaattungal",
+      "hindi": "enakku vazhi kaattungal"
+    },
+    "meaning": {
+      "english": "show me the way",
+      "hindi": "मुझे रास्ता दिखाओ"
+    },
+    "id": "ta_9a5ba4744d7dd7c6edda94af",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சமையல்",
+    "pronunciation": {
+      "english": "samayal",
+      "hindi": "समयल्"
+    },
+    "meaning": {
+      "english": "cooking",
+      "hindi": "खाना बनाना"
+    },
+    "id": "ta_bb75a6fa568c467c6ac51939",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பேசாமல் இருங்கள்",
+    "pronunciation": {
+      "english": "pesaamal irungal",
+      "hindi": "पेसामल् इरुङ्गल्"
+    },
+    "meaning": {
+      "english": "stay silent",
+      "hindi": "चुप रहिए"
+    },
+    "id": "ta_d7c5ce8e04104171bc41ddd9",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "விளையாட்டு",
+    "pronunciation": {
+      "english": "vilaiyaattu",
+      "hindi": "विलैयाट्टु"
+    },
+    "meaning": {
+      "english": "game / sport",
+      "hindi": "खेल"
+    },
+    "id": "ta_81176e42c393f8239bcb5670",
+    "language": "ta",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களுக்கு என்ன வேண்டும்?",
+    "pronunciation": {
+      "english": "ungalukku enna vendum?",
+      "hindi": "उंगलुककु एनना वेण्डुम?"
+    },
+    "meaning": {
+      "english": "What do you want?",
+      "hindi": "आपको क्या चाहिए?"
+    },
+    "id": "ta_16d65a7444b19a446b1bb882",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது எப்போது திறக்கும்?",
+    "pronunciation": {
+      "english": "ithu eppothu thirakkum?",
+      "hindi": "इधु एप्प्होथु थिरक्कुम्?"
+    },
+    "meaning": {
+      "english": "When does this open?",
+      "hindi": "यह कब खुलेगा?"
+    },
+    "id": "ta_962a1f6d768aeccaecbe584f",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது எப்போது மூடும்?",
+    "pronunciation": {
+      "english": "ithu eppothu moodum?",
+      "hindi": "इधु एप्प्होथु मूदुम्?"
+    },
+    "meaning": {
+      "english": "When does this close?",
+      "hindi": "यह कब बंद होगा?"
+    },
+    "id": "ta_9fba5df3957dcadfcdcc66ba",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் எப்படி அங்கு செல்வது?",
+    "pronunciation": {
+      "english": "nan eppadi angu selvathu?",
+      "hindi": "नान् एप्पडि अंगु सेल्वथु?"
+    },
+    "meaning": {
+      "english": "How do I get there?",
+      "hindi": "मैं वहाँ कैसे जाऊँ?"
+    },
+    "id": "ta_19d66868cfc8c2a0a98cfe2d",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நீங்கள் ஆங்கிலம் பேசுவீர்களா?",
+    "pronunciation": {
+      "english": "neengal angilam pesuveerkala?",
+      "hindi": "नींगल आंगिलम् पेसुवेर्काला?"
+    },
+    "meaning": {
+      "english": "Do you speak English?",
+      "hindi": "क्या आप अंग्रेजी बोलते हैं?"
+    },
+    "id": "ta_7d8866708e76c64e24a64ef2",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இங்கு அருகில் கழிப்பறை எங்கே உள்ளது?",
+    "pronunciation": {
+      "english": "ingu arugil kalipparai enge ullathu?",
+      "hindi": "इंगु अरुगिल कलिपराई एंगे उल्लाथु?"
+    },
+    "meaning": {
+      "english": "Where is the restroom nearby?",
+      "hindi": "आसपास शौचालय कहाँ है?"
+    },
+    "id": "ta_85bf3935648ff9c0c9ce1fbd",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் உங்களிடம் ஒரு கேள்வி கேட்கலாமா?",
+    "pronunciation": {
+      "english": "nan ungalidam oru kelvi ketkalama?",
+      "hindi": "नान् उंगलिदम् ओरु केल्वि केत्कलामा?"
+    },
+    "meaning": {
+      "english": "May I ask you a question?",
+      "hindi": "क्या मैं आपसे एक सवाल पूछ सकता हूँ?"
+    },
+    "id": "ta_04a04f947f52c6e92f0d6ca8",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இதன் பொருள் என்ன?",
+    "pronunciation": {
+      "english": "ithan porul enna?",
+      "hindi": "इथन् पोरुल एनना?"
+    },
+    "meaning": {
+      "english": "What does this mean?",
+      "hindi": "इसका क्या मतलब है?"
+    },
+    "id": "ta_6c48b783a75e34a165f0cd2b",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் தொலைந்துவிட்டேன், எனக்கு உதவ முடியுமா?",
+    "pronunciation": {
+      "english": "nan tholainthuvitten, enakku uthava mudiyuma?",
+      "hindi": "नान् थोlainथुविट्टेन्, एनक्कु उथव मुडियुमा?"
+    },
+    "meaning": {
+      "english": "I am lost, can you help me?",
+      "hindi": "मैं खो गया हूँ, क्या आप मेरी मदद कर सकते हैं?"
+    },
+    "id": "ta_cc36ea4629df2f421061619e",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது வேலை செய்கிறதா?",
+    "pronunciation": {
+      "english": "ithu velai seykiratha?",
+      "hindi": "इधु वेलाइ सेयकिराथा?"
+    },
+    "meaning": {
+      "english": "Does this work?",
+      "hindi": "क्या यह काम करता है?"
+    },
+    "id": "ta_08a64fc45f9dde50ac9e26bf",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது எவ்வளவு?",
+    "pronunciation": {
+      "english": "Idhu evvalavu?",
+      "hindi": "इधु एववलवु?"
+    },
+    "meaning": {
+      "english": "How much is this?",
+      "hindi": "यह कितना है?"
+    },
+    "id": "ta_ec1aecb168125b486ce52267",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நீங்கள் எங்கு செல்கிறீர்கள்?",
+    "pronunciation": {
+      "english": "Neengal engu selgireerkal?",
+      "hindi": "नींगल एंगु सेलगिरैर्गाल?"
+    },
+    "meaning": {
+      "english": "Where are you going?",
+      "hindi": "आप कहाँ जा रहे हैं?"
+    },
+    "id": "ta_96452c01fcf93f619464e008",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களுக்கு உதவி வேண்டுமா?",
+    "pronunciation": {
+      "english": "Ungalukku udhavi venduma?",
+      "hindi": "उंगलुकु उधवी वेन्दुमा?"
+    },
+    "meaning": {
+      "english": "Do you need help?",
+      "hindi": "क्या आपको मदद चाहिए?"
+    },
+    "id": "ta_d6371e2f93a2aaa3ec68ebb7",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களால் தமிழ் பேச முடியுமா?",
+    "pronunciation": {
+      "english": "Ummalal tamil pesa mudiyuma?",
+      "hindi": "उम्मालाल तमिल पेसा मुधियुमा?"
+    },
+    "meaning": {
+      "english": "Can you speak Tamil?",
+      "hindi": "क्या आप तमिल बोल सकते हैं?"
+    },
+    "id": "ta_ce9efcb83fe23ca8a802b176",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இதன் விலை என்ன?",
+    "pronunciation": {
+      "english": "Idhan vilai enna?",
+      "hindi": "इधान विलाई एन्ना?"
+    },
+    "meaning": {
+      "english": "What is the price of this?",
+      "hindi": "इसकी कीमत क्या है?"
+    },
+    "id": "ta_1bb674ea6a92e115db836dbf",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் உங்களை புரிந்து கொள்ளவில்லை",
+    "pronunciation": {
+      "english": "Naan ungalai purindhu kollavillai",
+      "hindi": "नान उंगलै पुरिन्थु कोल्लाविल्लई"
+    },
+    "meaning": {
+      "english": "I don't understand you",
+      "hindi": "मैं आपको समझ नहीं पाया"
+    },
+    "id": "ta_6c13534c11d7dd9f38e8a095",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்கள் பெயர் என்ன?",
+    "pronunciation": {
+      "english": "Ungal peyar enna?",
+      "hindi": "उंगल पेयार एन्ना?"
+    },
+    "meaning": {
+      "english": "What is your name?",
+      "hindi": "आपका नाम क्या है?"
+    },
+    "id": "ta_8577b815c9dcbce22ced5254",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நீங்கள் எப்படி இருக்கிறீர்கள்?",
+    "pronunciation": {
+      "english": "Neengal eppadi irukkireerkal?",
+      "hindi": "नींगल एपडी इरुक्किरेर्गाल?"
+    },
+    "meaning": {
+      "english": "How are you?",
+      "hindi": "आप कैसे हैं?"
+    },
+    "id": "ta_faf09c3435addebfdc7977cc",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இங்கு என்ன நடக்கிறது?",
+    "pronunciation": {
+      "english": "Ingu enna nadakkiradhu?",
+      "hindi": "इंगु एन्ना नदक्कीराथु?"
+    },
+    "meaning": {
+      "english": "What is happening here?",
+      "hindi": "यहाँ क्या हो रहा है?"
+    },
+    "id": "ta_bd2fa93a54cb71d8a84f397a",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "அடுத்த பேருந்து எப்போது வரும்?",
+    "pronunciation": {
+      "english": "Adutha perundhu eppodhu varum?",
+      "hindi": "अदुथा पेरुन्थु एप्पोथु वरूम?"
+    },
+    "meaning": {
+      "english": "When will the next bus come?",
+      "hindi": "अगली बस कब आएगी?"
+    },
+    "id": "ta_2791c5a97fffb738e008331d",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் தொலைந்துவிட்டேன்",
+    "pronunciation": {
+      "english": "Naan tholainthuvitten",
+      "hindi": "नान थोलेन्थुविट्टेन्"
+    },
+    "meaning": {
+      "english": "I am lost",
+      "hindi": "मैं खो गया हूँ"
+    },
+    "id": "ta_3896f7713197b3f295dd69b3",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களுக்கு என்ன உதவி வேண்டும்?",
+    "pronunciation": {
+      "english": "ungalukku enna udavi vendum?",
+      "hindi": "उंगलुककु एन्ना उथवि वेण्डुम?"
+    },
+    "meaning": {
+      "english": "What help do you need?",
+      "hindi": "आपको क्या मदद चाहिए?"
+    },
+    "id": "ta_5798fde31ecfbdc408713f87",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நீங்கள் எங்கே வசிக்கிறீர்கள்?",
+    "pronunciation": {
+      "english": "neengal enge vasikkireergal?",
+      "hindi": "नींगल एंगे वसिकीरेर्गल?"
+    },
+    "meaning": {
+      "english": "Where do you live?",
+      "hindi": "आप कहाँ रहते हैं?"
+    },
+    "id": "ta_904dbc9a77bb6140000f071b",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது யாருடைய புத்தகம்?",
+    "pronunciation": {
+      "english": "ithu yarudaiya puthagam?",
+      "hindi": "इथु यारुकैया पुथगम?"
+    },
+    "meaning": {
+      "english": "Whose book is this?",
+      "hindi": "यह किसकी किताब है?"
+    },
+    "id": "ta_fe1130506a46d076fe5f3563",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நீங்கள் எப்போது வருவீர்கள்?",
+    "pronunciation": {
+      "english": "neengal eppothu varuveergal?",
+      "hindi": "नींगल एप्फोथु वरुवीर्गल?"
+    },
+    "meaning": {
+      "english": "When will you come?",
+      "hindi": "आप कब आएँगे?"
+    },
+    "id": "ta_f82fcf72944eead7e766324d",
+    "language": "ta",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் சென்னையில் வசிக்கிறேன்",
+    "pronunciation": {
+      "english": "Naan chennaiyil vasikkiren",
+      "hindi": "नान चेन्नईयिल वसिकिरेन"
+    },
+    "meaning": {
+      "english": "I live in Chennai",
+      "hindi": "मैं चेन्नई में रहता हूँ"
+    },
+    "id": "ta_2c095547f537ccdc6bd29de4",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் ஒரு மாணவன்",
+    "pronunciation": {
+      "english": "Naan oru maanavann",
+      "hindi": "नान ओरु मानवन्"
+    },
+    "meaning": {
+      "english": "I am a student",
+      "hindi": "मैं एक छात्र हूँ"
+    },
+    "id": "ta_092b266a4cc1c84c94a89e94",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என் வயது இருபது",
+    "pronunciation": {
+      "english": "En vayadhu irupadhu",
+      "hindi": "एन् वयधु इरुपधु"
+    },
+    "meaning": {
+      "english": "My age is twenty",
+      "hindi": "मेरी उम्र बीस है"
+    },
+    "id": "ta_b8ae17cdc74f2cb4846bebf0",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் வேலை செய்கிறேன்",
+    "pronunciation": {
+      "english": "Naan velai seykiren",
+      "hindi": "नान वेलाई सेयकिरेन"
+    },
+    "meaning": {
+      "english": "I am working",
+      "hindi": "मैं काम कर रहा हूँ"
+    },
+    "id": "ta_3b074f37b0ee9cb237695111",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களைச் சந்திப்பதில் பெருமை",
+    "pronunciation": {
+      "english": "Ungalai sandhippadhil perumai",
+      "hindi": "उङ्गलाई सन्दिक्पधिल् पेरुमै"
+    },
+    "meaning": {
+      "english": "Pleased to meet you",
+      "hindi": "आपसे मिलकर गर्व है"
+    },
+    "id": "ta_abc2e469fca9152589279ada",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "அவர் என் நண்பர்",
+    "pronunciation": {
+      "english": "Avar en nanbar",
+      "hindi": "अवर् एन् नन्बर्"
+    },
+    "meaning": {
+      "english": "He is my friend",
+      "hindi": "वह मेरा मित्र है"
+    },
+    "id": "ta_72e85c0477ad478be9a4ce9c",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் தமிழ் கற்கிறேன்",
+    "pronunciation": {
+      "english": "Naan thamizh karkiren",
+      "hindi": "नान तमिऴ् कर्खिरेन"
+    },
+    "meaning": {
+      "english": "I am learning Tamil",
+      "hindi": "मैं तमिल सीख रहा हूँ"
+    },
+    "id": "ta_2fe8ef05d277b6afb4ddad42",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என் ஊர் மதுரை",
+    "pronunciation": {
+      "english": "En oor madhurai",
+      "hindi": "एन् ऊर् मथुरै"
+    },
+    "meaning": {
+      "english": "My hometown is Madurai",
+      "hindi": "मेरा गृह नगर मदुरै है"
+    },
+    "id": "ta_ffa0058c6379bdbf883ee85f",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உங்களுக்கு என்ன பிடிக்கும்?",
+    "pronunciation": {
+      "english": "Ungalukku enna pidikkum?",
+      "hindi": "उङ्गलुकु एन्न पिडिक्कुम्?"
+    },
+    "meaning": {
+      "english": "What do you like?",
+      "hindi": "आपको क्या पसंद है?"
+    },
+    "id": "ta_eafef61bfa5d45a3e2406f3a",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு இசை பிடிக்கும்",
+    "pronunciation": {
+      "english": "Enakku isai pidikkum",
+      "hindi": "एनक्कु इसै पिडिक्कुम्"
+    },
+    "meaning": {
+      "english": "I like music",
+      "hindi": "मुझे संगीत पसंद है"
+    },
+    "id": "ta_f6445d0317864dbb8d4b13be",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் ஒரு மாணவி",
+    "pronunciation": {
+      "english": "Naan oru maanavi",
+      "hindi": "नान ओरु मानवी"
+    },
+    "meaning": {
+      "english": "I am a student (female)",
+      "hindi": "मैं एक छात्रा हूँ"
+    },
+    "id": "ta_12740c9e6af9dcc5b76e7ae3",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் டெல்லியில் வசிக்கிறேன்",
+    "pronunciation": {
+      "english": "Naan Delliyil vasikkiren",
+      "hindi": "नान डेलियिल वसिक्किरेन"
+    },
+    "meaning": {
+      "english": "I live in Delhi",
+      "hindi": "मैं दिल्ली में रहता/रहती हूँ"
+    },
+    "id": "ta_01069b4cc34290d0df2c7e88",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "அவர் என் தந்தை",
+    "pronunciation": {
+      "english": "Avar en thanthai",
+      "hindi": "अवर एन तंथई"
+    },
+    "meaning": {
+      "english": "He is my father",
+      "hindi": "वह मेरे पिता हैं"
+    },
+    "id": "ta_260de58be870876382137622",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "அவள் என் தாய்",
+    "pronunciation": {
+      "english": "Aval en thaay",
+      "hindi": "अवल एन थाय"
+    },
+    "meaning": {
+      "english": "She is my mother",
+      "hindi": "वह मेरी माँ हैं"
+    },
+    "id": "ta_9b7f31c7db99e2da31b8e584",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என் வயது இருபത്തിയைந்து",
+    "pronunciation": {
+      "english": "En vayathu irupathiyainthu",
+      "hindi": "एन वयथु इरुपतिऐनथु"
+    },
+    "meaning": {
+      "english": "I am twenty-five years old",
+      "hindi": "मेरी उम्र पच्चीस साल है"
+    },
+    "id": "ta_5c18a18cdf0756d421727ffd",
+    "language": "ta",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வழி சொல்ல முடியுமா?",
+    "pronunciation": {
+      "english": "vazhi solla mudiyuma?",
+      "hindi": "वझि सोल्ल मुडियुमा?"
+    },
+    "meaning": {
+      "english": "Can you show the way?",
+      "hindi": "क्या आप रास्ता बता सकते हैं?"
+    },
+    "id": "ta_52597c08028c7de7f6e28a49",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது எவ்வளவு தூரம்?",
+    "pronunciation": {
+      "english": "idhu evvalavu dhooram?",
+      "hindi": "इधु एവ്വलवु धूरम्?"
+    },
+    "meaning": {
+      "english": "How far is this?",
+      "hindi": "यह कितनी दूर है?"
+    },
+    "id": "ta_0ce4d09be7fc65b0d1e396a6",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் விமான நிலையத்திற்கு போக வேண்டும்",
+    "pronunciation": {
+      "english": "naan vimaanai nilaiyathirku poga vendum",
+      "hindi": "नान् विमानै निलियथिरकु पोग वेण्डुम्"
+    },
+    "meaning": {
+      "english": "I need to go to the airport",
+      "hindi": "मुझे हवाई अड्डे जाना है"
+    },
+    "id": "ta_704c16401ecd4f296f65401a",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "டிக்கெட் கவுன்டர் எங்கே இருக்கிறது?",
+    "pronunciation": {
+      "english": "ticket counter enge irukkiradhu?",
+      "hindi": "टिकट काउन्टर एंगे इरुक्किरधु?"
+    },
+    "meaning": {
+      "english": "Where is the ticket counter?",
+      "hindi": "टिकट काउंटर कहाँ है?"
+    },
+    "id": "ta_0095a039ace220446ad602b2",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இந்த வண்டி எங்கு செல்கிறது?",
+    "pronunciation": {
+      "english": "indha vandi engu selgiradhu?",
+      "hindi": "इंध वंडि एंगु सेल्किरधु?"
+    },
+    "meaning": {
+      "english": "Where does this vehicle go?",
+      "hindi": "यह गाड़ी कहाँ जाती है?"
+    },
+    "id": "ta_56dff1d7a11aa827980bf900",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பயணம்",
+    "pronunciation": {
+      "english": "payanam",
+      "hindi": "पयनम्"
+    },
+    "meaning": {
+      "english": "Travel / Journey",
+      "hindi": "यात्रा"
+    },
+    "id": "ta_6ce50bf1d8f922869b1ca297",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "வரைபடம்",
+    "pronunciation": {
+      "english": "varaipadam",
+      "hindi": "वरैपदम्"
+    },
+    "meaning": {
+      "english": "Map",
+      "hindi": "नक्शा"
+    },
+    "id": "ta_c5d6168698bf1ab39097129b",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "வாகனம்",
+    "pronunciation": {
+      "english": "vaaganam",
+      "hindi": "वागनम्"
+    },
+    "meaning": {
+      "english": "Vehicle",
+      "hindi": "वाहन"
+    },
+    "id": "ta_a74b170c4a8d5648559f0caa",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஹோட்டல்",
+    "pronunciation": {
+      "english": "hotel",
+      "hindi": "होटल"
+    },
+    "meaning": {
+      "english": "Hotel",
+      "hindi": "होटल"
+    },
+    "id": "ta_71c6758b60c0bcdcbb4a62c1",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மெதுவாக செல்லுங்கள்",
+    "pronunciation": {
+      "english": "medhuvaga sellungal",
+      "hindi": "मेधुवाग सेल्लुङ्गल्"
+    },
+    "meaning": {
+      "english": "Go slowly",
+      "hindi": "धीरे चलिए"
+    },
+    "id": "ta_c8b28b09be148ad5fa28d49c",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இடதுபுறம் செல்",
+    "pronunciation": {
+      "english": "idathu puram sel",
+      "hindi": "इदतु पुरम सेल"
+    },
+    "meaning": {
+      "english": "Go left",
+      "hindi": "बाएँ जाएँ"
+    },
+    "id": "ta_8c481374604127e168bd9a5e",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வலதுபுறம் செல்",
+    "pronunciation": {
+      "english": "valadhu puram sel",
+      "hindi": "वलदु पुरम सेल"
+    },
+    "meaning": {
+      "english": "Go right",
+      "hindi": "दाएँ जाएँ"
+    },
+    "id": "ta_2a36a704eb46634643a604f5",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நேராக போ",
+    "pronunciation": {
+      "english": "neraga po",
+      "hindi": "नेरागा पो"
+    },
+    "meaning": {
+      "english": "Go straight",
+      "hindi": "सीधे जाओ"
+    },
+    "id": "ta_37f20967b596c71c6ae6a801",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நிறுத்துங்கள்",
+    "pronunciation": {
+      "english": "nirthungal",
+      "hindi": "निर्तुंगल"
+    },
+    "meaning": {
+      "english": "Stop",
+      "hindi": "रुकिए"
+    },
+    "id": "ta_ef40c427e42badf29fbe8eeb",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "விமானம்",
+    "pronunciation": {
+      "english": "vimaanam",
+      "hindi": "विमानम"
+    },
+    "meaning": {
+      "english": "Aeroplane",
+      "hindi": "हवाई जहाज"
+    },
+    "id": "ta_e6cfecfed612cdf10e0533b5",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எங்கே போக வேண்டும்?",
+    "pronunciation": {
+      "english": "enge poga vendum",
+      "hindi": "एंगे पोग वेन्दुम"
+    },
+    "meaning": {
+      "english": "Where to go?",
+      "hindi": "कहाँ जाना है?"
+    },
+    "id": "ta_526d2f02281e14091322c352",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "டிக்கெட் கொடுங்கள்",
+    "pronunciation": {
+      "english": "ticket kodungal",
+      "hindi": "टिकट कोडुंगल"
+    },
+    "meaning": {
+      "english": "Give the ticket",
+      "hindi": "टिकट दीजिए"
+    },
+    "id": "ta_1adc3c4fd2e89644cbc72973",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் ஹோட்டலுக்கு போக வேண்டும்",
+    "pronunciation": {
+      "english": "Naan hotellukku poga vendum",
+      "hindi": "नान होटलुककु पोग वेण्डुम"
+    },
+    "meaning": {
+      "english": "I need to go to the hotel",
+      "hindi": "मुझे होटल जाना है"
+    },
+    "id": "ta_a6af3b4d89330c558ea93dd1",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இந்த பேருந்து எங்கு செல்லும்?",
+    "pronunciation": {
+      "english": "Intha perunthu engu sellum?",
+      "hindi": "इन्थ पेरुन्थु एंगु सेल्लुम?"
+    },
+    "meaning": {
+      "english": "Where does this bus go?",
+      "hindi": "यह बस कहाँ जाएगी?"
+    },
+    "id": "ta_5e7d4b9abd6a744632a49aa9",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "விமான நிலையம்",
+    "pronunciation": {
+      "english": "Vimana nilaiyam",
+      "hindi": "विमान निलियम"
+    },
+    "meaning": {
+      "english": "Airport",
+      "hindi": "हवाई अड्डा"
+    },
+    "id": "ta_84651f79c14fa8d8d5e249f0",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு ஒரு டிக்கெட் தாருங்கள்",
+    "pronunciation": {
+      "english": "Enakku oru ticket thaarungal",
+      "hindi": "एणक्कु ओरु टिकट थारुङ्गल्"
+    },
+    "meaning": {
+      "english": "Give me one ticket",
+      "hindi": "मुझे एक टिकट दीजिए"
+    },
+    "id": "ta_50e86928332227931e2e71ee",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பயண சீட்டு",
+    "pronunciation": {
+      "english": "Payana seettu",
+      "hindi": "पयन सीट्टु"
+    },
+    "meaning": {
+      "english": "Travel ticket",
+      "hindi": "यात्रा टिकट"
+    },
+    "id": "ta_9cd04d16bde378da2beca449",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "சீக்கிரம் வாருங்கள்",
+    "pronunciation": {
+      "english": "Seekiram vaarungal",
+      "hindi": "सीक्किरम् वारुङ्गल्"
+    },
+    "meaning": {
+      "english": "Come quickly",
+      "hindi": "जल्दी आइए"
+    },
+    "id": "ta_8359aa4bea8a43a08492e547",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சாலை",
+    "pronunciation": {
+      "english": "Saalai",
+      "hindi": "सालै"
+    },
+    "meaning": {
+      "english": "Road",
+      "hindi": "सड़क"
+    },
+    "id": "ta_59bb7e05597b2cf94c4cc207",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வண்டിയെ நிறுத்துங்கள்",
+    "pronunciation": {
+      "english": "Vandiyai niruthungal",
+      "hindi": "वण्डियै निरुथुङ्गल्"
+    },
+    "meaning": {
+      "english": "Stop the vehicle",
+      "hindi": "गाड़ी रोकिए"
+    },
+    "id": "ta_8a4e6ee28524ebdcaff80553",
+    "language": "ta",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "காய்கறிகள்",
+    "pronunciation": {
+      "english": "kaaykarikal",
+      "hindi": "कायकरिकल"
+    },
+    "meaning": {
+      "english": "vegetables",
+      "hindi": "सब्जियां"
+    },
+    "id": "ta_d0b850c9e28b55aa84edec65",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "அரிசி",
+    "pronunciation": {
+      "english": "arisi",
+      "hindi": "अरिसी"
+    },
+    "meaning": {
+      "english": "rice",
+      "hindi": "चावल"
+    },
+    "id": "ta_3dfaaf2f36ce69f6bd88161c",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "எண்ணெய்",
+    "pronunciation": {
+      "english": "ennai",
+      "hindi": "एण्णै"
+    },
+    "meaning": {
+      "english": "oil",
+      "hindi": "तेल"
+    },
+    "id": "ta_4fb8eeb2d4588eb9e7d0f5d6",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சர்க்கரை",
+    "pronunciation": {
+      "english": "sarkarai",
+      "hindi": "सरकारै"
+    },
+    "meaning": {
+      "english": "sugar",
+      "hindi": "चीनी"
+    },
+    "id": "ta_3393d71cc448ee48934782fc",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "உப்பு",
+    "pronunciation": {
+      "english": "uppu",
+      "hindi": "उप्पु"
+    },
+    "meaning": {
+      "english": "salt",
+      "hindi": "नमक"
+    },
+    "id": "ta_15d9cac37245b386a30ed66c",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "விலை குறைக்க முடியுமா?",
+    "pronunciation": {
+      "english": "vilai kuraikka mudiyumaa?",
+      "hindi": "विलै कुरैक्क मुदियुमा?"
+    },
+    "meaning": {
+      "english": "can you reduce the price?",
+      "hindi": "क्या आप कीमत कम कर सकते हैं?"
+    },
+    "id": "ta_f5b19451bdc54961bc6052cb",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "புதியதாக இருக்கிறதா?",
+    "pronunciation": {
+      "english": "puthiyathaaka irukkirathaa?",
+      "hindi": "पुथियथाक इरुक्किरथा?"
+    },
+    "meaning": {
+      "english": "is this fresh?",
+      "hindi": "क्या यह ताजा है?"
+    },
+    "id": "ta_35ba711b79e987d81c47e27f",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பில் கொடுங்கள்",
+    "pronunciation": {
+      "english": "bill kodungal",
+      "hindi": "बिल कोडुङ्गल"
+    },
+    "meaning": {
+      "english": "give the bill",
+      "hindi": "बिल दीजिए"
+    },
+    "id": "ta_cd4bad3f16f1cdece153d3ab",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது போதுமானது",
+    "pronunciation": {
+      "english": "ithu pothumanathu",
+      "hindi": "इथु पोथुमानथु"
+    },
+    "meaning": {
+      "english": "this is enough",
+      "hindi": "यह काफी है"
+    },
+    "id": "ta_b7d8f458145019c40d2b053c",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "காரமாக இருக்கக்கூடாது",
+    "pronunciation": {
+      "english": "kaaramaaka irukkakoodaathu",
+      "hindi": "कारमाक इरुक्कूदाथु"
+    },
+    "meaning": {
+      "english": "should not be spicy",
+      "hindi": "तिखा नहीं होना चाहिए"
+    },
+    "id": "ta_6f978deaba5ba0af5bc8b373",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "முட்டை",
+    "pronunciation": {
+      "english": "muttai",
+      "hindi": "मुट्टै"
+    },
+    "meaning": {
+      "english": "egg",
+      "hindi": "अंडा"
+    },
+    "id": "ta_04bdfb379400ea93e5f74a25",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மீன்",
+    "pronunciation": {
+      "english": "meen",
+      "hindi": "मीन"
+    },
+    "meaning": {
+      "english": "fish",
+      "hindi": "मछली"
+    },
+    "id": "ta_db16642f392978744dc531a8",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "இறைச்சி",
+    "pronunciation": {
+      "english": "iraichi",
+      "hindi": "इराइच्चि"
+    },
+    "meaning": {
+      "english": "meat",
+      "hindi": "मांस"
+    },
+    "id": "ta_710f1144283f79487abdaf37",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பருப்பு",
+    "pronunciation": {
+      "english": "paruppu",
+      "hindi": "परुप्पु"
+    },
+    "meaning": {
+      "english": "dal",
+      "hindi": "दाल"
+    },
+    "id": "ta_3173fa9e0d6340909349de85",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "புளி",
+    "pronunciation": {
+      "english": "puli",
+      "hindi": "पुलि"
+    },
+    "meaning": {
+      "english": "tamarind",
+      "hindi": "इमली"
+    },
+    "id": "ta_5bf5223cbeeb9cae654eef99",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பை தாருங்கள்",
+    "pronunciation": {
+      "english": "pai thaarungal",
+      "hindi": "पै थारुङ्गल"
+    },
+    "meaning": {
+      "english": "give a bag",
+      "hindi": "थैली दीजिए"
+    },
+    "id": "ta_f0732056b4229c7f0fa25edb",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "சில்லறை தாருங்கள்",
+    "pronunciation": {
+      "english": "sillarai thaarungal",
+      "hindi": "सिल्लराई थारुङ्गल"
+    },
+    "meaning": {
+      "english": "give change",
+      "hindi": "खुट्टे पैसे दीजिए"
+    },
+    "id": "ta_7906cb036958189a36555097",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பணத்தை கொடுங்கள்",
+    "pronunciation": {
+      "english": "panathai kodungal",
+      "hindi": "पणत्तै கொடுङ्गल"
+    },
+    "meaning": {
+      "english": "give the money",
+      "hindi": "पैसे दीजिए"
+    },
+    "id": "ta_e40c9dea4e2835b980974295",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இது நல்லா இருக்கா?",
+    "pronunciation": {
+      "english": "ithu nallaa irukkaa?",
+      "hindi": "इदु सल्ला इरुक्का?"
+    },
+    "meaning": {
+      "english": "is this good?",
+      "hindi": "क्या यह अच्छा है?"
+    },
+    "id": "ta_041a08f15727a142bb53b865",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "வேறு வேண்டும்",
+    "pronunciation": {
+      "english": "veru vendum",
+      "hindi": "वेरु वेणुम"
+    },
+    "meaning": {
+      "english": "want another one",
+      "hindi": "दूसरा चाहिए"
+    },
+    "id": "ta_3261605dcb7c1aa641dc735a",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ரோட்டுக்கடை",
+    "pronunciation": {
+      "english": "rottukadai",
+      "hindi": "रोट्टुकडै"
+    },
+    "meaning": {
+      "english": "street food stall",
+      "hindi": "स्ट्रीट फूड स्टॉल"
+    },
+    "id": "ta_97c29c88caf50de9fda8efd1",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "துருப்பிடிக்காத",
+    "pronunciation": {
+      "english": "thuruppidikkatha",
+      "hindi": "थुरुप्पिडिक्कथ"
+    },
+    "meaning": {
+      "english": "fresh",
+      "hindi": "ताज़ा"
+    },
+    "id": "ta_9d57a3a131adaef4446898b5",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "காய்கறிக்கடை",
+    "pronunciation": {
+      "english": "kayarikarkadai",
+      "hindi": "कायगड़िक्कडै"
+    },
+    "meaning": {
+      "english": "vegetable shop",
+      "hindi": "सब्जी की दुकान"
+    },
+    "id": "ta_e6e9bc4e669e65f6e6623c41",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "சேமிப்பு பெட்டி",
+    "pronunciation": {
+      "english": "semippu petti",
+      "hindi": "सेमिppu पेटी"
+    },
+    "meaning": {
+      "english": "shopping bag",
+      "hindi": "शॉपिंग बैग"
+    },
+    "id": "ta_ceede0b862d69c8200f33cb3",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "கிராமத்து",
+    "pronunciation": {
+      "english": "kiramathu",
+      "hindi": "किरामथु"
+    },
+    "meaning": {
+      "english": "local",
+      "hindi": "स्थानीय"
+    },
+    "id": "ta_c9eec55512d16e505290de78",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "கடைவீதி",
+    "pronunciation": {
+      "english": "kadaiveethi",
+      "hindi": "कडैवीथी"
+    },
+    "meaning": {
+      "english": "market street",
+      "hindi": "बाज़ार की गली"
+    },
+    "id": "ta_e6718e5a22a3373e08dc1485",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "விலைப்பட்டியல்",
+    "pronunciation": {
+      "english": "vilaippattiyal",
+      "hindi": "विलाईप्पट्टियल"
+    },
+    "meaning": {
+      "english": "price list",
+      "hindi": "मूल्य सूची"
+    },
+    "id": "ta_dde6b1341a8c9129276d2e03",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மளிகைக் கடை",
+    "pronunciation": {
+      "english": "maligaik kadai",
+      "hindi": "मलिकै कडै"
+    },
+    "meaning": {
+      "english": "grocery store",
+      "hindi": "किराना दुकान"
+    },
+    "id": "ta_c099ded2fef686a668e83741",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "தரம்",
+    "pronunciation": {
+      "english": "tharam",
+      "hindi": "थरम"
+    },
+    "meaning": {
+      "english": "quality",
+      "hindi": "गुणवत्ता"
+    },
+    "id": "ta_ab8390c6f0db9d33572d9859",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உணவு விடுதி",
+    "pronunciation": {
+      "english": "unavu viduthi",
+      "hindi": "उनवु विधुथी"
+    },
+    "meaning": {
+      "english": "restaurant",
+      "hindi": "रेस्तरां"
+    },
+    "id": "ta_2e5ebec29aa22466af7d1893",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மிளகாய்",
+    "pronunciation": {
+      "english": "milagai",
+      "hindi": "मिलगाई"
+    },
+    "meaning": {
+      "english": "chili",
+      "hindi": "मिर्च"
+    },
+    "id": "ta_d9f2b56096cf40b287c55d29",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "தயிர்",
+    "pronunciation": {
+      "english": "thayir",
+      "hindi": "थयिर"
+    },
+    "meaning": {
+      "english": "curd",
+      "hindi": "दही"
+    },
+    "id": "ta_441d2731e503a0a8127214db",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ரொட்டி",
+    "pronunciation": {
+      "english": "rotti",
+      "hindi": "रोट्टी"
+    },
+    "meaning": {
+      "english": "bread",
+      "hindi": "ब्रेड"
+    },
+    "id": "ta_16691ef152145a7e915e2468",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "காரமாக வேண்டாம்",
+    "pronunciation": {
+      "english": "karamaka vendam",
+      "hindi": "कारमाका वेंडम"
+    },
+    "meaning": {
+      "english": "do not make it spicy",
+      "hindi": "तीखा मत करना"
+    },
+    "id": "ta_d51ad51f2ec54bdc520a2a62",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "கார்டு மூலம் பணம் செலுத்தலாமா?",
+    "pronunciation": {
+      "english": "card moolam panam seluthalama?",
+      "hindi": "कार्ड मूलम पनम सेलुथलामा?"
+    },
+    "meaning": {
+      "english": "can I pay by card?",
+      "hindi": "क्या मैं कार्ड से भुगतान कर सकता हूँ?"
+    },
+    "id": "ta_7ce7b1dca2758f4e4d82ad9c",
+    "language": "ta",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மின்சாரம்",
+    "pronunciation": {
+      "english": "Minsaram",
+      "hindi": "मिनसारम"
+    },
+    "meaning": {
+      "english": "Electricity",
+      "hindi": "बिजली"
+    },
+    "id": "ta_a7947c1b5a7c902e4b9f8e95",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "பராமரிப்பு",
+    "pronunciation": {
+      "english": "Paramaripu",
+      "hindi": "परामरिपु"
+    },
+    "meaning": {
+      "english": "Maintenance",
+      "hindi": "रखरखाव"
+    },
+    "id": "ta_81f6dcdc3d975160a93c408a",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "முன்பணம்",
+    "pronunciation": {
+      "english": "Munpanam",
+      "hindi": "मुनपणम"
+    },
+    "meaning": {
+      "english": "Advance amount / Deposit",
+      "hindi": "अग्रिम राशि / डिपॉजिट"
+    },
+    "id": "ta_40b08f2c6e60e601996dac1a",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஒப்பந்தம்",
+    "pronunciation": {
+      "english": "Oppantham",
+      "hindi": "ओप्पन्थम"
+    },
+    "meaning": {
+      "english": "Agreement / Lease",
+      "hindi": "समझौता / अनुबंध"
+    },
+    "id": "ta_a29e3374f2083a93fb0e80a1",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "அறை",
+    "pronunciation": {
+      "english": "Arai",
+      "hindi": "अड़ाई"
+    },
+    "meaning": {
+      "english": "Room",
+      "hindi": "कमरा"
+    },
+    "id": "ta_3f8cf86b0ef141ce4897dac5",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மின்சாரக் கட்டணம் எவ்வளவு?",
+    "pronunciation": {
+      "english": "Minsarak kattanam evalavu?",
+      "hindi": "मिनसारक कट्टनम इवलवु?"
+    },
+    "meaning": {
+      "english": "How much is the electricity bill?",
+      "hindi": "बिजली का बिल कितना है?"
+    },
+    "id": "ta_53b7d4584a3f79988c15706a",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "முன்பணம் எவ்வளவு தர வேண்டும்?",
+    "pronunciation": {
+      "english": "Munpanam evalavu thara vendum?",
+      "hindi": "मुनपणम इवलवु थरा वेंडुम?"
+    },
+    "meaning": {
+      "english": "How much advance should I pay?",
+      "hindi": "कितना एडवांस देना होगा?"
+    },
+    "id": "ta_921ebd87c538d4d9f527bf7d",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இந்த வீடு வாடகைக்கு இருக்கிறதா?",
+    "pronunciation": {
+      "english": "Intha veedu vaadakaikku irukkiratha?",
+      "hindi": "इन्था वीडु वाडकैक्कु इरुक्किराथा?"
+    },
+    "meaning": {
+      "english": "Is this house available for rent?",
+      "hindi": "क्या यह घर किराए के लिए उपलब्ध है?"
+    },
+    "id": "ta_9a072d3573e76864c8266c4d",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "குடிநீர் வசதி இருக்கிறதா?",
+    "pronunciation": {
+      "english": "Kudineer vasathi irukkiratha?",
+      "hindi": "कुदीनीर वसति इरुक्किराथा?"
+    },
+    "meaning": {
+      "english": "Is there drinking water facility?",
+      "hindi": "क्या पीने के पानी की सुविधा है?"
+    },
+    "id": "ta_5f856bf02dcf70a73910999b",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் நாளைக்கு வீட்டைப் பார்க்க வரட்டுமா?",
+    "pronunciation": {
+      "english": "Naan naalaikku veettaை paarkka varattuma?",
+      "hindi": "नान नालाईक्कु वीट्तै पार्कक वरटुमा?"
+    },
+    "meaning": {
+      "english": "Shall I come to see the house tomorrow?",
+      "hindi": "क्या मैं कल घर देखने आ सकता हूँ?"
+    },
+    "id": "ta_6ce80a96fea34e3a54061de5",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "அறை வாடகை எவ்வளவு?",
+    "pronunciation": {
+      "english": "Arai vaadakai evlavu?",
+      "hindi": "अड़ै वाडकै इवलवु?"
+    },
+    "meaning": {
+      "english": "How much is the room rent?",
+      "hindi": "कमरे का किराया कितना है?"
+    },
+    "id": "ta_6f6cf30d02c5a52b7845cff3",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "உடைமை",
+    "pronunciation": {
+      "english": "Udaimai",
+      "hindi": "उडैमई"
+    },
+    "meaning": {
+      "english": "Property / Belongings",
+      "hindi": "संपत्ति"
+    },
+    "id": "ta_0c995d41712bcc55ae77a10d",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மாத வாடகை எப்போது கொடுக்க வேண்டும்?",
+    "pronunciation": {
+      "english": "Maatha vaadakai eppodhu kodukka vendum?",
+      "hindi": "माथ वाडकै एप्पोधु कोडुक्का वेंडुम?"
+    },
+    "meaning": {
+      "english": "When should the monthly rent be paid?",
+      "hindi": "मासिक किराया कब देना चाहिए?"
+    },
+    "id": "ta_34c717e95d80dd283928e9f1",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "உரிமையாளர்",
+    "pronunciation": {
+      "english": "Urimaiyaalar",
+      "hindi": "उरिमैयालर"
+    },
+    "meaning": {
+      "english": "Landlord / Owner",
+      "hindi": "मकान मालिक"
+    },
+    "id": "ta_5328607f9dda0fcdc1458dc0",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "இந்த வீட்டில் பார்க்கிங் வசதி இருக்கா?",
+    "pronunciation": {
+      "english": "Intha veetil parking vasathi irukka?",
+      "hindi": "इंधा वीटिल पार्किंग वसथि इरुक्का?"
+    },
+    "meaning": {
+      "english": "Is there parking facility in this house?",
+      "hindi": "क्या इस घर में पार्किंग की सुविधा है?"
+    },
+    "id": "ta_93952f20f3457af932ce1b81",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "குடியிருப்பு",
+    "pronunciation": {
+      "english": "Kudiyiruppu",
+      "hindi": "कुडियिरुप्पु"
+    },
+    "meaning": {
+      "english": "Residence / Apartment",
+      "hindi": "निवास स्थान"
+    },
+    "id": "ta_6aef17dca77b9944d511960e",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "லிப்ட் வசதி இருக்கிறதா?",
+    "pronunciation": {
+      "english": "Lift vasathi irukkiratha?",
+      "hindi": "लिफ्ट वसथि इरुक्किरथा?"
+    },
+    "meaning": {
+      "english": "Is there a lift facility?",
+      "hindi": "क्या लिफ्ट की सुविधा है?"
+    },
+    "id": "ta_5756765f66ae61b7be3032cf",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "வாடகைதாரர்",
+    "pronunciation": {
+      "english": "Vaadakaithaarar",
+      "hindi": "वाडकैथारर"
+    },
+    "meaning": {
+      "english": "Tenant",
+      "hindi": "किरायेदार"
+    },
+    "id": "ta_3ce51b6873578bbff71146c2",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் வீட்டை காலி செய்ய ஒரு மாதம் ஆகும்",
+    "pronunciation": {
+      "english": "Naan veettai kaali seyya oru maatham aagum",
+      "hindi": "नान वीट्टै कालि सेय्य ओरु माथम आगुम"
+    },
+    "meaning": {
+      "english": "It will take one month for me to vacate the house",
+      "hindi": "मुझे घर खाली करने में एक महीना लगेगा"
+    },
+    "id": "ta_28c2a008d82fe08fab50d54a",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "தாவரம்",
+    "pronunciation": {
+      "english": "Thavaram",
+      "hindi": "थावरम"
+    },
+    "meaning": {
+      "english": "Balcony / Terrace area context",
+      "hindi": "छज्जा"
+    },
+    "id": "ta_d0a91cc278ba22d26411c7aa",
+    "language": "ta",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஆபத்து",
+    "pronunciation": {
+      "english": "aabathu",
+      "hindi": "आबथु"
+    },
+    "meaning": {
+      "english": "danger",
+      "hindi": "खतरा"
+    },
+    "id": "ta_7b6f88ef33c19fd2091756bc",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "யாராவது உதவுங்கள்",
+    "pronunciation": {
+      "english": "yaaravathu udhavungal",
+      "hindi": "यारावथु उधवुंगल"
+    },
+    "meaning": {
+      "english": "someone help",
+      "hindi": "कोई मदद करो"
+    },
+    "id": "ta_df5c0cc598985ba776ed3e08",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "காவல்துறையை கூப்பிடுங்கள்",
+    "pronunciation": {
+      "english": "kaavalthuraiyai kooppadungal",
+      "hindi": "कावलथुरैयाई कूपडुंगल"
+    },
+    "meaning": {
+      "english": "call the police",
+      "hindi": "पुलिस को बुलाओ"
+    },
+    "id": "ta_03673274226e76230718139b",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ஆம்புலன்ஸ் அழைக்கவும்",
+    "pronunciation": {
+      "english": "ambulance azhaikkavum",
+      "hindi": "एम्बुलेंस अलाइकवुम"
+    },
+    "meaning": {
+      "english": "call an ambulance",
+      "hindi": "एम्बुलेंस बुलाएं"
+    },
+    "id": "ta_a53ee9ae6998b2e275772541",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு மூச்சு திணறுகிறது",
+    "pronunciation": {
+      "english": "enakku moochu thinarugirathu",
+      "hindi": "एनाक्कु मूचु थिनरुगिरथु"
+    },
+    "meaning": {
+      "english": "I am suffocating",
+      "hindi": "मुझे सांस लेने में तकलीफ हो रही है"
+    },
+    "id": "ta_1ef9aad829f777ed03d9e948",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் காயம் அடைந்துவிட்டேன்",
+    "pronunciation": {
+      "english": "naan kaayam adaindhuvitten",
+      "hindi": "नान कायाम अडैन्धुविट्टेन"
+    },
+    "meaning": {
+      "english": "I am injured",
+      "hindi": "मैं घायल हो गया हूँ"
+    },
+    "id": "ta_b34596db8ef209ce0cef9396",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு வழி தெரியவில்லை",
+    "pronunciation": {
+      "english": "enakku vazhi theriyavillai",
+      "hindi": "एनाक्कु वझि थेरियाविल्लै"
+    },
+    "meaning": {
+      "english": "I do not know the way",
+      "hindi": "मुझे रास्ता नहीं पता"
+    },
+    "id": "ta_5b5ad7a2b8e513d4c2ca64ee",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என் பை திருடப்பட்டுவிட்டது",
+    "pronunciation": {
+      "english": "en pai thirudappattuvittathu",
+      "hindi": "एन पाइ थिरुडप्पट्टुविट्टथु"
+    },
+    "meaning": {
+      "english": "my bag has been stolen",
+      "hindi": "मेरा बैग चोरी हो गया है"
+    },
+    "id": "ta_028e6791b38be5943f028c59",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "பேசாமல் நில்லுங்கள்",
+    "pronunciation": {
+      "english": "pesamal nillungal",
+      "hindi": "पेसामल निल्लुंगल"
+    },
+    "meaning": {
+      "english": "stop without talking",
+      "hindi": "चुपचाप खड़े रहो"
+    },
+    "id": "ta_cb1238424619e3f355863e3f",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என்னிடம் பணம் இல்லை",
+    "pronunciation": {
+      "english": "ennidam panam illai",
+      "hindi": "एन्निडम पनम इल्लै"
+    },
+    "meaning": {
+      "english": "I do not have money",
+      "hindi": "मेरे पास पैसे नहीं हैं"
+    },
+    "id": "ta_ecddb1d90be50e7fde9fa698",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என்னைத் தொடாதே",
+    "pronunciation": {
+      "english": "Ennai thodaadhe",
+      "hindi": "एन्नै थोडाधे"
+    },
+    "meaning": {
+      "english": "Do not touch me",
+      "hindi": "मुझे मत छुओ"
+    },
+    "id": "ta_49a1e00ac5ea01a6d7811a29",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "யாராவது உதவிக்கு வாருங்கள்",
+    "pronunciation": {
+      "english": "Yaaraadhu udhavikku vaarungal",
+      "hindi": "यारादु उधविककु वारुंगल"
+    },
+    "meaning": {
+      "english": "Someone come to help",
+      "hindi": "कोई मदद के लिए आइए"
+    },
+    "id": "ta_321541220c3b1ae0283286d3",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என் பாஸ்போர்ட் திருடப்பட்டுவிட்டது",
+    "pronunciation": {
+      "english": "En passport thirudappattuvittadhu",
+      "hindi": "एन पासपोर्ट थिरुडप्पट्टुविट्टदु"
+    },
+    "meaning": {
+      "english": "My passport has been stolen",
+      "hindi": "मेरा पासपोर्ट चोरी हो गया है"
+    },
+    "id": "ta_81814a32a288dee6819f1d65",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "என்னை விட்டுவிடுங்கள்",
+    "pronunciation": {
+      "english": "Ennai vittuvidungal",
+      "hindi": "एन्नै विट्टुவிடுங்கள்"
+    },
+    "meaning": {
+      "english": "Leave me alone",
+      "hindi": "मुझे अकेला छोड़ दो"
+    },
+    "id": "ta_b9be796b4ead43b0a636c843",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "எனக்கு மயக்கமாக இருக்கிறது",
+    "pronunciation": {
+      "english": "Enakku mayakkamaaga irukkiradhu",
+      "hindi": "எனக்கு மயக்கமாக இருக்கிறது"
+    },
+    "meaning": {
+      "english": "I feel dizzy",
+      "hindi": "मुझे चक्कर आ रहा है"
+    },
+    "id": "ta_72eb4024482f65223736ea7c",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "காவல் துறையினருக்கு தகவல் கொடுங்கள்",
+    "pronunciation": {
+      "english": "Kaaval thuraiyinarukku thagaval kodungal",
+      "hindi": "कावल थुरैयिनरुककु थगवल கொடுங்கள்"
+    },
+    "meaning": {
+      "english": "Inform the police",
+      "hindi": "पुलिस को सूचना दें"
+    },
+    "id": "ta_cebbd365b089bb004ee17055",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "உடனடியாக வாருங்கள்",
+    "pronunciation": {
+      "english": "Udanadiyaaga vaarungal",
+      "hindi": "உடனடியாக வாருங்கள்"
+    },
+    "meaning": {
+      "english": "Come immediately",
+      "hindi": "तुरंत आइए"
+    },
+    "id": "ta_45e084f2e1d327b19b015aff",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "நான் ஆபத்தில் இருக்கிறேன்",
+    "pronunciation": {
+      "english": "Naan aapathil irukkiren",
+      "hindi": "நான் ஆபத்தில் இருக்கிறேன்"
+    },
+    "meaning": {
+      "english": "I am in danger",
+      "hindi": "मैं खतरे में हूँ"
+    },
+    "id": "ta_5e94ae8141edc86c2d827b52",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "மருத்துவரை வரவழைக்கவும்",
+    "pronunciation": {
+      "english": "Maruthuvarai varavazhaikkavum",
+      "hindi": "மருத்துவரை வரவழைக்கவும்"
+    },
+    "meaning": {
+      "english": "Call a doctor",
+      "hindi": "एक डॉक्टर को बुलाओ"
+    },
+    "id": "ta_eb670774e5341812d76305cd",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "போலீஸைக் கூப்பிடுங்கள்",
+    "pronunciation": {
+      "english": "Police-aik koopidungal",
+      "hindi": "पुलिस-ऐक कूपिडुंगल"
+    },
+    "meaning": {
+      "english": "Call the police",
+      "hindi": "पुलिस को बुलाओ"
+    },
+    "id": "ta_13691c988f363f7903aa023b",
+    "language": "ta",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "படி",
+    "pronunciation": {
+      "english": "padi",
+      "hindi": "पड़ी"
+    },
+    "meaning": {
+      "english": "read",
+      "hindi": "पढ़ना"
+    },
+    "id": "ta_92ecac98932c433d30be362a",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "எழுது",
+    "pronunciation": {
+      "english": "eluthu",
+      "hindi": "एळुथु"
+    },
+    "meaning": {
+      "english": "write",
+      "hindi": "लिखना"
+    },
+    "id": "ta_49e6a1bc94ec86c4214c8699",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ஓடு",
+    "pronunciation": {
+      "english": "odu",
+      "hindi": "ओडु"
+    },
+    "meaning": {
+      "english": "run",
+      "hindi": "दौड़ना"
+    },
+    "id": "ta_c832cf7bad5f4e01e563ce13",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "உட்கார்",
+    "pronunciation": {
+      "english": "utkaar",
+      "hindi": "उत्कारों"
+    },
+    "meaning": {
+      "english": "sit",
+      "hindi": "बैठना"
+    },
+    "id": "ta_077cde7707d44de2299df4a3",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "எழுந்திரு",
+    "pronunciation": {
+      "english": "elunthiru",
+      "hindi": "एळुन्तिरु"
+    },
+    "meaning": {
+      "english": "stand up",
+      "hindi": "खड़े होना"
+    },
+    "id": "ta_6a1155081f6ed3862d98af17",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "கதவைத் திற",
+    "pronunciation": {
+      "english": "kathavai thira",
+      "hindi": "कथवई थिरा"
+    },
+    "meaning": {
+      "english": "open the door",
+      "hindi": "दरवाजा खोलो"
+    },
+    "id": "ta_b6e11a36479772fb950727eb",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "கதவை மூடு",
+    "pronunciation": {
+      "english": "kathavai moodu",
+      "hindi": "कथवई मोडु"
+    },
+    "meaning": {
+      "english": "close the door",
+      "hindi": "दरवाजा बंद करो"
+    },
+    "id": "ta_919b95889de643e26bc53f47",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "விளக்கை அணை",
+    "pronunciation": {
+      "english": "vilakkai anai",
+      "hindi": "विलक्काई अणै"
+    },
+    "meaning": {
+      "english": "turn off the light",
+      "hindi": "लाइट बंद करो"
+    },
+    "id": "ta_f6d3b4c2ad15d316bcc7bffd",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "விளக்கை போடு",
+    "pronunciation": {
+      "english": "vilakkai podu",
+      "hindi": "विलक्काई पोडु"
+    },
+    "meaning": {
+      "english": "turn on the light",
+      "hindi": "लाइट चालू करो"
+    },
+    "id": "ta_65183aec1fd352b7b8110613",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சிரி",
+    "pronunciation": {
+      "english": "siri",
+      "hindi": "सिरी"
+    },
+    "meaning": {
+      "english": "smile",
+      "hindi": "हँसना"
+    },
+    "id": "ta_3ef1a2cb0bfc0e7cb1dc3a1c",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "சமை",
+    "pronunciation": {
+      "english": "samai",
+      "hindi": "समै"
+    },
+    "meaning": {
+      "english": "cook",
+      "hindi": "पकाना"
+    },
+    "id": "ta_1a6b08009c91cd1508cd1e8b",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "தூங்கு",
+    "pronunciation": {
+      "english": "thoongu",
+      "hindi": "थूंगु"
+    },
+    "meaning": {
+      "english": "sleep",
+      "hindi": "सोना"
+    },
+    "id": "ta_736fc62011196f58875b675f",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "எழு",
+    "pronunciation": {
+      "english": "ezhu",
+      "hindi": "एझु"
+    },
+    "meaning": {
+      "english": "wake up",
+      "hindi": "उठना"
+    },
+    "id": "ta_8d6e5004b661bd09a20c9d43",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "வாங்கு",
+    "pronunciation": {
+      "english": "vaangu",
+      "hindi": "वांगु"
+    },
+    "meaning": {
+      "english": "buy",
+      "hindi": "खरीदना"
+    },
+    "id": "ta_b48a34a960827054108450ee",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "விற்க",
+    "pronunciation": {
+      "english": "virka",
+      "hindi": "विरका"
+    },
+    "meaning": {
+      "english": "sell",
+      "hindi": "बेचना"
+    },
+    "id": "ta_dc72fcbd018011113edad2c9",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "தேடு",
+    "pronunciation": {
+      "english": "theedu",
+      "hindi": "थेडु"
+    },
+    "meaning": {
+      "english": "search",
+      "hindi": "ढूँढना"
+    },
+    "id": "ta_62c0bf3d5601eb1406c77107",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "கண்டுபிடி",
+    "pronunciation": {
+      "english": "kandupidi",
+      "hindi": "कंडुपिडि"
+    },
+    "meaning": {
+      "english": "find",
+      "hindi": "पाना"
+    },
+    "id": "ta_b84f62b10a2bd812487c529c",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "நினை",
+    "pronunciation": {
+      "english": "ninai",
+      "hindi": "निनाइ"
+    },
+    "meaning": {
+      "english": "think",
+      "hindi": "सोचना"
+    },
+    "id": "ta_37399509ae2142448df3fc33",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "மற",
+    "pronunciation": {
+      "english": "mara",
+      "hindi": "मर"
+    },
+    "meaning": {
+      "english": "forget",
+      "hindi": "भूलना"
+    },
+    "id": "ta_a51615b218ec4c221084ab23",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "புரி",
+    "pronunciation": {
+      "english": "puri",
+      "hindi": "पुरि"
+    },
+    "meaning": {
+      "english": "understand",
+      "hindi": "समझना"
+    },
+    "id": "ta_9323588b880a5fe2a9206139",
+    "language": "ta",
+    "category": "verbs",
+    "difficulty": "beginner"
+  }
+]

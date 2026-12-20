@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import Shell from "../../components/layout/Shell";
 import Artwork from "../../components/cultural/Artwork";
+import LearningPaths from "../../components/learning/LearningPaths";
 import Conversation from "../../components/conversation/Conversation";
 import { languages } from "../../config/languages";
 
@@ -26,7 +27,8 @@ export default async function Regional({ params }: {
         <p>Learn {locale.name}. Connect with people. Live with confidence.</p>
         <span className="bb-pill">हिंदी / English → {locale.native}</span>
       </section>
-      <Conversation key={locale.id} language={locale} />
+      <LearningPaths language={locale} />
+      <section id="real-conversations"><Conversation key={locale.id} language={locale} /></section>
     </Shell>
   );
 }

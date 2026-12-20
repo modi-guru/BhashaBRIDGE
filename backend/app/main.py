@@ -7,6 +7,8 @@ from fastapi.responses import Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+from app.vocabulary.router import router as vocabulary_router
+
 from app.voice_service import (
     transcribe_audio,
     generate_speech,
@@ -26,7 +28,7 @@ app = FastAPI(
     description="AI-powered Indian language learning companion",
     version="0.4.0",
 )
-
+app.include_router(vocabulary_router)
 
 app.add_middleware(
     CORSMiddleware,

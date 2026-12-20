@@ -1,0 +1,4802 @@
+[
+  {
+    "type": "word",
+    "native_text": "नमस्कार",
+    "pronunciation": {
+      "english": "namaskaar",
+      "hindi": "नमस्कार"
+    },
+    "meaning": {
+      "english": "hello",
+      "hindi": "नमस्ते"
+    },
+    "id": "mr_0ac09349d11bcce77044aaaa",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "धन्यवाद",
+    "pronunciation": {
+      "english": "dhanyavaad",
+      "hindi": "धन्यवाद"
+    },
+    "meaning": {
+      "english": "thank you",
+      "hindi": "शुक्रिया"
+    },
+    "id": "mr_45d944ea2c0504040c7b6211",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "कृपया बसा",
+    "pronunciation": {
+      "english": "krupaya basaa",
+      "hindi": "कृपया बसा"
+    },
+    "meaning": {
+      "english": "please sit down",
+      "hindi": "कृपया बैठिए"
+    },
+    "id": "mr_26194b55b9faa46afcd3eaab",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "स्वागत",
+    "pronunciation": {
+      "english": "swagat",
+      "hindi": "स्वागत"
+    },
+    "meaning": {
+      "english": "welcome",
+      "hindi": "स्वागत है"
+    },
+    "id": "mr_715e95fe1dc1f08f03d81f3e",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माफ करा",
+    "pronunciation": {
+      "english": "maaf kara",
+      "hindi": "माफ करा"
+    },
+    "meaning": {
+      "english": "excuse me / sorry",
+      "hindi": "माफ कीजिए"
+    },
+    "id": "mr_624c3da337c4583516fa71ea",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पुन्हा भेटू",
+    "pronunciation": {
+      "english": "punha bhetu",
+      "hindi": "पुन्हा भेटू"
+    },
+    "meaning": {
+      "english": "see you again",
+      "hindi": "फिर मिलेंगे"
+    },
+    "id": "mr_1ab57793f2c145c0d4db39ec",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "शुभ सकाळ",
+    "pronunciation": {
+      "english": "shubh sakaal",
+      "hindi": "शुभ सकाळ"
+    },
+    "meaning": {
+      "english": "good morning",
+      "hindi": "सुप्रभात"
+    },
+    "id": "mr_b1889bc590662fd01c05f9ae",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "शुभ रात्री",
+    "pronunciation": {
+      "english": "shubh raatri",
+      "hindi": "शुभ रात्री"
+    },
+    "meaning": {
+      "english": "good night",
+      "hindi": "शुभ रात्रि"
+    },
+    "id": "mr_92100affc1b392f71b8fb432",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्ही कसे आहात?",
+    "pronunciation": {
+      "english": "tumhi kase aahaat?",
+      "hindi": "तुम्ही कसे आहात?"
+    },
+    "meaning": {
+      "english": "how are you?",
+      "hindi": "आप कैसे हैं?"
+    },
+    "id": "mr_b9a92c4b23ffe96fecd79bc7",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "चाέले",
+    "pronunciation": {
+      "english": "chaan",
+      "hindi": "छान"
+    },
+    "meaning": {
+      "english": "fine / good",
+      "hindi": "अच्छा"
+    },
+    "id": "mr_5697ef045a403a264fc79b8d",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "बरं आहे",
+    "pronunciation": {
+      "english": "bara aahe",
+      "hindi": "बरं आहे"
+    },
+    "meaning": {
+      "english": "It is good / I am fine",
+      "hindi": "ठीक है"
+    },
+    "id": "mr_2794b1bbdf9914ba69b60b7a",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "हो",
+    "pronunciation": {
+      "english": "ho",
+      "hindi": "हो"
+    },
+    "meaning": {
+      "english": "Yes",
+      "hindi": "हाँ"
+    },
+    "id": "mr_028a06315518e44570c0480b",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "नाही",
+    "pronunciation": {
+      "english": "nahi",
+      "hindi": "नाही"
+    },
+    "meaning": {
+      "english": "No",
+      "hindi": "नहीं"
+    },
+    "id": "mr_d9fd360a52e273609c30419f",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "काळजी घ्या",
+    "pronunciation": {
+      "english": "kalji ghya",
+      "hindi": "काळजी घ्या"
+    },
+    "meaning": {
+      "english": "Take care",
+      "hindi": "अपना ख्याल रखें"
+    },
+    "id": "mr_82f09ea700bf7c2b9de3d6eb",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला माहीत नाही",
+    "pronunciation": {
+      "english": "mala mahit nahi",
+      "hindi": "मला माहीत नाही"
+    },
+    "meaning": {
+      "english": "I don't know",
+      "hindi": "मुझे नहीं पता"
+    },
+    "id": "mr_3481fe140d31f07494a5cb18",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पुन्हा सांगा",
+    "pronunciation": {
+      "english": "punha sanga",
+      "hindi": "पुन्हा सांगा"
+    },
+    "meaning": {
+      "english": "Say it again / Repeat please",
+      "hindi": "फिर से कहें"
+    },
+    "id": "mr_d287c06c77431dea41de07f6",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "थोडं हळू बोला",
+    "pronunciation": {
+      "english": "thoda halu bola",
+      "hindi": "थोडं हळू बोला"
+    },
+    "meaning": {
+      "english": "Speak a little slowly",
+      "hindi": "थोड़ा धीरे बोलें"
+    },
+    "id": "mr_d61d7a653a026eaf18404734",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला समजत नाही",
+    "pronunciation": {
+      "english": "mala samjat nahi",
+      "hindi": "मला समजत नाही"
+    },
+    "meaning": {
+      "english": "I don't understand",
+      "hindi": "मुझे समझ नहीं आ रहा है"
+    },
+    "id": "mr_44c6b7ed878c8f9f9c7b9d65",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "नक्कीच",
+    "pronunciation": {
+      "english": "nakkich",
+      "hindi": "नक्कीच"
+    },
+    "meaning": {
+      "english": "Certainly / Of course",
+      "hindi": "बिल्कुल"
+    },
+    "id": "mr_4e2dfe676e1680c3d95bce5f",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "काही हरकत नाही",
+    "pronunciation": {
+      "english": "kahi harkat nahi",
+      "hindi": "काही हरकत नाही"
+    },
+    "meaning": {
+      "english": "No problem / It doesn't matter",
+      "hindi": "कोई बात नहीं"
+    },
+    "id": "mr_5083602eacbeff4c1b2336c5",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "रामराम",
+    "pronunciation": {
+      "english": "Ramram",
+      "hindi": "रामराम"
+    },
+    "meaning": {
+      "english": "Hello / Casual traditional greeting",
+      "hindi": "नमस्ते / पारंपरिक अभिवादन"
+    },
+    "id": "mr_ea68f5ea5dc3d3f8089f427f",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "फिर भेटू",
+    "pronunciation": {
+      "english": "Phir bhetu",
+      "hindi": "फिर भेटू"
+    },
+    "meaning": {
+      "english": "See you again",
+      "hindi": "फिर मिलेंगे"
+    },
+    "id": "mr_9edf546d2972dae402466ae4",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "फार दिवसांनी भेटलो",
+    "pronunciation": {
+      "english": "Far divasanni bhetlo",
+      "hindi": "फार दिवसांनी भेटलो"
+    },
+    "meaning": {
+      "english": "Met after a long time",
+      "hindi": "बहुत दिनों बाद मिले"
+    },
+    "id": "mr_b4033ea928b230f060134cf2",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "अजिबात नाही",
+    "pronunciation": {
+      "english": "Ajibaat nahi",
+      "hindi": "अजिबात नाही"
+    },
+    "meaning": {
+      "english": "Not at all",
+      "hindi": "बिल्कुल नहीं"
+    },
+    "id": "mr_635aceb071c332ea4b4a7be6",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "काळजी करू नका",
+    "pronunciation": {
+      "english": "Kalji karu naka",
+      "hindi": "काळजी करू नका"
+    },
+    "meaning": {
+      "english": "Don't worry",
+      "hindi": "चिंता मत कीजिए"
+    },
+    "id": "mr_7135d6eb7b0beb55bc4a87f4",
+    "language": "mr",
+    "category": "greetings",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "एक",
+    "pronunciation": {
+      "english": "ek",
+      "hindi": "एक"
+    },
+    "meaning": {
+      "english": "one",
+      "hindi": "एक"
+    },
+    "id": "mr_4716a9f9d13c6e1338508936",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "दोन",
+    "pronunciation": {
+      "english": "don",
+      "hindi": "दोन"
+    },
+    "meaning": {
+      "english": "two",
+      "hindi": "दो"
+    },
+    "id": "mr_b0a6f2f1890328d2750b6f66",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "तीन",
+    "pronunciation": {
+      "english": "teen",
+      "hindi": "तीन"
+    },
+    "meaning": {
+      "english": "three",
+      "hindi": "तीन"
+    },
+    "id": "mr_abeefca7836a506a361e7602",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "चार",
+    "pronunciation": {
+      "english": "chaar",
+      "hindi": "चार"
+    },
+    "meaning": {
+      "english": "four",
+      "hindi": "चार"
+    },
+    "id": "mr_014be450a59c4335de781d19",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पाच",
+    "pronunciation": {
+      "english": "paach",
+      "hindi": "पाच"
+    },
+    "meaning": {
+      "english": "five",
+      "hindi": "पाँच"
+    },
+    "id": "mr_b4d1c644e021ec52d4cfefa8",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "किती आहे?",
+    "pronunciation": {
+      "english": "kiti aahe?",
+      "hindi": "किती आहे?"
+    },
+    "meaning": {
+      "english": "how much is it?",
+      "hindi": "यह कितना है?"
+    },
+    "id": "mr_c18d46f971076e22b3cfd428",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला एक पाहिजे",
+    "pronunciation": {
+      "english": "mala ek pahije",
+      "hindi": "मला एक पाहिजे"
+    },
+    "meaning": {
+      "english": "I want one",
+      "hindi": "मुझे एक चाहिए"
+    },
+    "id": "mr_897a8fe53bb8e38b55e6f69b",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "जास्त आहे",
+    "pronunciation": {
+      "english": "jaast aahe",
+      "hindi": "जास्त आहे"
+    },
+    "meaning": {
+      "english": "it is too much",
+      "hindi": "यह ज्यादा है"
+    },
+    "id": "mr_a140d6b6a20a2ecedd55431d",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "थोडं द्या",
+    "pronunciation": {
+      "english": "thod dya",
+      "hindi": "थोड़ द्या"
+    },
+    "meaning": {
+      "english": "give a little",
+      "hindi": "थोड़ा दीजिए"
+    },
+    "id": "mr_aa12e8c8c6df61943d5a0ce9",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "सर्व काही",
+    "pronunciation": {
+      "english": "sarv kahi",
+      "hindi": "सर्व काही"
+    },
+    "meaning": {
+      "english": "everything",
+      "hindi": "सब कुछ"
+    },
+    "id": "mr_466f1b020437606b5dfbb5b8",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "सहा",
+    "pronunciation": {
+      "english": "saha",
+      "hindi": "सहा"
+    },
+    "meaning": {
+      "english": "six",
+      "hindi": "छह"
+    },
+    "id": "mr_071de8dff7f5464b98f97840",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "सात",
+    "pronunciation": {
+      "english": "saat",
+      "hindi": "सात"
+    },
+    "meaning": {
+      "english": "seven",
+      "hindi": "सात"
+    },
+    "id": "mr_6cf6b47c8225a8049e624491",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "आठ",
+    "pronunciation": {
+      "english": "aath",
+      "hindi": "आठ"
+    },
+    "meaning": {
+      "english": "eight",
+      "hindi": "आठ"
+    },
+    "id": "mr_671d622d1fd4f60d6c9c5505",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "नऊ",
+    "pronunciation": {
+      "english": "nau",
+      "hindi": "नऊ"
+    },
+    "meaning": {
+      "english": "nine",
+      "hindi": "नौ"
+    },
+    "id": "mr_076c10054cb04472323e1fba",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "दहा",
+    "pronunciation": {
+      "english": "daha",
+      "hindi": "दहा"
+    },
+    "meaning": {
+      "english": "ten",
+      "hindi": "दस"
+    },
+    "id": "mr_2ce3fcd4c487e711586d039c",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "खूप आहे",
+    "pronunciation": {
+      "english": "khoop aahe",
+      "hindi": "खूप आहे"
+    },
+    "meaning": {
+      "english": "there is a lot / too much",
+      "hindi": "बहुत है"
+    },
+    "id": "mr_bac3d90f4e3b4254245f552c",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पूर्ण द्या",
+    "pronunciation": {
+      "english": "purna dya",
+      "hindi": "पूर्ण द्या"
+    },
+    "meaning": {
+      "english": "give the whole / full amount",
+      "hindi": "पूरा दीजिए"
+    },
+    "id": "mr_7669723d10d4160c816def25",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "अर्धा द्या",
+    "pronunciation": {
+      "english": "ardha dya",
+      "hindi": "अर्धा द्या"
+    },
+    "meaning": {
+      "english": "give half",
+      "hindi": "आधा दीजिए"
+    },
+    "id": "mr_646a2d6208f44db72e34628a",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "दोन्ही चालतील",
+    "pronunciation": {
+      "english": "donhi chaaltil",
+      "hindi": "दोनों चालतील"
+    },
+    "meaning": {
+      "english": "both will work / do",
+      "hindi": "दोनों चलेंगे"
+    },
+    "id": "mr_868bdb3c658997ea0bacf6f8",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "काही नको",
+    "pronunciation": {
+      "english": "kaahi nako",
+      "hindi": "काही नको"
+    },
+    "meaning": {
+      "english": "don't want anything / nothing needed",
+      "hindi": "कुछ नहीं चाहिए"
+    },
+    "id": "mr_8c071caf249d8e7737b57638",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "अकरा",
+    "pronunciation": {
+      "english": "akara",
+      "hindi": "अकरा"
+    },
+    "meaning": {
+      "english": "eleven",
+      "hindi": "ग्यारह"
+    },
+    "id": "mr_25996567914751f252009eaa",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "बारा",
+    "pronunciation": {
+      "english": "bara",
+      "hindi": "बारा"
+    },
+    "meaning": {
+      "english": "twelve",
+      "hindi": "बारह"
+    },
+    "id": "mr_b971a3e73a66d68c6ba1522e",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "वीस",
+    "pronunciation": {
+      "english": "vees",
+      "hindi": "वीस"
+    },
+    "meaning": {
+      "english": "twenty",
+      "hindi": "बीस"
+    },
+    "id": "mr_f3d2f0c8e1822d0a92b7a13c",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पन्नास",
+    "pronunciation": {
+      "english": "pannas",
+      "hindi": "पन्नास"
+    },
+    "meaning": {
+      "english": "fifty",
+      "hindi": "पचास"
+    },
+    "id": "mr_2ca818f767bcda3357ca585b",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "शंभर",
+    "pronunciation": {
+      "english": "shambhar",
+      "hindi": "शंभर"
+    },
+    "meaning": {
+      "english": "hundred",
+      "hindi": "सौ"
+    },
+    "id": "mr_9d4f92204d1c0664d76df2b5",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "थोडंसं पाणी द्या",
+    "pronunciation": {
+      "english": "thodansa pani dya",
+      "hindi": "थोड़ंस पानी द्या"
+    },
+    "meaning": {
+      "english": "give a little water",
+      "hindi": "थोड़ा सा पानी दीजिए"
+    },
+    "id": "mr_f72369a35c22a5c9280cce6a",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "किंमत किती आहे?",
+    "pronunciation": {
+      "english": "kimmat kiti aahe?",
+      "hindi": "किम्मत किती आहे?"
+    },
+    "meaning": {
+      "english": "how much is the price?",
+      "hindi": "कीमत कितनी है?"
+    },
+    "id": "mr_25da99c4edbaed4bfe763f2a",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला दोन पाहिजेत",
+    "pronunciation": {
+      "english": "mala don pahijet",
+      "hindi": "मला दोन पाहिजेत"
+    },
+    "meaning": {
+      "english": "I want two",
+      "hindi": "मुझे दो चाहिए"
+    },
+    "id": "mr_7239d4671abcae5d236417b7",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "अगदी थोडे",
+    "pronunciation": {
+      "english": "agadi thode",
+      "hindi": "अगदी थोडे"
+    },
+    "meaning": {
+      "english": "very few",
+      "hindi": "बहुत कम"
+    },
+    "id": "mr_838795679724fc55476c5307",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "बस एवढंच",
+    "pronunciation": {
+      "english": "bas evadhanch",
+      "hindi": "बस एवढ़ंच"
+    },
+    "meaning": {
+      "english": "just this much",
+      "hindi": "बस इतना ही"
+    },
+    "id": "mr_ca854f631faf06cced4768db",
+    "language": "mr",
+    "category": "numbers",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पाणी",
+    "pronunciation": {
+      "english": "pani",
+      "hindi": "पानी"
+    },
+    "meaning": {
+      "english": "water",
+      "hindi": "पानी"
+    },
+    "id": "mr_96be5a6c7dc9c97ece169717",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "जेवण",
+    "pronunciation": {
+      "english": "jevana",
+      "hindi": "जेवन"
+    },
+    "meaning": {
+      "english": "food / meal",
+      "hindi": "खाना / भोजन"
+    },
+    "id": "mr_eb6b16ba4577a70576e30419",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "घर",
+    "pronunciation": {
+      "english": "ghara",
+      "hindi": "घर"
+    },
+    "meaning": {
+      "english": "house / home",
+      "hindi": "घर"
+    },
+    "id": "mr_51a6de05d6b276d51e4e14bc",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "दूध",
+    "pronunciation": {
+      "english": "dudha",
+      "hindi": "दूध"
+    },
+    "meaning": {
+      "english": "milk",
+      "hindi": "दूध"
+    },
+    "id": "mr_c3c4e4b338ee0bee89309861",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "चहा",
+    "pronunciation": {
+      "english": "chaha",
+      "hindi": "चाय"
+    },
+    "meaning": {
+      "english": "tea",
+      "hindi": "चाय"
+    },
+    "id": "mr_3b2cfe6554b8d26da286ea2f",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला भूूक लागली आहे",
+    "pronunciation": {
+      "english": "mala bhuka lagali ahe",
+      "hindi": "मला भूख लागली आहे"
+    },
+    "meaning": {
+      "english": "I am hungry",
+      "hindi": "मुझे भूख लगी है"
+    },
+    "id": "mr_d0fece54e17c84c9811cd8ef",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला तान लागली आहे",
+    "pronunciation": {
+      "english": "mala than lagali ahe",
+      "hindi": "मला तान लागली आहे"
+    },
+    "meaning": {
+      "english": "I am thirsty",
+      "hindi": "मुझे प्यास लगी है"
+    },
+    "id": "mr_a1240849e3367b83bfcca292",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे काय आहे?",
+    "pronunciation": {
+      "english": "he kaya ahe?",
+      "hindi": "हे काय आहे?"
+    },
+    "meaning": {
+      "english": "What is this?",
+      "hindi": "यह क्या है?"
+    },
+    "id": "mr_80a88c439295ccf9685c59a0",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला हे आवडते",
+    "pronunciation": {
+      "english": "mala he avadate",
+      "hindi": "मला हे आवडते"
+    },
+    "meaning": {
+      "english": "I like this",
+      "hindi": "मुझे यह पसंद है"
+    },
+    "id": "mr_17b1e4dea0846c8fe8df9871",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "लवकर या",
+    "pronunciation": {
+      "english": "lavakara ya",
+      "hindi": "लवकर या"
+    },
+    "meaning": {
+      "english": "Come soon",
+      "hindi": "जल्दी आइए"
+    },
+    "id": "mr_065b826fe8407c609a59bf4b",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "फळ",
+    "pronunciation": {
+      "english": "phal",
+      "hindi": "फल"
+    },
+    "meaning": {
+      "english": "fruit",
+      "hindi": "फल"
+    },
+    "id": "mr_6377b85d0c2943030dd1772b",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "भाजी",
+    "pronunciation": {
+      "english": "bhaji",
+      "hindi": "भाजी"
+    },
+    "meaning": {
+      "english": "vegetable",
+      "hindi": "सब्जी"
+    },
+    "id": "mr_bcc650e0f5e4513d9a01c5fd",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पुस्तक",
+    "pronunciation": {
+      "english": "pustak",
+      "hindi": "पुस्तक"
+    },
+    "meaning": {
+      "english": "book",
+      "hindi": "किताब"
+    },
+    "id": "mr_97b9991689443712dcaa04de",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पेन",
+    "pronunciation": {
+      "english": "pen",
+      "hindi": "पेन"
+    },
+    "meaning": {
+      "english": "pen",
+      "hindi": "कलम"
+    },
+    "id": "mr_69da3c29799ad81e3b072109",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "शाळा",
+    "pronunciation": {
+      "english": "shala",
+      "hindi": "शाला"
+    },
+    "meaning": {
+      "english": "school",
+      "hindi": "स्कूल"
+    },
+    "id": "mr_91433c4a24e7e7ea50c96160",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला मदत करा",
+    "pronunciation": {
+      "english": "mala madat kara",
+      "hindi": "मला मदत करा"
+    },
+    "meaning": {
+      "english": "help me",
+      "hindi": "मेरी मदद करो"
+    },
+    "id": "mr_c7b7831659426cb56c2d9b1f",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "कुठे आहे?",
+    "pronunciation": {
+      "english": "kuthe aahe?",
+      "hindi": "कुठे आहे?"
+    },
+    "meaning": {
+      "english": "where is it?",
+      "hindi": "कहां है?"
+    },
+    "id": "mr_4b7e5e0b6f3b286e934bc07b",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला भूक लागली आहे",
+    "pronunciation": {
+      "english": "mala bhook lagli aahe",
+      "hindi": "मला भूक लागली आहे"
+    },
+    "meaning": {
+      "english": "I am hungry",
+      "hindi": "मुझे भूख लगी है"
+    },
+    "id": "mr_18628858a13f9cfb73b39a62",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला तहान लागली आहे",
+    "pronunciation": {
+      "english": "mala tahan lagli aahe",
+      "hindi": "मला तहान लागली आहे"
+    },
+    "meaning": {
+      "english": "I am thirsty",
+      "hindi": "मुझे प्यास लगी है"
+    },
+    "id": "mr_16b815e014fd1fe296c602db",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ते काय आहे?",
+    "pronunciation": {
+      "english": "te kay aahe?",
+      "hindi": "ते काय आहे?"
+    },
+    "meaning": {
+      "english": "what is that?",
+      "hindi": "वह क्या है?"
+    },
+    "id": "mr_e2604af75dfbb9d9ca046797",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "खिडकी",
+    "pronunciation": {
+      "english": "khidki",
+      "hindi": "खिडकी"
+    },
+    "meaning": {
+      "english": "window",
+      "hindi": "खिड़की"
+    },
+    "id": "mr_5ac5ed3e6ace9389bdf786cb",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "दरवाजा",
+    "pronunciation": {
+      "english": "darwaja",
+      "hindi": "दरवाज़ा"
+    },
+    "meaning": {
+      "english": "door",
+      "hindi": "दरवाजा"
+    },
+    "id": "mr_718046565fe3f4598392449b",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "कुर्ची",
+    "pronunciation": {
+      "english": "khurchi",
+      "hindi": "कुर्ची"
+    },
+    "meaning": {
+      "english": "chair",
+      "hindi": "कुर्सी"
+    },
+    "id": "mr_271277c6f21aa1cfc262f69f",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "टेबल",
+    "pronunciation": {
+      "english": "tebal",
+      "hindi": "टेबल"
+    },
+    "meaning": {
+      "english": "table",
+      "hindi": "मेज"
+    },
+    "id": "mr_73f5b14b90b12b8d0963258a",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "कपडे",
+    "pronunciation": {
+      "english": "kapde",
+      "hindi": "कपड़े"
+    },
+    "meaning": {
+      "english": "clothes",
+      "hindi": "कपड़े"
+    },
+    "id": "mr_b07ee0cbb6b5122c03642041",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मलै हे नको",
+    "pronunciation": {
+      "english": "mala he nako",
+      "hindi": "मला हे नको"
+    },
+    "meaning": {
+      "english": "I do not want this",
+      "hindi": "मुझे यह नहीं चाहिए"
+    },
+    "id": "mr_ae55e31941c2ba58c6ea3679",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तो कोण आहे?",
+    "pronunciation": {
+      "english": "to kon aahe?",
+      "hindi": "तो कोण आहे?"
+    },
+    "meaning": {
+      "english": "Who is that?",
+      "hindi": "वह कौन है?"
+    },
+    "id": "mr_7813c41cac248d4382e5ee04",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ही माझी पिशवी आहे",
+    "pronunciation": {
+      "english": "hi majhi pishvi aahe",
+      "hindi": "ही माझी पिशवी आहे"
+    },
+    "meaning": {
+      "english": "This is my bag",
+      "hindi": "यह मेरा थैला है"
+    },
+    "id": "mr_b0f210cc947bc42b85bf923c",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "बाहेर खूप ऊन आहे",
+    "pronunciation": {
+      "english": "baher khup oon aahe",
+      "hindi": "बाहेर खूप ऊन आहे"
+    },
+    "meaning": {
+      "english": "It is very sunny outside",
+      "hindi": "बाहर बहुत धूप है"
+    },
+    "id": "mr_63b56a3f7f5f8367780b7cbe",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "आत या",
+    "pronunciation": {
+      "english": "aat ya",
+      "hindi": "आत या"
+    },
+    "meaning": {
+      "english": "Come inside",
+      "hindi": "अंदर आइए"
+    },
+    "id": "mr_8444198b05a061e1fd5459c7",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "सकाळ",
+    "pronunciation": {
+      "english": "sakaal",
+      "hindi": "सकाळ"
+    },
+    "meaning": {
+      "english": "morning",
+      "hindi": "सुबह"
+    },
+    "id": "mr_fc77c49a8465a75357a6ff26",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "रात्र",
+    "pronunciation": {
+      "english": "raatra",
+      "hindi": "रात्र"
+    },
+    "meaning": {
+      "english": "night",
+      "hindi": "रात"
+    },
+    "id": "mr_ff4d6efbefbf8d84c81ab6ef",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "आज",
+    "pronunciation": {
+      "english": "aaj",
+      "hindi": "आज"
+    },
+    "meaning": {
+      "english": "today",
+      "hindi": "आज"
+    },
+    "id": "mr_6ab9e75bc4b2d4c21715f0dc",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "उद्या",
+    "pronunciation": {
+      "english": "udyaa",
+      "hindi": "उद्या"
+    },
+    "meaning": {
+      "english": "tomorrow",
+      "hindi": "कल"
+    },
+    "id": "mr_3661628f29e13612444eca87",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "काल",
+    "pronunciation": {
+      "english": "kaal",
+      "hindi": "काल"
+    },
+    "meaning": {
+      "english": "yesterday",
+      "hindi": "कल (बीता हुआ)"
+    },
+    "id": "mr_e0f218a56757e9ccb1103365",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "सुर्य",
+    "pronunciation": {
+      "english": "Sury",
+      "hindi": "सूर्य"
+    },
+    "meaning": {
+      "english": "Sun",
+      "hindi": "सूरज"
+    },
+    "id": "mr_2602099b29b56925699df2e1",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "चंद्र",
+    "pronunciation": {
+      "english": "Chandr",
+      "hindi": "चंद्र"
+    },
+    "meaning": {
+      "english": "Moon",
+      "hindi": "चाँद"
+    },
+    "id": "mr_113d5b2de38a56559f60f8f8",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "फूल",
+    "pronunciation": {
+      "english": "Phool",
+      "hindi": "फूल"
+    },
+    "meaning": {
+      "english": "Flower",
+      "hindi": "फूल"
+    },
+    "id": "mr_bed20d1039996cc1cc8b6709",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पान",
+    "pronunciation": {
+      "english": "Pan",
+      "hindi": "पान"
+    },
+    "meaning": {
+      "english": "Leaf",
+      "hindi": "पत्ता"
+    },
+    "id": "mr_4e363e32c72d1158169b5621",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "झाड",
+    "pronunciation": {
+      "english": "Zhad",
+      "hindi": "झाड़"
+    },
+    "meaning": {
+      "english": "Tree",
+      "hindi": "पेड़"
+    },
+    "id": "mr_669d135166a067cb79d9bc58",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "रस्ता",
+    "pronunciation": {
+      "english": "Rasta",
+      "hindi": "रस्ता"
+    },
+    "meaning": {
+      "english": "Road",
+      "hindi": "सड़क"
+    },
+    "id": "mr_5d9cf715b8223e0ea04751c3",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "गाडी",
+    "pronunciation": {
+      "english": "Gadi",
+      "hindi": "गाड़ी"
+    },
+    "meaning": {
+      "english": "Vehicle",
+      "hindi": "गाड़ी"
+    },
+    "id": "mr_93186283ab9c47708638b6df",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "दुकान",
+    "pronunciation": {
+      "english": "Dukan",
+      "hindi": "दुकान"
+    },
+    "meaning": {
+      "english": "Shop",
+      "hindi": "दुकान"
+    },
+    "id": "mr_94178dde10bf822fe417e1d1",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पैसा",
+    "pronunciation": {
+      "english": "Paisa",
+      "hindi": "पैसा"
+    },
+    "meaning": {
+      "english": "Money",
+      "hindi": "पैसा"
+    },
+    "id": "mr_689fc2d9a0e49ab11e8c3e8e",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला रस्ता माहीत नाही",
+    "pronunciation": {
+      "english": "Mala rasta mahit nahi",
+      "hindi": "मला रस्ता माहीत नाही"
+    },
+    "meaning": {
+      "english": "I do not know the way",
+      "hindi": "मुझे रास्ता मालूम नहीं है"
+    },
+    "id": "mr_8472629c21bdd66610056c37",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "औषध",
+    "pronunciation": {
+      "english": "aushadh",
+      "hindi": "औषध"
+    },
+    "meaning": {
+      "english": "medicine",
+      "hindi": "दवा"
+    },
+    "id": "mr_e90cf93d9c68ac4762c80034",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "वैद्यकीय",
+    "pronunciation": {
+      "english": "vaidyakiya",
+      "hindi": "वैद्यकीय"
+    },
+    "meaning": {
+      "english": "medical",
+      "hindi": "चिकित्सकीय"
+    },
+    "id": "mr_510f4d0e716cbfce35b50c43",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला डॉक्टरकडे जायचे आहे",
+    "pronunciation": {
+      "english": "mala doktarkade jayche aahe",
+      "hindi": "मला डॉक्टरकडे जायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to go to the doctor",
+      "hindi": "मुझे डॉक्टर के पास जाना है"
+    },
+    "id": "mr_02682833db9e4a6c7e7330da",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "तापाची गोळी",
+    "pronunciation": {
+      "english": "tapachi goli",
+      "hindi": "तापाची गोळी"
+    },
+    "meaning": {
+      "english": "fever pill",
+      "hindi": "बुखार की गोली"
+    },
+    "id": "mr_3dff6ba5acc38f8cab49b089",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "आराम",
+    "pronunciation": {
+      "english": "aram",
+      "hindi": "आराम"
+    },
+    "meaning": {
+      "english": "rest",
+      "hindi": "आराम"
+    },
+    "id": "mr_f02b0d559c3e9bc50a5c3867",
+    "language": "mr",
+    "category": "everyday",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे कितीला आहे?",
+    "pronunciation": {
+      "english": "He kitila aahe?",
+      "hindi": "हे कितीला आहे?"
+    },
+    "meaning": {
+      "english": "How much is this?",
+      "hindi": "यह कितने का है?"
+    },
+    "id": "mr_6e9dddc3daa1c66a3b15fffb",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्ही कुठे जात आहात?",
+    "pronunciation": {
+      "english": "Tumhi kuthe jaat aahat?",
+      "hindi": "तुम्ही कुठे जात आहात?"
+    },
+    "meaning": {
+      "english": "Where are you going?",
+      "hindi": "आप कहां जा रहे हैं?"
+    },
+    "id": "mr_688c4edfc0cf7dea8c0573d7",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "वेळ काय झाली आहे?",
+    "pronunciation": {
+      "english": "Vel kay zali aahe?",
+      "hindi": "वेळ काय झाली आहे?"
+    },
+    "meaning": {
+      "english": "What is the time?",
+      "hindi": "समय क्या हुआ है?"
+    },
+    "id": "mr_d72ce42f0eef37e6ac4413ff",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्हाला मराठी येते का?",
+    "pronunciation": {
+      "english": "Tumhala marathi yete ka?",
+      "hindi": "तुम्हाला मराठी येते का?"
+    },
+    "meaning": {
+      "english": "Do you know Marathi?",
+      "hindi": "क्या आपको मराठी आती है?"
+    },
+    "id": "mr_3e34589b5f6124a5e97da904",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे कसे करायचे?",
+    "pronunciation": {
+      "english": "He kase karayche?",
+      "hindi": "हे कसे करायचे?"
+    },
+    "meaning": {
+      "english": "How to do this?",
+      "hindi": "इसे कैसे करना है?"
+    },
+    "id": "mr_dcad8315fb5dec072902525d",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "शौचालय कुठे आहे?",
+    "pronunciation": {
+      "english": "Shouchalay kuthe aahe?",
+      "hindi": "शौचालय कुठे आहे?"
+    },
+    "meaning": {
+      "english": "Where is the restroom?",
+      "hindi": "शौचालय कहां है?"
+    },
+    "id": "mr_731fc355c108028894cc0352",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुमचे नाव काय आहे?",
+    "pronunciation": {
+      "english": "Tumche naav kay aahe?",
+      "hindi": "तुमचे नाव काय आहे?"
+    },
+    "meaning": {
+      "english": "What is your name?",
+      "hindi": "आपका नाम क्या है?"
+    },
+    "id": "mr_412ac5a08572603acf5f08a5",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी आत येऊ शकतो का?",
+    "pronunciation": {
+      "english": "Mi aat yeu shakto ka?",
+      "hindi": "मी आत येऊ शकतो का?"
+    },
+    "meaning": {
+      "english": "May I come in?",
+      "hindi": "क्या मैं अंदर आ सकता हूँ?"
+    },
+    "id": "mr_aa746ead46960136fd126ab0",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्हाला काही मदत हवी आहे का?",
+    "pronunciation": {
+      "english": "Tumhala kahi madat havi aahe ka?",
+      "hindi": "तुम्हाला काही मदत हवी आहे का?"
+    },
+    "meaning": {
+      "english": "Do you need any help?",
+      "hindi": "क्या आपको कोई मदद चाहिए?"
+    },
+    "id": "mr_39a2157b7f9c5db17b550d22",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "आपण कधी भेटणार?",
+    "pronunciation": {
+      "english": "Aapan kadhi bhetnar?",
+      "hindi": "आपण कधी भेटणार?"
+    },
+    "meaning": {
+      "english": "When will we meet?",
+      "hindi": "हम कब मिलेंगे?"
+    },
+    "id": "mr_cc8eb05c33222d35ba14d43c",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्ही कुठे राहत आहात?",
+    "pronunciation": {
+      "english": "Tumhi kuthe rahat ahat?",
+      "hindi": "तुम्ही कुठे राहत आहात?"
+    },
+    "meaning": {
+      "english": "Where are you living?",
+      "hindi": "आप कहां रह रहे हैं?"
+    },
+    "id": "mr_6a06fd3a2ad093c14579dec8",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हा रस्ता कुठे जातो?",
+    "pronunciation": {
+      "english": "Ha rasta kuthe jato?",
+      "hindi": "हा रस्ता कुठे जातो?"
+    },
+    "meaning": {
+      "english": "Where does this road go?",
+      "hindi": "यह रास्ता कहां जाता है?"
+    },
+    "id": "mr_d9da3d252cfb35abd162d155",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्हाला काय आवडते?",
+    "pronunciation": {
+      "english": "Tumhala kay avadte?",
+      "hindi": "तुम्हाला काय आवडते?"
+    },
+    "meaning": {
+      "english": "What do you like?",
+      "hindi": "आपको क्या पसंद है?"
+    },
+    "id": "mr_902cfbe37029aae7e00ab056",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुमचे वय किती आहे?",
+    "pronunciation": {
+      "english": "Tumche vay kiti ahe?",
+      "hindi": "तुमचे वय किती आहे?"
+    },
+    "meaning": {
+      "english": "How old are you?",
+      "hindi": "आपकी उम्र क्या है?"
+    },
+    "id": "mr_f5822039197e61cf4a9813fb",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी उद्या येणार आहे",
+    "pronunciation": {
+      "english": "Mi udya yenar ahe",
+      "hindi": "मी उद्या येणार आहे"
+    },
+    "meaning": {
+      "english": "I will come tomorrow",
+      "hindi": "मैं कल आऊंगा"
+    },
+    "id": "mr_024d3447313c8acd4503d1dd",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्ही कधी मोकळे आहात?",
+    "pronunciation": {
+      "english": "Tumhi kadhi mokle ahat?",
+      "hindi": "तुम्ही कधी मोकळे आहात?"
+    },
+    "meaning": {
+      "english": "When are you free?",
+      "hindi": "आप कब खाली हैं?"
+    },
+    "id": "mr_4baced6bc22d71803c5f46e9",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे काम कसे करायचे?",
+    "pronunciation": {
+      "english": "He kaam kase karayche?",
+      "hindi": "हे काम कसे करायचे?"
+    },
+    "meaning": {
+      "english": "How to do this work?",
+      "hindi": "यह काम कैसे करना है?"
+    },
+    "id": "mr_68f10ef5db1cad4259f0dcc7",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुमचा फोन नंबर काय आहे?",
+    "pronunciation": {
+      "english": "Tumcha phone number kay ahe?",
+      "hindi": "तुमचा फोन नंबर काय आहे?"
+    },
+    "meaning": {
+      "english": "What is your phone number?",
+      "hindi": "आपका फोन नंबर क्या है?"
+    },
+    "id": "mr_b9e190bfadedc99f788379f6",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला चहा आवडतो",
+    "pronunciation": {
+      "english": "Mala chha avadto",
+      "hindi": "मला चहा आवडतो"
+    },
+    "meaning": {
+      "english": "I like tea",
+      "hindi": "मुझे चाय पसंद है"
+    },
+    "id": "mr_6bcc9a5d67a8bb854729bb6a",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्ही काय करत आहात?",
+    "pronunciation": {
+      "english": "Tumhi kay karat ahat?",
+      "hindi": "तुम्ही काय करत आहात?"
+    },
+    "meaning": {
+      "english": "What are you doing?",
+      "hindi": "आप क्या कर रहे हैं?"
+    },
+    "id": "mr_53b718ef4c5fdc3c6afe097a",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्ही कुठे काम करता?",
+    "pronunciation": {
+      "english": "tumhi kuthe kaam karta?",
+      "hindi": "तुम्ही कुठे काम करता?"
+    },
+    "meaning": {
+      "english": "Where do you work?",
+      "hindi": "आप कहां काम करते हैं?"
+    },
+    "id": "mr_c2196c09f6219d78d687ddab",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुला काय पाहिजे?",
+    "pronunciation": {
+      "english": "tula kay pahije?",
+      "hindi": "तुला काय पाहिजे?"
+    },
+    "meaning": {
+      "english": "What do you want?",
+      "hindi": "तुम्हें क्या चाहिए?"
+    },
+    "id": "mr_0629cc4b8fcb644419848151",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ह्याचा अर्थ काय आहे?",
+    "pronunciation": {
+      "english": "hyacha artha kay aahe?",
+      "hindi": "ह्याचा अर्थ काय आहे?"
+    },
+    "meaning": {
+      "english": "What is the meaning of this?",
+      "hindi": "इसका मतलब क्या है?"
+    },
+    "id": "mr_4d634f98592ce0efb0b1f8e7",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "आता काय करायचे?",
+    "pronunciation": {
+      "english": "aata kay karayche?",
+      "hindi": "आता काय करायचे?"
+    },
+    "meaning": {
+      "english": "What to do now?",
+      "hindi": "अब क्या करना है?"
+    },
+    "id": "mr_ac07837a43eed96f7fe7c43b",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "बाजार किती लांब आहे?",
+    "pronunciation": {
+      "english": "bazaar kiti laamb aahe?",
+      "hindi": "बाजार किती लांब आहे?"
+    },
+    "meaning": {
+      "english": "How far is the market?",
+      "hindi": "बाजार कितनी दूर है?"
+    },
+    "id": "mr_36793c1826728c58efea5d88",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्ही कधी आलात?",
+    "pronunciation": {
+      "english": "tumhi kadhi aalat?",
+      "hindi": "तुम्ही कधी आलात?"
+    },
+    "meaning": {
+      "english": "When did you come?",
+      "hindi": "आप कब आए?"
+    },
+    "id": "mr_40edde929705fe5ba0477468",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुला कोण भेटले?",
+    "pronunciation": {
+      "english": "tula kon bhetle?",
+      "hindi": "तुला कोण भेटले?"
+    },
+    "meaning": {
+      "english": "Who met you?",
+      "hindi": "आपको कौन मिला?"
+    },
+    "id": "mr_5e271250c836dae49cff3e85",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी कसा येऊ शकतो?",
+    "pronunciation": {
+      "english": "mee kasa yeu shakto?",
+      "hindi": "मी कसा येऊ शकतो?"
+    },
+    "meaning": {
+      "english": "How can I come?",
+      "hindi": "मैं कैसे आ सकता हूँ?"
+    },
+    "id": "mr_b0c95b7d2161a3a700ffc018",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "ती गाडी कधी सुटणार?",
+    "pronunciation": {
+      "english": "tee gaadi kadhi sutnar?",
+      "hindi": "ती गाडी कधी सुटणार?"
+    },
+    "meaning": {
+      "english": "When will that train/vehicle leave?",
+      "hindi": "वह गाड़ी कब छूटेगी?"
+    },
+    "id": "mr_566dc18aaf56dfa3d7a1141a",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुम्हाला कुणाची मदत हवी आहे?",
+    "pronunciation": {
+      "english": "tumhala kunachi madat havi aahe?",
+      "hindi": "तुम्हाला कुणाची मदत हवी आहे?"
+    },
+    "meaning": {
+      "english": "Whose help do you need?",
+      "hindi": "आपको किसकी मदद चाहिए?"
+    },
+    "id": "mr_b21ef08de66e5f538c5265d9",
+    "language": "mr",
+    "category": "questions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझे नाव राहुल आहे",
+    "pronunciation": {
+      "english": "Maze naav Rahul aahe",
+      "hindi": "माझे नाव राहुल आहे"
+    },
+    "meaning": {
+      "english": "My name is Rahul",
+      "hindi": "मेरा नाम राहुल है"
+    },
+    "id": "mr_7cd538411fe1aecc09ae6370",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी मुंबईत राहतो",
+    "pronunciation": {
+      "english": "Mee Mumbait rahato",
+      "hindi": "मी मुंबईत राहतो"
+    },
+    "meaning": {
+      "english": "I live in Mumbai",
+      "hindi": "मैं मुंबई में रहता हूँ"
+    },
+    "id": "mr_d4c24de3ad9b659c4d9cd2bd",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी एक विद्यार्थी आहे",
+    "pronunciation": {
+      "english": "Mee ek vidyarthi aahe",
+      "hindi": "मी एक विद्यार्थी आहे"
+    },
+    "meaning": {
+      "english": "I am a student",
+      "hindi": "मैं एक छात्र हूँ"
+    },
+    "id": "mr_3fb6f41a92591e9f7c0fe0ce",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुमची भेट घेऊन आनंद झाला",
+    "pronunciation": {
+      "english": "Tumchi bhet gheun aanand jhala",
+      "hindi": "तुमची भेट घेऊन आनंद झाला"
+    },
+    "meaning": {
+      "english": "Nice to meet you",
+      "hindi": "आपसे मिलकर खुशी हुई"
+    },
+    "id": "mr_e9e02d4896f4242a6381a5cf",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी मराठी शिकत आहे",
+    "pronunciation": {
+      "english": "Mee Marathi shikat aahe",
+      "hindi": "मी मराठी शिकत आहे"
+    },
+    "meaning": {
+      "english": "I am learning Marathi",
+      "hindi": "मैं मराठी सीख रहा हूँ"
+    },
+    "id": "mr_fdacfb86d1e7a5361d1f76f2",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझा व्यवसाय नोकरी आहे",
+    "pronunciation": {
+      "english": "Majha vyavsay nokri aahe",
+      "hindi": "माझा व्यवसाय नोकरी आहे"
+    },
+    "meaning": {
+      "english": "My profession is a job",
+      "hindi": "मेरा पेशा नौकरी है"
+    },
+    "id": "mr_fcab21633e6a5cbd2e4ab264",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी भारतातून आलो आहे",
+    "pronunciation": {
+      "english": "Mee Bharatatun alo aahe",
+      "hindi": "मी भारतातून आलो आहे"
+    },
+    "meaning": {
+      "english": "I have come from India",
+      "hindi": "मैं भारत से आया हूँ"
+    },
+    "id": "mr_ce66c53ca51e0216d5b4f020",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझे कुटुंब पुण्यात असते",
+    "pronunciation": {
+      "english": "Maze kutumb Punyat asate",
+      "hindi": "माझे कुटुंब पुण्यात असते"
+    },
+    "meaning": {
+      "english": "My family lives in Pune",
+      "hindi": "मेरा परिवार पुणे में रहता है"
+    },
+    "id": "mr_3599e2840c152a308b4b68d7",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला संगीत ऐकायला आवडते",
+    "pronunciation": {
+      "english": "Mala sangeet aikayla avadate",
+      "hindi": "मला संगीत ऐकायला आवडते"
+    },
+    "meaning": {
+      "english": "I like listening to music",
+      "hindi": "मुझे संगीत सुनना पसंद है"
+    },
+    "id": "mr_31b71274b01455e5bf1d1c1f",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तुमच्याशी बोलून छान वाटले",
+    "pronunciation": {
+      "english": "Tumchyashi bolun chhan vaatale",
+      "hindi": "तुमच्याशी बोलून छान वाटले"
+    },
+    "meaning": {
+      "english": "It felt nice talking to you",
+      "hindi": "आपसे बात करके अच्छा लगा"
+    },
+    "id": "mr_b5375e87a96422b49de8eb9f",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझे वय पंचवीस वर्षे आहे",
+    "pronunciation": {
+      "english": "Majhe vay panchvis varshe aahe",
+      "hindi": "माझे वय पंचवीस वर्षे आहे"
+    },
+    "meaning": {
+      "english": "I am twenty-five years old",
+      "hindi": "मैं पच्चीस वर्ष का हूँ"
+    },
+    "id": "mr_1753a109aaaec845688d6df1",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी विवाहित आहे",
+    "pronunciation": {
+      "english": "Mi vivahit aahe",
+      "hindi": "मी विवाहित आहे"
+    },
+    "meaning": {
+      "english": "I am married",
+      "hindi": "मैं विवाहित हूँ"
+    },
+    "id": "mr_0384ad84971225082e3b10ad",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी अविवाहित आहे",
+    "pronunciation": {
+      "english": "Mi avivahit aahe",
+      "hindi": "मी अविवाहित आहे"
+    },
+    "meaning": {
+      "english": "I am unmarried",
+      "hindi": "मैं अविवाहित हूँ"
+    },
+    "id": "mr_4f1ca959121b378a1fc66b39",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझे लग्न झाले आहे",
+    "pronunciation": {
+      "english": "Majhe lagna zhale aahe",
+      "hindi": "माझे लग्न झाले आहे"
+    },
+    "meaning": {
+      "english": "My marriage has happened / I am married",
+      "hindi": "मेरी शादी हो गई है"
+    },
+    "id": "mr_88fddf6f636e1fe5e8df0c77",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला दोन भाऊ आहेत",
+    "pronunciation": {
+      "english": "Mala don bhau aahet",
+      "hindi": "मला दोन भाऊ आहेत"
+    },
+    "meaning": {
+      "english": "I have two brothers",
+      "hindi": "मेरे दो भाई हैं"
+    },
+    "id": "mr_d81545758c9b4dea92b3e12d",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला एक बहीण आहे",
+    "pronunciation": {
+      "english": "Mala ek bahin aahe",
+      "hindi": "मला एक बहीण आहे"
+    },
+    "meaning": {
+      "english": "I have one sister",
+      "hindi": "मेरी एक बहन है"
+    },
+    "id": "mr_2b0695d173188967671ac3d0",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझ्या बाबांचे नाव रमेश आहे",
+    "pronunciation": {
+      "english": "Majhya babanche nav Ramesh aahe",
+      "hindi": "माझ्या बाबांचे नाव रमेश आहे"
+    },
+    "meaning": {
+      "english": "My father's name is Ramesh",
+      "hindi": "मेरे पिता का नाम रमेश है"
+    },
+    "id": "mr_a88247efe9ad5df8a9f3f65d",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझ्या आईचे नाव सुनीता आहे",
+    "pronunciation": {
+      "english": "Majhya aaiche nav Sunita aahe",
+      "hindi": "माझ्या आईचे नाव सुनीता आहे"
+    },
+    "meaning": {
+      "english": "My mother's name is Sunita",
+      "hindi": "मेरी माता का नाम सुनीता है"
+    },
+    "id": "mr_55c305b814646ebef6b8891e",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी एका कंपनीत काम करतो",
+    "pronunciation": {
+      "english": "Mi eka companyt kam karto",
+      "hindi": "मी एका कंपनीत काम करतो"
+    },
+    "meaning": {
+      "english": "I work in a company",
+      "hindi": "मैं एक कंपनी में काम करता हूँ"
+    },
+    "id": "mr_0ce876722831a6da7b21248a",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला प्रवास करायला आवडतो",
+    "pronunciation": {
+      "english": "Mala pravas karayla avadto",
+      "hindi": "मला प्रवास करायला आवडतो"
+    },
+    "meaning": {
+      "english": "I like to travel",
+      "hindi": "मुझे यात्रा करना पसंद है"
+    },
+    "id": "mr_bb56374c9040a996469b3631",
+    "language": "mr",
+    "category": "introductions",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "तिकीट कुठे मिळेल?",
+    "pronunciation": {
+      "english": "Tikit kuthe milel?",
+      "hindi": "टिकिट कुठे मिलेल?"
+    },
+    "meaning": {
+      "english": "Where can I get a ticket?",
+      "hindi": "टिकट कहां मिलेगा?"
+    },
+    "id": "mr_e6cba4f9fa7b128bb760e2cb",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "डावीकडे वळा",
+    "pronunciation": {
+      "english": "Davikade vala",
+      "hindi": "दावीकड़े वड़ा"
+    },
+    "meaning": {
+      "english": "Turn left",
+      "hindi": "बाएं मुड़ें"
+    },
+    "id": "mr_71ee7f0836bf930c453326bc",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "उजवीकडे वळा",
+    "pronunciation": {
+      "english": "Ujvikade vala",
+      "hindi": "उजवीकड़े वड़ा"
+    },
+    "meaning": {
+      "english": "Turn right",
+      "hindi": "दाएं मुड़ें"
+    },
+    "id": "mr_596b90ea06fb62944a285e2e",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "सरळ जा",
+    "pronunciation": {
+      "english": "Saral ja",
+      "hindi": "सरल जा"
+    },
+    "meaning": {
+      "english": "Go straight",
+      "hindi": "सीधे जाओ"
+    },
+    "id": "mr_753141f6cef9131fa11dc8ec",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "रेल्वे स्टेशन कुठे आहे?",
+    "pronunciation": {
+      "english": "Relve station kuthe aahe?",
+      "hindi": "रेलवे स्टेशन कुठे आहे?"
+    },
+    "meaning": {
+      "english": "Where is the railway station?",
+      "hindi": "रेलवे स्टेशन कहां है?"
+    },
+    "id": "mr_1fb13a06035e57e89152d185",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "बस स्टँड जवळ आहे का?",
+    "pronunciation": {
+      "english": "Bus stand javal aahe ka?",
+      "hindi": "बस स्टैंड जवळ आहे का?"
+    },
+    "meaning": {
+      "english": "Is the bus stand nearby?",
+      "hindi": "क्या बस स्टैंड पास में है?"
+    },
+    "id": "mr_5ce760a8b7540132f1caa265",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "विमानतळ",
+    "pronunciation": {
+      "english": "Vimantal",
+      "hindi": "विमानतल"
+    },
+    "meaning": {
+      "english": "Airport",
+      "hindi": "हवाई अड्डा"
+    },
+    "id": "mr_14a3e9431999f0e5a40ebff6",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला हॉटेल शोधायचे आहे",
+    "pronunciation": {
+      "english": "Mala hotel shodhayche aahe",
+      "hindi": "मला होटल शोधायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to find a hotel",
+      "hindi": "मुझे होटल ढूंढना है"
+    },
+    "id": "mr_b30cb016085de04b358c7d57",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "येथे थांबवा",
+    "pronunciation": {
+      "english": "Yethe thambva",
+      "hindi": "येथे थांबवा"
+    },
+    "meaning": {
+      "english": "Stop here",
+      "hindi": "यहां रोकें"
+    },
+    "id": "mr_719e8ad2d7443d14711f1f97",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "अंतर किती आहे?",
+    "pronunciation": {
+      "english": "Antar kiti aahe?",
+      "hindi": "अंतर किती आहे?"
+    },
+    "meaning": {
+      "english": "What is the distance?",
+      "hindi": "दूरी कितनी है?"
+    },
+    "id": "mr_488f34a71a2397a0057501a0",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मेट्रो स्टेशन कुठे आहे?",
+    "pronunciation": {
+      "english": "metro station kuthe aahe?",
+      "hindi": "मेट्रो स्टेशन कुठे आहे?"
+    },
+    "meaning": {
+      "english": "Where is the metro station?",
+      "hindi": "मेट्रो स्टेशन कहाँ है?"
+    },
+    "id": "mr_00a0fd6789f45232e8482f95",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला टॅक्सी पाहिजे",
+    "pronunciation": {
+      "english": "mala taxi pahije",
+      "hindi": "मला टॅक्सी पाहिजे"
+    },
+    "meaning": {
+      "english": "I want a taxi",
+      "hindi": "मुझे टैक्सी चाहिए"
+    },
+    "id": "mr_c732ffe96aec6c1ddb41de76",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे तिकीट कितीचे आहे?",
+    "pronunciation": {
+      "english": "he ticket kitiche aahe?",
+      "hindi": "हे तिकीट कितीचे आहे?"
+    },
+    "meaning": {
+      "english": "How much is this ticket?",
+      "hindi": "यह टिकट कितने का है?"
+    },
+    "id": "mr_8278d1fa8f72f42c6e3f6aba",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पुढचे स्टेशन कोणते आहे?",
+    "pronunciation": {
+      "english": "pudhche station konte aahe?",
+      "hindi": "पुढचे स्टेशन कोणते आहे?"
+    },
+    "meaning": {
+      "english": "Which is the next station?",
+      "hindi": "अगला स्टेशन कौन सा है?"
+    },
+    "id": "mr_5d1f3789df43e57f14d7cf23",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला विमानतळावर जायचे आहे",
+    "pronunciation": {
+      "english": "mala vimantalavar jayche aahe",
+      "hindi": "मला विमानतळावर जायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to go to the airport",
+      "hindi": "मुझे हवाई अड्डे जाना है"
+    },
+    "id": "mr_c9269a836772f435b14ca2f1",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पूल",
+    "pronunciation": {
+      "english": "pul",
+      "hindi": "पूल"
+    },
+    "meaning": {
+      "english": "Bridge",
+      "hindi": "पुल"
+    },
+    "id": "mr_87c67215a8675928ef7e7886",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "चौक",
+    "pronunciation": {
+      "english": "chauk",
+      "hindi": "चौक"
+    },
+    "meaning": {
+      "english": "Square or intersection",
+      "hindi": "चौक"
+    },
+    "id": "mr_45871a61eef8a69f126eb98b",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "गाडी कधी येईल?",
+    "pronunciation": {
+      "english": "gadi kadhi yeil?",
+      "hindi": "गाडी कधी येईल?"
+    },
+    "meaning": {
+      "english": "When will the vehicle arrive?",
+      "hindi": "गाड़ी कब आएगी?"
+    },
+    "id": "mr_84e3cb069263c8940d1aa298",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "नकाशा दाखवा",
+    "pronunciation": {
+      "english": "nakasha dakhva",
+      "hindi": "नकाशा दाखवा"
+    },
+    "meaning": {
+      "english": "Show the map",
+      "hindi": "नक्शा दिखाओ"
+    },
+    "id": "mr_1f11aef1d53748721d83dde6",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पैसे परत करा",
+    "pronunciation": {
+      "english": "pise parat kara",
+      "hindi": "पैसे परत करा"
+    },
+    "meaning": {
+      "english": "Refund the money",
+      "hindi": "पैसे वापस करें"
+    },
+    "id": "mr_77a012c9fbd6677d4d5c4030",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला डावीकडे जायचे आहे",
+    "pronunciation": {
+      "english": "mala davikade jayche ahe",
+      "hindi": "मला डावीकडे जायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to go to the left",
+      "hindi": "मुझे बाईं ओर जाना है"
+    },
+    "id": "mr_48182fbdd87ecfe16132822a",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला उजवीकडे जायचे आहे",
+    "pronunciation": {
+      "english": "mala ujvikade jayche ahe",
+      "hindi": "मला उजवीकडे जायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to go to the right",
+      "hindi": "मुझे दाईं ओर जाना है"
+    },
+    "id": "mr_9631e36744ec126e8ef6db52",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "कृपया इथे थांबा",
+    "pronunciation": {
+      "english": "krupaya ithe thamba",
+      "hindi": "कृपया इथे थांबा"
+    },
+    "meaning": {
+      "english": "Please stop here",
+      "hindi": "कृपया यहाँ रुकिए"
+    },
+    "id": "mr_a4fbdeb0545e0b50358b5214",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला रेल्वे स्टेशनला जायचे आहे",
+    "pronunciation": {
+      "english": "mala relve steshanla jayche ahe",
+      "hindi": "मला रेल्वे स्टेशनला जायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to go to the railway station",
+      "hindi": "मुझे रेलवे स्टेशन जाना है"
+    },
+    "id": "mr_5a4082ee0e2d1b8fa6380aa7",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "बस कधी सुटणार आहे",
+    "pronunciation": {
+      "english": "bas kadhi sutnar ahe",
+      "hindi": "बस कधी सुटणार आहे"
+    },
+    "meaning": {
+      "english": "When will the bus leave",
+      "hindi": "बस कब छूटेगी"
+    },
+    "id": "mr_955b5ee71ed545d76891ccac",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "विमानतळ किती लांब आहे",
+    "pronunciation": {
+      "english": "vimantal kiti lamb ahe",
+      "hindi": "विमानतळ किती लांब आहे"
+    },
+    "meaning": {
+      "english": "How far is the airport",
+      "hindi": "हवाई अड्डा कितनी दूर है"
+    },
+    "id": "mr_8b9694a9558070f958f4fcfa",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला हॉटेलचा पत्ता हवा आहे",
+    "pronunciation": {
+      "english": "mala hotelcha patta hava ahe",
+      "hindi": "मला हॉटेलचा पत्ता हवा आहे"
+    },
+    "meaning": {
+      "english": "I need the hotel address",
+      "hindi": "मुझे होटल का पता चाहिए"
+    },
+    "id": "mr_5cd53cfe03d3c376cadf2d07",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "टॅक्सी कुठे मिळेल",
+    "pronunciation": {
+      "english": "taksi kuthe milel",
+      "hindi": "टॅक्सी कुठे मिळेल"
+    },
+    "meaning": {
+      "english": "Where can I get a taxi",
+      "hindi": "टैक्सी कहाँ मिलेगी"
+    },
+    "id": "mr_69ccd359ff7b9dc5d36fea2c",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला नकाशा दाखवा",
+    "pronunciation": {
+      "english": "mala nakasha dakva",
+      "hindi": "मला नकाशा दाखवा"
+    },
+    "meaning": {
+      "english": "Show me the map",
+      "hindi": "मुझे नक्शा दिखाओ"
+    },
+    "id": "mr_9f0d3df57bf525a68d317e8f",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला तिकीट हवे आहे",
+    "pronunciation": {
+      "english": "Mala tikit have ahe",
+      "hindi": "मला तिकीट हवे आहे"
+    },
+    "meaning": {
+      "english": "I want a ticket",
+      "hindi": "मुझे टिकट चाहिए"
+    },
+    "id": "mr_785e21538500d921f36a4bd0",
+    "language": "mr",
+    "category": "travel",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "बटाटा",
+    "pronunciation": {
+      "english": "batata",
+      "hindi": "बटाटा"
+    },
+    "meaning": {
+      "english": "potato",
+      "hindi": "आलू"
+    },
+    "id": "mr_7f300fd36ef843c06f27aa43",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "कांदा",
+    "pronunciation": {
+      "english": "kanda",
+      "hindi": "कांदा"
+    },
+    "meaning": {
+      "english": "onion",
+      "hindi": "प्याज"
+    },
+    "id": "mr_2ed9828a34acdb52836979af",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "टोमॅटो",
+    "pronunciation": {
+      "english": "tomato",
+      "hindi": "टोमैटो"
+    },
+    "meaning": {
+      "english": "tomato",
+      "hindi": "टमाटर"
+    },
+    "id": "mr_fc1ea5de7d454c5dda53f745",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "तांदूळ",
+    "pronunciation": {
+      "english": "tandul",
+      "hindi": "तांदूल"
+    },
+    "meaning": {
+      "english": "rice",
+      "hindi": "चावल"
+    },
+    "id": "mr_3c45e76b8153e1562bfb3498",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "डाळ",
+    "pronunciation": {
+      "english": "dal",
+      "hindi": "दाल"
+    },
+    "meaning": {
+      "english": "lentils",
+      "hindi": "दाल"
+    },
+    "id": "mr_7b85f360f911b9c668663238",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "बिलाची पावती द्या",
+    "pronunciation": {
+      "english": "bilachi pavti dya",
+      "hindi": "बिलाची पावती द्या"
+    },
+    "meaning": {
+      "english": "give the bill receipt",
+      "hindi": "बिल की रसीद दीजिए"
+    },
+    "id": "mr_9db6160e0729450af09bf6f9",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "सुट्टे पैसे आहेत का?",
+    "pronunciation": {
+      "english": "sutte paise aahet ka?",
+      "hindi": "सुट्टे पैसे हैं का?"
+    },
+    "meaning": {
+      "english": "do you have change?",
+      "hindi": "खुले पैसे हैं क्या?"
+    },
+    "id": "mr_e39b3278874b45c28973b7b3",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला पिशवी मिळेल का?",
+    "pronunciation": {
+      "english": "mala pishvi milel ka?",
+      "hindi": "मला पिशवी मिलेगी का?"
+    },
+    "meaning": {
+      "english": "will I get a bag?",
+      "hindi": "क्या मुझे थैली मिलेगी?"
+    },
+    "id": "mr_1f43e9caf8339a0123e802f1",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे ताजे आहे का?",
+    "pronunciation": {
+      "english": "he taje aahe ka?",
+      "hindi": "हे ताजे आहे का?"
+    },
+    "meaning": {
+      "english": "is this fresh?",
+      "hindi": "क्या यह ताजा है?"
+    },
+    "id": "mr_012aa7554e5d42a11a0d94c5",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला गोड पाहिजे",
+    "pronunciation": {
+      "english": "mala god pahije",
+      "hindi": "मला गोड पाहिजे"
+    },
+    "meaning": {
+      "english": "I want something sweet",
+      "hindi": "मुझे मीठा चाहिए"
+    },
+    "id": "mr_c04d6b093ca9f69409be020a",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "मिर्ची",
+    "pronunciation": {
+      "english": "mirchi",
+      "hindi": "मिर्ची"
+    },
+    "meaning": {
+      "english": "chili",
+      "hindi": "मिर्च"
+    },
+    "id": "mr_aeae06a12b7077002d07bb1e",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "लिंबू",
+    "pronunciation": {
+      "english": "limbu",
+      "hindi": "लिंबू"
+    },
+    "meaning": {
+      "english": "lemon",
+      "hindi": "नींबू"
+    },
+    "id": "mr_9b0485aa8483b12a217a7fe3",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "मीठ",
+    "pronunciation": {
+      "english": "meeth",
+      "hindi": "मीठ"
+    },
+    "meaning": {
+      "english": "salt",
+      "hindi": "नमक"
+    },
+    "id": "mr_974a38e03c4a37528e7227df",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "साखर",
+    "pronunciation": {
+      "english": "sakhar",
+      "hindi": "साखर"
+    },
+    "meaning": {
+      "english": "sugar",
+      "hindi": "चीनी"
+    },
+    "id": "mr_d1dba05d6f1b22084beb2f7e",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "तेल",
+    "pronunciation": {
+      "english": "tel",
+      "hindi": "तेल"
+    },
+    "meaning": {
+      "english": "oil",
+      "hindi": "तेल"
+    },
+    "id": "mr_f63bc0e6ca5cb12644c9d473",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे किती रुपयांचे आहे?",
+    "pronunciation": {
+      "english": "he kiti rupyanche aahe?",
+      "hindi": "हे किती रुपयांचे आहे?"
+    },
+    "meaning": {
+      "english": "how much does this cost?",
+      "hindi": "यह कितने रुपये का है?"
+    },
+    "id": "mr_f5dcd54be683ba5712d640da",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला पाकीट हवे आहे",
+    "pronunciation": {
+      "english": "mala pakit have aahe",
+      "hindi": "मला पाकीट हवे आहे"
+    },
+    "meaning": {
+      "english": "i want a packet",
+      "hindi": "मुझे पैकेट चाहिए"
+    },
+    "id": "mr_8f440b1c342d13efa490f552",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मलै जास्त तिखट नको",
+    "pronunciation": {
+      "english": "malai jaast tikhat nako",
+      "hindi": "मलै जास्त तिखट नको"
+    },
+    "meaning": {
+      "english": "i do not want it too spicy",
+      "hindi": "मुझे ज़्यादा तीखा नहीं चाहिए"
+    },
+    "id": "mr_de7b5f38758d1acf9a23e960",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे चांगले आहे",
+    "pronunciation": {
+      "english": "he changle aahe",
+      "hindi": "हे चांगले आहे"
+    },
+    "meaning": {
+      "english": "this is good",
+      "hindi": "यह अच्छा है"
+    },
+    "id": "mr_643d0a8b4216186fc4132b8f",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "दुसरे दाखवा",
+    "pronunciation": {
+      "english": "dusre dakhwa",
+      "hindi": "दुसरे दाखवा"
+    },
+    "meaning": {
+      "english": "show another one",
+      "hindi": "दूसरा दिखाओ"
+    },
+    "id": "mr_bc6db11181d9ae776095b979",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "भाजीपाला",
+    "pronunciation": {
+      "english": "bhajipala",
+      "hindi": "भाजीपाला"
+    },
+    "meaning": {
+      "english": "vegetables",
+      "hindi": "सब्जियां"
+    },
+    "id": "mr_c64d0731aa8f96b4e18a1e45",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "फळे",
+    "pronunciation": {
+      "english": "phale",
+      "hindi": "फळे"
+    },
+    "meaning": {
+      "english": "fruits",
+      "hindi": "फल"
+    },
+    "id": "mr_6acf90bfcb00e17630c7b206",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "दही",
+    "pronunciation": {
+      "english": "dahi",
+      "hindi": "दही"
+    },
+    "meaning": {
+      "english": "curd / yogurt",
+      "hindi": "दही"
+    },
+    "id": "mr_99ee73da26365630b8eb306e",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "तूप",
+    "pronunciation": {
+      "english": "tup",
+      "hindi": "तूप"
+    },
+    "meaning": {
+      "english": "ghee",
+      "hindi": "घी"
+    },
+    "id": "mr_8db64dac7c263c78b939d77d",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "गव्हाचे पीठ",
+    "pronunciation": {
+      "english": "ghavache pith",
+      "hindi": "गव्हाचे पीठ"
+    },
+    "meaning": {
+      "english": "wheat flour",
+      "hindi": "गेहूं का आटा"
+    },
+    "id": "mr_273bb605749b8191b056b4ef",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे मला आवडले",
+    "pronunciation": {
+      "english": "he mala avadle",
+      "hindi": "हे मला आवडले"
+    },
+    "meaning": {
+      "english": "I liked this",
+      "hindi": "मुझे यह पसंद आया"
+    },
+    "id": "mr_fe459bb2acfcd1301e93a658",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला पावती द्या",
+    "pronunciation": {
+      "english": "mala pavati dya",
+      "hindi": "मला पावती द्या"
+    },
+    "meaning": {
+      "english": "give me the receipt",
+      "hindi": "मुझे रसीद दीजिए"
+    },
+    "id": "mr_51cbdb6c3d8fac9c1bdbdf83",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे खूप महाग आहे",
+    "pronunciation": {
+      "english": "he khup mahag ahe",
+      "hindi": "हे खूप महाग आहे"
+    },
+    "meaning": {
+      "english": "this is very expensive",
+      "hindi": "यह बहुत महंगा है"
+    },
+    "id": "mr_ee030cf9859b245f0f830fa0",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "यात थोडे कमी करा",
+    "pronunciation": {
+      "english": "yat thode kami kara",
+      "hindi": "यात थोडे कमी करा"
+    },
+    "meaning": {
+      "english": "reduce a bit in this (bargain)",
+      "hindi": "इसमें थोड़ा कम कीजिए"
+    },
+    "id": "mr_609a2fa0fdd292a86b445d08",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला हे खरेदी करायचे आहे",
+    "pronunciation": {
+      "english": "mala he kharedi karayche ahe",
+      "hindi": "मला हे खरेदी करायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to buy this",
+      "hindi": "मुझे यह खरीदना है"
+    },
+    "id": "mr_13ccb55495f1770f05071a26",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "आंबा",
+    "pronunciation": {
+      "english": "amba",
+      "hindi": "आंबा"
+    },
+    "meaning": {
+      "english": "mango",
+      "hindi": "आम"
+    },
+    "id": "mr_b96329bd5fcf2a25bc2b5a87",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "केळे",
+    "pronunciation": {
+      "english": "kele",
+      "hindi": "केले"
+    },
+    "meaning": {
+      "english": "banana",
+      "hindi": "केला"
+    },
+    "id": "mr_aa4755ca5fafae0255c18d25",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "सफरचंद",
+    "pronunciation": {
+      "english": "sapharchand",
+      "hindi": "सफरचंद"
+    },
+    "meaning": {
+      "english": "apple",
+      "hindi": "सेब"
+    },
+    "id": "mr_6c8e43358d1d16d6a48d7454",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "चॉकलेट",
+    "pronunciation": {
+      "english": "chocklet",
+      "hindi": "चॉकलेट"
+    },
+    "meaning": {
+      "english": "chocolate",
+      "hindi": "चॉकलेट"
+    },
+    "id": "mr_08e08de7a86f721a104e0b21",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "बिस्कीट",
+    "pronunciation": {
+      "english": "biskit",
+      "hindi": "बिस्किट"
+    },
+    "meaning": {
+      "english": "biscuit",
+      "hindi": "बिस्कुट"
+    },
+    "id": "mr_2d1dd820f0956c74902bcaa7",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ब्रेड",
+    "pronunciation": {
+      "english": "bred",
+      "hindi": "ब्रेड"
+    },
+    "meaning": {
+      "english": "bread",
+      "hindi": "ब्रेड"
+    },
+    "id": "mr_dc05c0575b3d7ca4101a4ae1",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "हे मॉल कुठे आहे?",
+    "pronunciation": {
+      "english": "he mol kuthe aahe?",
+      "hindi": "हे मॉल कुठे आहे?"
+    },
+    "meaning": {
+      "english": "Where is this mall?",
+      "hindi": "यह मॉल कहाँ है?"
+    },
+    "id": "mr_6adaaeafa0dd541282411212",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला हे पाहायचे आहे",
+    "pronunciation": {
+      "english": "mala he pahayche aahe",
+      "hindi": "मला हे पाहायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to see this",
+      "hindi": "मैं इसे देखना चाहता हूँ"
+    },
+    "id": "mr_ae62a0375a61cdafede5cd33",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला कार्डने पेमेंट करायचे आहे",
+    "pronunciation": {
+      "english": "mala kardne pement karayche aahe",
+      "hindi": "मला कार्डने पेमेंट करायचे आहे"
+    },
+    "meaning": {
+      "english": "I want to pay by card",
+      "hindi": "मुझे कार्ड से भुगतान करना है"
+    },
+    "id": "mr_ae9d4c4b90fa2430acb63899",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "बटाटे",
+    "pronunciation": {
+      "english": "batate",
+      "hindi": "बटाटे"
+    },
+    "meaning": {
+      "english": "potatoes",
+      "hindi": "आलू"
+    },
+    "id": "mr_14f4b2821617e7e8c3b3147c",
+    "language": "mr",
+    "category": "shopping",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "भाडे",
+    "pronunciation": {
+      "english": "Bhade",
+      "hindi": "भाड़े"
+    },
+    "meaning": {
+      "english": "Rent",
+      "hindi": "किराया"
+    },
+    "id": "mr_2136996b8988bd12fd03c665",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "मालक",
+    "pronunciation": {
+      "english": "Malak",
+      "hindi": "मालक"
+    },
+    "meaning": {
+      "english": "Landlord",
+      "hindi": "मकान मालिक"
+    },
+    "id": "mr_ba6236eaddc1fb5db03358fe",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "खोली",
+    "pronunciation": {
+      "english": "Kholi",
+      "hindi": "खोली"
+    },
+    "meaning": {
+      "english": "Room",
+      "hindi": "कमरा"
+    },
+    "id": "mr_b30a3f7272caf565ad3d9e27",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "फ्लॅट",
+    "pronunciation": {
+      "english": "Flat",
+      "hindi": "फ्लैट"
+    },
+    "meaning": {
+      "english": "Apartment",
+      "hindi": "फ्लैट"
+    },
+    "id": "mr_687b5b523540bc7c54661f02",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "डिपॉझिट",
+    "pronunciation": {
+      "english": "Deposit",
+      "hindi": "डिपॉजिट"
+    },
+    "meaning": {
+      "english": "Deposit",
+      "hindi": "डिपाजिट"
+    },
+    "id": "mr_7cb8aac9feceb4d6f5fbed3d",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "भाडे क ित आहे?",
+    "pronunciation": {
+      "english": "Bhade kiti aahe?",
+      "hindi": "भाड़े किती आहे?"
+    },
+    "meaning": {
+      "english": "How much is the rent?",
+      "hindi": "किराया कितना है?"
+    },
+    "id": "mr_8b149497333e6a3dfd7ea04d",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला खोली पाहायची आहे",
+    "pronunciation": {
+      "english": "Mala kholi pahaychi aahe",
+      "hindi": "मला खोली पाहायची आहे"
+    },
+    "meaning": {
+      "english": "I want to see the room",
+      "hindi": "मुझे कमरा देखना है"
+    },
+    "id": "mr_e1ef982311df1c36e513b015",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "येथे वीज बिल किती येते?",
+    "pronunciation": {
+      "english": "Yethe vij bil kiti yete?",
+      "hindi": "येथे वीज बिल किती येते?"
+    },
+    "meaning": {
+      "english": "How much is the electricity bill here?",
+      "hindi": "यहाँ बिजली का बिल कितना आता है?"
+    },
+    "id": "mr_d0d1e5efd8f3efed6b752ba1",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "करार किती महिन्यांचा आहे?",
+    "pronunciation": {
+      "english": "Karar kiti mahinyancha aahe?",
+      "hindi": "करार किती महिन्यांचा आहे?"
+    },
+    "meaning": {
+      "english": "How many months is the agreement for?",
+      "hindi": "करार कितने महीनों का है?"
+    },
+    "id": "mr_06a73f352d6b6b870be1de0a",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पाण्याची सोय कशी आहे?",
+    "pronunciation": {
+      "english": "Panyachi soy kashi aahe?",
+      "hindi": "पानीची सोय कशी आहे?"
+    },
+    "meaning": {
+      "english": "How is the water arrangement?",
+      "hindi": "पानी की व्यवस्था कैसी है?"
+    },
+    "id": "mr_6a33507a4169045fdcdd287b",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "भाडे किती आहे?",
+    "pronunciation": {
+      "english": "Bhade kiti aahe?",
+      "hindi": "भाड़े किती आहे?"
+    },
+    "meaning": {
+      "english": "How much is the rent?",
+      "hindi": "किराया कितना है?"
+    },
+    "id": "mr_9f0ebd78494cac889191af81",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "चावी",
+    "pronunciation": {
+      "english": "chaavi",
+      "hindi": "चावी"
+    },
+    "meaning": {
+      "english": "key",
+      "hindi": "चाबी"
+    },
+    "id": "mr_31bdb2f03d0266ece25f96c6",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "मालकीण",
+    "pronunciation": {
+      "english": "maalkin",
+      "hindi": "मालकिन"
+    },
+    "meaning": {
+      "english": "landlady",
+      "hindi": "मकान मालकिन"
+    },
+    "id": "mr_c0ab12966b0ba8f33b87f828",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पाण्याची टंचाई आहे का?",
+    "pronunciation": {
+      "english": "paanyachi tanchai aahe ka?",
+      "hindi": "पाण्याची टंचाई आहे का?"
+    },
+    "meaning": {
+      "english": "Is there a water shortage?",
+      "hindi": "क्या पानी की कमी है?"
+    },
+    "id": "mr_0bc8e04626be7b081f453dca",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "वीज बिल समाविष्ट आहे का?",
+    "pronunciation": {
+      "english": "veej bil samavisht aahe ka?",
+      "hindi": "वीज बिल समाविष्ट है का?"
+    },
+    "meaning": {
+      "english": "Is the electricity bill included?",
+      "hindi": "क्या बिजली का बिल शामिल है?"
+    },
+    "id": "mr_7cca717d6c92ebeaa4baf96c",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "सोसायटी",
+    "pronunciation": {
+      "english": "society",
+      "hindi": "सोसायटी"
+    },
+    "meaning": {
+      "english": "society / housing complex",
+      "hindi": "सोसायटी / आवास परिसर"
+    },
+    "id": "mr_b941c8c8e0dfcbd543aed569",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी उद्या भाडे देईन.",
+    "pronunciation": {
+      "english": "mee udya bhaade dein.",
+      "hindi": "मी उद्या भाडे देईन."
+    },
+    "meaning": {
+      "english": "I will pay the rent tomorrow.",
+      "hindi": "मैं कल किराया दूंगा।"
+    },
+    "id": "mr_5b453fb19a0c14d01a974bdc",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "नियम",
+    "pronunciation": {
+      "english": "niyam",
+      "hindi": "नियम"
+    },
+    "meaning": {
+      "english": "rules",
+      "hindi": "नियम"
+    },
+    "id": "mr_013ad093cb9f8fdef99ed58b",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "येथे पार्किंग आहे का?",
+    "pronunciation": {
+      "english": "yethe parking aahe ka?",
+      "hindi": "येथे पार्किंग आहे का?"
+    },
+    "meaning": {
+      "english": "Is there parking here?",
+      "hindi": "क्या यहाँ पार्किंग है?"
+    },
+    "id": "mr_14b7f0e1632175ee034a8d88",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "अट",
+    "pronunciation": {
+      "english": "at",
+      "hindi": "अट"
+    },
+    "meaning": {
+      "english": "condition / term",
+      "hindi": "शर्त"
+    },
+    "id": "mr_81eedd4cf000f9c67bf43b87",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला कराराची प्रत हवी आहे.",
+    "pronunciation": {
+      "english": "mala karaarachi prat havi aahe.",
+      "hindi": "मला कराराची प्रत हवी आहे."
+    },
+    "meaning": {
+      "english": "I want a copy of the agreement.",
+      "hindi": "मुझे समझौते की प्रति चाहिए।"
+    },
+    "id": "mr_f2fcad54bc2a6785a43ab1be",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "सुरक्षितता",
+    "pronunciation": {
+      "english": "surakshitatā",
+      "hindi": "सुरक्षितता"
+    },
+    "meaning": {
+      "english": "security",
+      "hindi": "सुरक्षा"
+    },
+    "id": "mr_7c4ddaebbd1ea2183235852e",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "दुरुस्ती",
+    "pronunciation": {
+      "english": "durustī",
+      "hindi": "दुरुस्ती"
+    },
+    "meaning": {
+      "english": "maintenance / repair",
+      "hindi": "मरम्मत"
+    },
+    "id": "mr_b808052604fcb1ffe1697c0a",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पाण्याची टाकी कुठे आहे?",
+    "pronunciation": {
+      "english": "pāṇyācī ṭākī kuṭhe āhe?",
+      "hindi": "पाण्याची टाकी कुठे आहे?"
+    },
+    "meaning": {
+      "english": "Where is the water tank?",
+      "hindi": "पानी की टंकी कहाँ है?"
+    },
+    "id": "mr_bd9e3685bdb8aa1a3b7c9d9d",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "येथे पाळीव प्राणी चालतात का?",
+    "pronunciation": {
+      "english": "ye-the pāḷīv prāṇī cālatāt kā?",
+      "hindi": "येथे पाळीव प्राणी चालतात का?"
+    },
+    "meaning": {
+      "english": "Are pets allowed here?",
+      "hindi": "क्या यहाँ पालतू जानवर अनुमति हैं?"
+    },
+    "id": "mr_aa2788d6f15334a693e7063d",
+    "language": "mr",
+    "category": "renting",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पोलिसांना फोन करा",
+    "pronunciation": {
+      "english": "Polisanna phon kara",
+      "hindi": "पुलिसन्ना फोन करा"
+    },
+    "meaning": {
+      "english": "Call the police",
+      "hindi": "पुलिस को फोन करें"
+    },
+    "id": "mr_7403958896b069671e1ed160",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला वाचवा",
+    "pronunciation": {
+      "english": "Mala vachava",
+      "hindi": "मला वाचवा"
+    },
+    "meaning": {
+      "english": "Save me",
+      "hindi": "मुझे बचाओ"
+    },
+    "id": "mr_253364d5ab4ec0eef18dcbbc",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "आज्ञा द्या, मला मदत हवी आहे",
+    "pronunciation": {
+      "english": "Mala madat havi ahe",
+      "hindi": "मला मदत हवी आहे"
+    },
+    "meaning": {
+      "english": "I need help",
+      "hindi": "मुझे मदद चाहिए"
+    },
+    "id": "mr_4f6667726c63a3d9daf6c5ab",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "अग्निवामक दल बोलाव",
+    "pronunciation": {
+      "english": "Agnishamak dal bolava",
+      "hindi": "अग्निशामक दल बोलावा"
+    },
+    "meaning": {
+      "english": "Call the fire brigade",
+      "hindi": "दमकल विभाग को बुलाओ"
+    },
+    "id": "mr_4b3d54166a364c3ac1b45f18",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला धोका आहे",
+    "pronunciation": {
+      "english": "Mala dhoka ahe",
+      "hindi": "मला धोका आहे"
+    },
+    "meaning": {
+      "english": "I am in danger",
+      "hindi": "मुझे खतरा है"
+    },
+    "id": "mr_7d971ecab1f3b8713f4dc592",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "लवकर डॉक्टर बोलवा",
+    "pronunciation": {
+      "english": "Lavkar doctor bolva",
+      "hindi": "लवकर डॉक्टर बोलवा"
+    },
+    "meaning": {
+      "english": "Call a doctor quickly",
+      "hindi": "जल्दी डॉक्टर बुलाओ"
+    },
+    "id": "mr_c832f50a337c0ac7001db8dd",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझी बॅग चोरी झाली आहे",
+    "pronunciation": {
+      "english": "Mazhi bag chori zhali ahe",
+      "hindi": "माझी बॅग चोरी झाली आहे"
+    },
+    "meaning": {
+      "english": "My bag has been stolen",
+      "hindi": "मेरा बैग चोरी हो गया है"
+    },
+    "id": "mr_89a103b14b599486dd7268e2",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मी रस्ता विसरलो आहे",
+    "pronunciation": {
+      "english": "Mi rasta visarlo ahe",
+      "hindi": "मी रस्ता विसरलो आहे"
+    },
+    "meaning": {
+      "english": "I am lost",
+      "hindi": "मैं रास्ता भूल गया हूँ"
+    },
+    "id": "mr_bdd5ccc4ac38b04b355907e3",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "थांबा!",
+    "pronunciation": {
+      "english": "Thamba!",
+      "hindi": "थांबा!"
+    },
+    "meaning": {
+      "english": "Stop!",
+      "hindi": "रुको!"
+    },
+    "id": "mr_2f87296fad41359b62848b59",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "येथे अपघात झाला आहे",
+    "pronunciation": {
+      "english": "Yethe apghat zhala ahe",
+      "hindi": "येथे अपघात झाला आहे"
+    },
+    "meaning": {
+      "english": "There has been an accident here",
+      "hindi": "यहाँ दुर्घटना हुई है"
+    },
+    "id": "mr_39a88e08beb6915cb189da04",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "चोरी झाली आहे",
+    "pronunciation": {
+      "english": "chori zhali ahe",
+      "hindi": "चोरी झाली आहे"
+    },
+    "meaning": {
+      "english": "There has been a theft",
+      "hindi": "चोरी हो गई है"
+    },
+    "id": "mr_84c7533ab90f7584b01076d1",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझा पासपोर्ट हरवला आहे",
+    "pronunciation": {
+      "english": "mazha passport harawala ahe",
+      "hindi": "माझा पासपोर्ट हरवला आहे"
+    },
+    "meaning": {
+      "english": "My passport is lost",
+      "hindi": "मेरा पासपोर्ट खो गया है"
+    },
+    "id": "mr_961330cbb74d1c1f3f411cb9",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला श्वास घ्यायला त्रास होतोय",
+    "pronunciation": {
+      "english": "mala shwas ghyayla tras hotoy",
+      "hindi": "मला श्वास घ्यायला त्रास होतोय"
+    },
+    "meaning": {
+      "english": "I am having trouble breathing",
+      "hindi": "मुझे सांस लेने में तकलीफ हो रही है"
+    },
+    "id": "mr_211e501ce470757caddf4f78",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला चक्कर येत आहे",
+    "pronunciation": {
+      "english": "mala chakkar yet ahe",
+      "hindi": "मला चक्कर येत आहे"
+    },
+    "meaning": {
+      "english": "I am feeling dizzy",
+      "hindi": "मुझे चक्कर आ रहा है"
+    },
+    "id": "mr_f4e4d05237fd57569283cbb3",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "येथे रक्तस्त्राव होत आहे",
+    "pronunciation": {
+      "english": "yethe raktasrav hot ahe",
+      "hindi": "येथे रक्तस्त्राव होत आहे"
+    },
+    "meaning": {
+      "english": "There is bleeding here",
+      "hindi": "यहाँ खून बह रहा है"
+    },
+    "id": "mr_31770572085987c3ec1ad73c",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला ऍम्बुलन्स हवी आहे",
+    "pronunciation": {
+      "english": "mala ambulance havi ahe",
+      "hindi": "मला ऍम्बुलन्स हवी आहे"
+    },
+    "meaning": {
+      "english": "I need an ambulance",
+      "hindi": "मुझे एम्बुलेंस चाहिए"
+    },
+    "id": "mr_1afd10166a2f07fb4156f215",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "जवळचे हॉस्पिटल कुठे आहे?",
+    "pronunciation": {
+      "english": "jawalche hospital kuthe ahe?",
+      "hindi": "जवळचे हॉस्पिटल कुठे आहे?"
+    },
+    "meaning": {
+      "english": "Where is the nearest hospital?",
+      "hindi": "नज़दीकी अस्पताल कहाँ है?"
+    },
+    "id": "mr_ecfcd773fcafb848711a5b78",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला माझ्या कुटुंबाशी संपर्क साधायचा आहे",
+    "pronunciation": {
+      "english": "mala majhya kutumbashi sampark sadhaycha ahe",
+      "hindi": "मला माझ्या कुटुंबाशी संपर्क साधायचा आहे"
+    },
+    "meaning": {
+      "english": "I need to contact my family",
+      "hindi": "मुझे अपने परिवार से संपर्क करना है"
+    },
+    "id": "mr_6ecff426e2392cc2f7d05cc0",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "कृपया शांत राहा",
+    "pronunciation": {
+      "english": "krupaya shant raha",
+      "hindi": "कृपया शांत राहा"
+    },
+    "meaning": {
+      "english": "Please stay calm",
+      "hindi": "कृपया शांत रहें"
+    },
+    "id": "mr_a49641f794e80cfa76242669",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला धोका नाही आहे",
+    "pronunciation": {
+      "english": "mala dhoka nahi ahe",
+      "hindi": "मला धोका नाही आहे"
+    },
+    "meaning": {
+      "english": "I am not in danger",
+      "hindi": "मुझे खतरा नहीं है"
+    },
+    "id": "mr_3847e52b30fdfdfd453d22fa",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला पोलिसांना बोलावायचे आहे",
+    "pronunciation": {
+      "english": "Mala polisanna bolavayche ahe",
+      "hindi": "मला पुलिसन्ना बोलावचे आहे"
+    },
+    "meaning": {
+      "english": "I need to call the police",
+      "hindi": "मुझे पुलिस को बुलाना है"
+    },
+    "id": "mr_8bc7bb146250e7797b10e12d",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "माझा फोन हरवला आहे",
+    "pronunciation": {
+      "english": "Mazha phon haravala ahe",
+      "hindi": "माझा फोन हरवला आहे"
+    },
+    "meaning": {
+      "english": "My phone is lost",
+      "hindi": "मेरा फोन खो गया है"
+    },
+    "id": "mr_baa7ff57d7114e6be4de71ea",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "आग",
+    "pronunciation": {
+      "english": "Aag",
+      "hindi": "आग"
+    },
+    "meaning": {
+      "english": "Fire",
+      "hindi": "आग"
+    },
+    "id": "mr_69f00f689a6a2dd032c79378",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला मदत करू शकाल का?",
+    "pronunciation": {
+      "english": "Mala madat karu shakal ka?",
+      "hindi": "मला मदत करू शकाल का?"
+    },
+    "meaning": {
+      "english": "Can you help me?",
+      "hindi": "क्या आप मेरी मदद कर सकते हैं?"
+    },
+    "id": "mr_9c9e536a18b6b663c468fc24",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "मला इमर्जन्सी आहे",
+    "pronunciation": {
+      "english": "Mala emergency ahe",
+      "hindi": "मला इमर्जेंसी आहे"
+    },
+    "meaning": {
+      "english": "I have an emergency",
+      "hindi": "मुझे इमरजेंसी है"
+    },
+    "id": "mr_5abab1aa55882e72055dcf5c",
+    "language": "mr",
+    "category": "emergencies",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "खाणे",
+    "pronunciation": {
+      "english": "khane",
+      "hindi": "खाने"
+    },
+    "meaning": {
+      "english": "to eat",
+      "hindi": "खाना"
+    },
+    "id": "mr_0f5ac778767103666bb8433c",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पिणे",
+    "pronunciation": {
+      "english": "pine",
+      "hindi": "पिणे"
+    },
+    "meaning": {
+      "english": "to drink",
+      "hindi": "पीना"
+    },
+    "id": "mr_4f909dbf4bbd6d33c00dfa7d",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "करणε",
+    "pronunciation": {
+      "english": "karne",
+      "hindi": "करणे"
+    },
+    "meaning": {
+      "english": "to do",
+      "hindi": "करना"
+    },
+    "id": "mr_098714abb7bca4ac40784119",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "जाणे",
+    "pronunciation": {
+      "english": "jane",
+      "hindi": "जाने"
+    },
+    "meaning": {
+      "english": "to go",
+      "hindi": "जाना"
+    },
+    "id": "mr_b08ec092aab68a161f82062d",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "येणे",
+    "pronunciation": {
+      "english": "yene",
+      "hindi": "येणे"
+    },
+    "meaning": {
+      "english": "to come",
+      "hindi": "आना"
+    },
+    "id": "mr_d1d1a0001e22fb661c47ef5f",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "वर जा",
+    "pronunciation": {
+      "english": "var ja",
+      "hindi": "वर जा"
+    },
+    "meaning": {
+      "english": "go up",
+      "hindi": "ऊपर जाओ"
+    },
+    "id": "mr_2b8872bf650ffa386d0c01e2",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "खाली बसा",
+    "pronunciation": {
+      "english": "khali basa",
+      "hindi": "खाली बसा"
+    },
+    "meaning": {
+      "english": "sit down",
+      "hindi": "नीचे बैठो"
+    },
+    "id": "mr_25ebea5c3282f084d77f757f",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "पळणे",
+    "pronunciation": {
+      "english": "palne",
+      "hindi": "पलने"
+    },
+    "meaning": {
+      "english": "to run",
+      "hindi": "दौड़ना"
+    },
+    "id": "mr_5a8f4bb2c5174fd9feb74bd2",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "वाचणे",
+    "pronunciation": {
+      "english": "vachne",
+      "hindi": "वाचने"
+    },
+    "meaning": {
+      "english": "to read",
+      "hindi": "पढ़ना"
+    },
+    "id": "mr_4f92da3879e206a956e0f1be",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "phrase",
+    "native_text": "लिहिणे",
+    "pronunciation": {
+      "english": "lihine",
+      "hindi": "लिहिणे"
+    },
+    "meaning": {
+      "english": "to write",
+      "hindi": "लिखना"
+    },
+    "id": "mr_5cd70d212e3d7c7f99edb94d",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "बोलणे",
+    "pronunciation": {
+      "english": "bolane",
+      "hindi": "बोलने"
+    },
+    "meaning": {
+      "english": "to speak",
+      "hindi": "बोलना"
+    },
+    "id": "mr_36bf262d930194da3d923d3b",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "ऐकणे",
+    "pronunciation": {
+      "english": "aikane",
+      "hindi": "ऐकने"
+    },
+    "meaning": {
+      "english": "to listen",
+      "hindi": "सुनना"
+    },
+    "id": "mr_2f2ee780747f44345b3db2fd",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पहाणे",
+    "pronunciation": {
+      "english": "pahane",
+      "hindi": "पहाने"
+    },
+    "meaning": {
+      "english": "to watch",
+      "hindi": "देखना"
+    },
+    "id": "mr_7d49dab169328512be55494e",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "घेणे",
+    "pronunciation": {
+      "english": "ghene",
+      "hindi": "घेने"
+    },
+    "meaning": {
+      "english": "to take",
+      "hindi": "लेना"
+    },
+    "id": "mr_5439d7e132b3fab379ff84a9",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "दणे",
+    "pronunciation": {
+      "english": "dene",
+      "hindi": "देने"
+    },
+    "meaning": {
+      "english": "to give",
+      "hindi": "देना"
+    },
+    "id": "mr_c24077efaf80425a6cc05a47",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "बसणे",
+    "pronunciation": {
+      "english": "basane",
+      "hindi": "बसने"
+    },
+    "meaning": {
+      "english": "to sit",
+      "hindi": "बैठना"
+    },
+    "id": "mr_b4ca5a8f07ef22ae9b1a5c94",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "उठणे",
+    "pronunciation": {
+      "english": "uthane",
+      "hindi": "उठने"
+    },
+    "meaning": {
+      "english": "to get up",
+      "hindi": "उठना"
+    },
+    "id": "mr_644986fe2e461be5c81a8c05",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "झोपणे",
+    "pronunciation": {
+      "english": "jhopane",
+      "hindi": "झोपने"
+    },
+    "meaning": {
+      "english": "to sleep",
+      "hindi": "सोना"
+    },
+    "id": "mr_381a8ed96b423cadb4206902",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "हंसणे",
+    "pronunciation": {
+      "english": "hasane",
+      "hindi": "हंसने"
+    },
+    "meaning": {
+      "english": "to laugh",
+      "hindi": "हंसना"
+    },
+    "id": "mr_a0421695193750d1060758c4",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "रडणे",
+    "pronunciation": {
+      "english": "radane",
+      "hindi": "रडने"
+    },
+    "meaning": {
+      "english": "to cry",
+      "hindi": "रोना"
+    },
+    "id": "mr_717a4ebd461192e3ab2eefe4",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "पाहणे",
+    "pronunciation": {
+      "english": "pahane",
+      "hindi": "पाहने"
+    },
+    "meaning": {
+      "english": "to watch",
+      "hindi": "देखना"
+    },
+    "id": "mr_7f2bba97076230964e971547",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "शिकणे",
+    "pronunciation": {
+      "english": "shikane",
+      "hindi": "शिकने"
+    },
+    "meaning": {
+      "english": "to learn",
+      "hindi": "सीखना"
+    },
+    "id": "mr_4c4fb1b9b748534385f5d0b1",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "बनवणे",
+    "pronunciation": {
+      "english": "banavane",
+      "hindi": "बनवणे"
+    },
+    "meaning": {
+      "english": "to make",
+      "hindi": "बनाना"
+    },
+    "id": "mr_a4976d0b78c68a4a0f8e8c79",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "शोधणे",
+    "pronunciation": {
+      "english": "shodhane",
+      "hindi": "शोधने"
+    },
+    "meaning": {
+      "english": "to search",
+      "hindi": "ढूँढना"
+    },
+    "id": "mr_178ad1174faae41379078d7a",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  },
+  {
+    "type": "word",
+    "native_text": "थकणे",
+    "pronunciation": {
+      "english": "thakane",
+      "hindi": "थकने"
+    },
+    "meaning": {
+      "english": "to get tired",
+      "hindi": "थकना"
+    },
+    "id": "mr_5b51551744278810ab7f2914",
+    "language": "mr",
+    "category": "verbs",
+    "difficulty": "beginner"
+  }
+]
