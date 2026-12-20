@@ -1,3 +1,4 @@
+import os
 import uuid
 import json
 import logging
@@ -23,27 +24,38 @@ from app.gemini_service import (
 )
 
 
+
 app = FastAPI(
     title="BhashaBridge API",
     description="AI-powered Indian language learning companion",
     version="0.4.0",
 )
+
 app.include_router(vocabulary_router)
+
+# Allowed frontend origins for local development
+allowed_origins = [
+    "http://localhost:4173",
+    "http://127.0.0.1:4173",
+]
+
+# Add production frontend URL
+production_origin = os.getenv("FRONTEND_URL")
+
+if production_origin:
+    allowed_origins.append(production_origin.rstrip("/"))
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:4173",
-        "http://127.0.0.1:4173",
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 # Temporary in-memory session storage.
 # Sessions disappear when the backend restarts.
 sessions: dict[str, dict] = {}
-
 
 class SessionCreateRequest(BaseModel):
     language: LanguageCode = "mr"
