@@ -7,9 +7,10 @@ from dotenv import load_dotenv
 from google import genai
 from pydantic import BaseModel, Field
 
-from app.prompts import SCENARIOS
+from app.prompts import SCENARIOS, LEARNING_ASSISTANCE_PROMPT
 
 
+# Load environment variables
 ENV_PATH = Path(__file__).resolve().parents[1] / ".env"
 load_dotenv(ENV_PATH)
 
@@ -22,23 +23,52 @@ if not API_KEY:
 client = genai.Client(api_key=API_KEY)
 
 
+# Suggested reply schema
+class SuggestedReply(BaseModel):
+    marathi: str = Field(
+        description="Suggested reply in natural Marathi"
+    )
+    hindi: str = Field(
+        description="Hindi translation of the suggested reply"
+    )
+    english: str = Field(
+        description="English translation of the suggested reply"
+    )
+
+
+# Structured Gemini response schema
 class GeminiResponse(BaseModel):
     marathi_response: str = Field(
         description="The character's spoken reply in Marathi"
     )
+
     hindi_explanation: str = Field(
-        description="Hindi meaning of the Marathi reply"
+        description="Hindi translation of the Marathi reply"
     )
+
+    english_translation: str = Field(
+        description="English translation of the Marathi reply"
+    )
+
     correction: Optional[str] = Field(
         default=None,
         description="Corrected Marathi version of the learner's sentence, if needed"
     )
+
     natural_phrase: Optional[str] = Field(
         default=None,
         description="A more natural Marathi expression, if useful"
     )
 
+    suggested_replies: list[SuggestedReply] = Field(
+        description=(
+            "Three contextual Marathi replies that the learner "
+            "could use, with Hindi and English translations"
+        )
+    )
 
+
+# Supported roleplay characters
 ROLE_LABELS = {
     "landlord": "a landlord",
     "broker": "a property broker",
@@ -62,7 +92,9 @@ def generate_scenario_response(
     start_conversation: bool = False,
 ) -> GeminiResponse:
     """
-    Generate a Marathi roleplay response for the selected scenario and role.
+    Generate a Marathi roleplay response for the selected
+    scenario and role, including translations, corrections,
+    natural expressions and contextual suggested replies.
 
     History format:
     [
@@ -71,11 +103,13 @@ def generate_scenario_response(
     ]
     """
 
+    # Validate scenario
     scenario = SCENARIOS.get(scenario_id)
 
     if not scenario:
         raise ValueError(f"Unknown scenario: {scenario_id}")
 
+    # Validate role
     if role_id not in scenario["roles"]:
         raise ValueError(
             f"Role '{role_id}' is not available in scenario '{scenario_id}'"
@@ -86,6 +120,7 @@ def generate_scenario_response(
     if not role_label:
         raise ValueError(f"Unknown role: {role_id}")
 
+    # Build scenario-specific system prompt
     system_prompt = f"""
 {scenario["system_prompt"]}
 
@@ -99,18 +134,32 @@ IMPORTANT:
 - Stay in character throughout the conversation.
 - Do not switch to another role.
 - Speak in simple, natural conversational Marathi.
-- The learner may communicate in Hindi, Marathi, or a mixture.
+- The learner may communicate in Hindi, English, Marathi, or a mixture.
 - Understand the learner's intended meaning before correcting them.
-- If the learner speaks Hindi, help them express the same meaning in Marathi.
+- If the learner speaks Hindi or English, help them express the same meaning in Marathi.
 - If the learner attempts Marathi, correct genuine mistakes gently.
 - Keep the conversation interactive and realistic.
 - Ask one question at a time.
-- Provide the Hindi explanation of your Marathi reply.
+- Keep spoken responses short and beginner-friendly.
+- Provide accurate Hindi and English translations.
+- Provide contextual suggested replies from the learner's perspective.
 - Return only the structured response requested.
 """
 
+    # Append common learning assistance instructions
+    system_prompt += "\n\n" + LEARNING_ASSISTANCE_PROMPT
+
+    # Start a new conversation
     if start_conversation:
         opening_instruction = scenario["opening_instruction"]
+
+        system_prompt += (
+            "\n\nThis is the opening turn. "
+            "The learner has not spoken yet. "
+            "Do not invent a learner mistake. "
+            "Return empty correction and natural_phrase fields. "
+            "Still provide translations and three suggested replies."
+        )
 
         contents = [
             {
@@ -127,6 +176,7 @@ IMPORTANT:
             }
         ]
 
+    # Continue an existing conversation
     else:
         contents = [
             {
@@ -136,6 +186,8 @@ IMPORTANT:
             for message in history
         ]
 
+    # Generate conversation and learning assistance
+    # using a single Gemini API call
     response = client.models.generate_content(
         model=MODEL,
         contents=contents,
@@ -146,9 +198,11 @@ IMPORTANT:
         },
     )
 
+    # Return validated structured response
     if response.parsed:
         return response.parsed
 
+    # Fallback JSON validation
     if response.text:
         return GeminiResponse.model_validate_json(response.text)
 

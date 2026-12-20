@@ -19,6 +19,9 @@ import {
   Loader2,
   Bot,
   User,
+  Lightbulb,
+  ChevronDown,
+  ChevronUp,
 } from "lucide-react";
 
 const API =
@@ -37,11 +40,19 @@ type Scenario = {
   roles: Role[];
 };
 
+type SuggestedReply = {
+  marathi: string;
+  hindi: string;
+  english: string;
+};
+
 type Feedback = {
   marathi_response: string;
   hindi_explanation: string;
-  correction: string;
-  natural_phrase: string;
+  english_translation: string;
+  correction: string | null;
+  natural_phrase: string | null;
+  suggested_replies: SuggestedReply[];
 };
 
 type SessionResponse = {
@@ -92,6 +103,8 @@ export default function Home() {
   const [sessionId, setSessionId] = useState("");
   const [messages, setMessages] = useState<Message[]>([]);
   const [feedback, setFeedback] = useState<Feedback | null>(null);
+  const [translationLanguage, setTranslationLanguage] = useState<"hindi" | "english">("hindi");
+  const [showHints, setShowHints] = useState(false);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
   const [recording, setRecording] = useState(false);
@@ -103,7 +116,7 @@ export default function Home() {
   const streamRef = useRef<MediaStream | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioUrlRef = useRef<string | null>(null);
-  const bottomRef = useRef<HTMLDivElement | null>(null);
+  const messagesRef = useRef<HTMLDivElement | null>(null);
 
   // Load scenarios from FastAPI.
   useEffect(() => {
@@ -126,10 +139,9 @@ export default function Home() {
 
   // Scroll to the latest conversation message.
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({
-      behavior: "smooth",
-    });
-  }, [messages]);
+    const panel = messagesRef.current;
+    if (panel) panel.scrollTop = panel.scrollHeight;
+  }, [messages, busy, status]);
 
   function stopAudio() {
     audioRef.current?.pause();
@@ -201,6 +213,7 @@ export default function Home() {
 
       setSessionId(data.session_id);
       setFeedback(data.response);
+      setShowHints(false);
 
       setMessages([
         {
@@ -264,6 +277,7 @@ export default function Home() {
       ]);
 
       setFeedback(data.response);
+      setShowHints(false);
 
       setStatus("Generating Marathi voice...");
       await speak(data.response.marathi_response);
@@ -423,6 +437,7 @@ export default function Home() {
     setSessionId("");
     setMessages([]);
     setFeedback(null);
+    setShowHints(false);
     setInput("");
     setError("");
     setStatus("");
@@ -477,7 +492,7 @@ export default function Home() {
             </p>
 
             <div className="language-pill">
-              हिंदी → मराठी
+              हिंदी / English → मराठी
             </div>
           </div>
 
@@ -581,15 +596,16 @@ export default function Home() {
               </div>
 
               <a
-                className="icon-button"
+                className="download-button"
                 href={`${API}/sessions/${sessionId}/download`}
                 title="Download conversation"
               >
-                <Download size={20} />
+                <Download size={18} />
+                <span>Download Chat</span>
               </a>
             </div>
 
-            <div className="messages">
+            <div className="messages" ref={messagesRef}>
               {messages.map((message, index) => (
                 <div
                   key={index}
@@ -620,6 +636,7 @@ export default function Home() {
                           setFeedback(
                             message.feedback || null
                           );
+                          setShowHints(false);
                           void speak(message.text);
                         }}
                       >
@@ -638,7 +655,6 @@ export default function Home() {
                 </div>
               )}
 
-              <div ref={bottomRef} />
             </div>
 
             <div className="controls">
@@ -675,7 +691,7 @@ export default function Home() {
                   : "Tap to speak"}
               </strong>
 
-              <small>Speak in Hindi or Marathi</small>
+              <small>Speak in Hindi, English or Marathi</small>
 
               {speaking && (
                 <button
@@ -731,36 +747,74 @@ export default function Home() {
             {feedback && (
               <>
                 <div className="feedback-card explanation">
-                  <span>HINDI EXPLANATION</span>
-                  <p>{feedback.hindi_explanation}</p>
+                  <div className="learning-heading">
+                    <Languages size={18} />
+                    <strong>Understand the conversation</strong>
+                  </div>
+                  <div className="language-toggle" aria-label="Translation language">
+                    <button type="button" aria-pressed={translationLanguage === "hindi"}
+                      className={translationLanguage === "hindi" ? "active" : ""}
+                      onClick={() => setTranslationLanguage("hindi")}>हिंदी</button>
+                    <button type="button" aria-pressed={translationLanguage === "english"}
+                      className={translationLanguage === "english" ? "active" : ""}
+                      onClick={() => setTranslationLanguage("english")}>English</button>
+                  </div>
+                  <p>{translationLanguage === "hindi" ? feedback.hindi_explanation : feedback.english_translation}</p>
                 </div>
 
-                <div className="feedback-card correction">
-                  <span>YOUR CORRECTION</span>
-                  <p>
-                    {feedback.correction ||
-                      "No correction needed yet."}
-                  </p>
-                </div>
+                {feedback !== messages[messages.length - 1]?.feedback && (
+                  <button className="return-latest" type="button" onClick={() => {
+                    setFeedback([...messages].reverse().find(m => m.role === "model")?.feedback ?? null);
+                    setShowHints(false);
+                  }}>Return to latest coaching</button>
+                )}
 
-                <div className="feedback-card natural">
-                  <span>SPEAK LIKE A LOCAL</span>
-                  <p>{feedback.natural_phrase}</p>
-
-                  <button
-                    className="listen-button"
-                    disabled={
-                      busy || recording || speaking ||
-                      !feedback.natural_phrase
-                    }
-                    onClick={() =>
-                      void speak(feedback.natural_phrase)
-                    }
-                  >
-                    <Volume2 size={17} />
-                    Practice pronunciation
+                <div className="reply-assistance">
+                  <button type="button" className="hint-toggle" aria-expanded={showHints}
+                    onClick={() => setShowHints(previous => !previous)}>
+                    <span className="learning-heading"><Lightbulb size={19} /> Need help answering?</span>
+                    {showHints ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
                   </button>
+                  {!showHints && <p className="hint-description">Try answering yourself, or reveal suggested Marathi replies.</p>}
+                  {showHints && (
+                    <div className="suggested-replies">
+                      {(feedback.suggested_replies ?? []).map((reply, index) => (
+                        <div className="suggested-reply-card" key={index}>
+                          <div className="suggested-reply-header">
+                            <span className="reply-level">Option {index + 1}</span>
+                            <button type="button" className="hint-listen-button"
+                              disabled={busy || recording || speaking}
+                              onClick={() => void speak(reply.marathi)}
+                              aria-label={`Listen to suggested reply ${index + 1}`}>
+                              <Volume2 size={17} />
+                            </button>
+                          </div>
+                          <p className="suggested-marathi">{reply.marathi}</p>
+                          <p className="suggested-meaning">{translationLanguage === "hindi" ? reply.hindi : reply.english}</p>
+                        </div>
+                      ))}
+                      <p className="hint-description">Listen, adapt the example to your situation, then speak in your own voice.</p>
+                    </div>
+                  )}
                 </div>
+
+                {feedback.correction && (
+                  <div className="feedback-card correction">
+                    <span>YOUR CORRECTION</span>
+                    <p>{feedback.correction}</p>
+                  </div>
+                )}
+
+                {feedback.natural_phrase && (
+                  <div className="feedback-card natural">
+                    <span>SPEAK LIKE A LOCAL</span>
+                    <p>{feedback.natural_phrase}</p>
+                    <button className="listen-button" disabled={busy || recording || speaking}
+                      onClick={() => { if (feedback.natural_phrase) void speak(feedback.natural_phrase); }}>
+                      <Volume2 size={17} /> Practice pronunciation
+                    </button>
+                  </div>
+                )}
               </>
             )}
 
