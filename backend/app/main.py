@@ -13,6 +13,7 @@ from app.voice_service import (
 )
 
 from app.prompts import SCENARIOS
+from app.languages import LANGUAGES, LanguageCode
 
 from app.gemini_service import (
     generate_scenario_response,
@@ -23,7 +24,7 @@ from app.gemini_service import (
 app = FastAPI(
     title="BhashaBridge API",
     description="AI-powered Indian language learning companion",
-    version="0.3.0",
+    version="0.4.0",
 )
 
 
@@ -43,6 +44,7 @@ sessions: dict[str, dict] = {}
 
 
 class SessionCreateRequest(BaseModel):
+    language: LanguageCode = "mr"
     scenario_id: str = Field(
         description="Selected scenario ID",
         examples=["renting"],
@@ -63,10 +65,11 @@ class ChatRequest(BaseModel):
 
 
 class SessionResponse(BaseModel):
+    language: LanguageCode
     session_id: str
     scenario_id: str
     role_id: str
-    response: GeminiResponse
+    response: dict
 
 class SpeechRequest(BaseModel):
     text: str
@@ -85,6 +88,20 @@ def health_check():
 # --------------------------------------------------
 # GET ALL AVAILABLE SCENARIOS
 # --------------------------------------------------
+
+@app.get("/languages")
+def get_languages():
+    return [{"id": code, **locale} for code, locale in LANGUAGES.items()]
+
+
+def serialize_response(result: GeminiResponse, language: LanguageCode) -> dict:
+    data = result.model_dump()
+    if language == "mr":
+        data["marathi_response"] = data["target_language_response"]
+        for reply in data["suggested_replies"]:
+            reply["marathi"] = reply["text"]
+    return data
+
 
 @app.get("/scenarios")
 def get_scenarios():
@@ -113,6 +130,7 @@ def get_scenarios():
 @app.post("/sessions", response_model=SessionResponse)
 def create_session(request: SessionCreateRequest):
 
+    language = request.language
     scenario_id = request.scenario_id
     role_id = request.role_id
 
@@ -134,6 +152,7 @@ def create_session(request: SessionCreateRequest):
 
     # Store scenario, role and conversation history together.
     sessions[session_id] = {
+        "language": language,
         "scenario_id": scenario_id,
         "role_id": role_id,
         "history": [],
@@ -144,21 +163,23 @@ def create_session(request: SessionCreateRequest):
         result = generate_scenario_response(
             scenario_id=scenario_id,
             role_id=role_id,
+            language=language,
             history=[],
             start_conversation=True,
         )
 
-        # Store AI's Marathi response in conversation history.
+        # Store AI's target-language response in conversation history.
         sessions[session_id]["history"].append({
             "role": "model",
-            "text": result.marathi_response,
+            "text": result.target_language_response,
         })
 
         return SessionResponse(
             session_id=session_id,
             scenario_id=scenario_id,
             role_id=role_id,
-            response=result,
+            language=language,
+            response=serialize_response(result, language),
         )
 
     except Exception as error:
@@ -189,6 +210,7 @@ def chat(request: ChatRequest):
 
     session = sessions[request.session_id]
 
+    language = session["language"]
     scenario_id = session["scenario_id"]
     role_id = session["role_id"]
     history = session["history"]
@@ -204,20 +226,22 @@ def chat(request: ChatRequest):
         result = generate_scenario_response(
             scenario_id=scenario_id,
             role_id=role_id,
+            language=language,
             history=history,
         )
 
-        # Save AI's Marathi reply.
+        # Save AI's target-language reply.
         history.append({
             "role": "model",
-            "text": result.marathi_response,
+            "text": result.target_language_response,
         })
 
         return SessionResponse(
             session_id=request.session_id,
             scenario_id=scenario_id,
             role_id=role_id,
-            response=result,
+            language=language,
+            response=serialize_response(result, language),
         )
 
     except Exception as error:
@@ -250,6 +274,7 @@ def download_session(session_id: str):
 
     conversation = {
         "session_id": session_id,
+        "language": session["language"],
         "scenario_id": session["scenario_id"],
         "role_id": session["role_id"],
         "messages": session["history"],

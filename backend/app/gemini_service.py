@@ -7,6 +7,7 @@ from dotenv import load_dotenv
 from google import genai
 from pydantic import BaseModel, Field
 
+from app.languages import LANGUAGES, LanguageCode
 from app.prompts import SCENARIOS, LEARNING_ASSISTANCE_PROMPT
 
 
@@ -24,9 +25,15 @@ client = genai.Client(api_key=API_KEY)
 
 
 # Suggested reply schema
+class Pronunciation(BaseModel):
+    english: str = Field(description="Readable Latin-script pronunciation, not translation")
+    hindi: str = Field(description="Devanagari pronunciation, not Hindi translation")
+
+
 class SuggestedReply(BaseModel):
-    marathi: str = Field(
-        description="Suggested reply in natural Marathi"
+    pronunciation: Pronunciation
+    text: str = Field(
+        description="Suggested reply in natural target language"
     )
     hindi: str = Field(
         description="Hindi translation of the suggested reply"
@@ -38,31 +45,35 @@ class SuggestedReply(BaseModel):
 
 # Structured Gemini response schema
 class GeminiResponse(BaseModel):
-    marathi_response: str = Field(
-        description="The character's spoken reply in Marathi"
+    pronunciation: Pronunciation
+    correction_pronunciation: Optional[Pronunciation] = None
+    natural_phrase_pronunciation: Optional[Pronunciation] = None
+
+    target_language_response: str = Field(
+        description="The character's spoken reply in target language"
     )
 
     hindi_explanation: str = Field(
-        description="Hindi translation of the Marathi reply"
+        description="Hindi translation of the target language reply"
     )
 
     english_translation: str = Field(
-        description="English translation of the Marathi reply"
+        description="English translation of the target language reply"
     )
 
     correction: Optional[str] = Field(
         default=None,
-        description="Corrected Marathi version of the learner's sentence, if needed"
+        description="Corrected target language version of the learner's sentence, if needed"
     )
 
     natural_phrase: Optional[str] = Field(
         default=None,
-        description="A more natural Marathi expression, if useful"
+        description="A more natural target language expression, if useful"
     )
 
     suggested_replies: list[SuggestedReply] = Field(
         description=(
-            "Three contextual Marathi replies that the learner "
+            "Three contextual target language replies that the learner "
             "could use, with Hindi and English translations"
         )
     )
@@ -75,7 +86,7 @@ ROLE_LABELS = {
     "bus_conductor": "a bus conductor",
     "auto_driver": "an auto-rickshaw driver",
     "cab_driver": "a cab driver",
-    "local_resident": "a local Pune resident",
+    "local_resident": "a local resident",
     "grocery_shopkeeper": "a grocery shopkeeper",
     "medical_store": "a medical store staff member",
     "electronics_salesperson": "an electronics salesperson",
@@ -90,18 +101,23 @@ def generate_scenario_response(
     role_id: str,
     history: list[dict[str, str]],
     start_conversation: bool = False,
+    language: LanguageCode = "mr",
 ) -> GeminiResponse:
     """
-    Generate a Marathi roleplay response for the selected
+    Generate a target language roleplay response for the selected
     scenario and role, including translations, corrections,
     natural expressions and contextual suggested replies.
 
     History format:
     [
         {"role": "user", "text": "Learner's message"},
-        {"role": "model", "text": "AI's Marathi reply"}
+        {"role": "model", "text": "AI's target language reply"}
     ]
     """
+
+    locale = LANGUAGES[language]
+    name = locale["name"]
+    region = locale["region"]
 
     # Validate scenario
     scenario = SCENARIOS.get(scenario_id)
@@ -133,11 +149,12 @@ SCENARIO:
 IMPORTANT:
 - Stay in character throughout the conversation.
 - Do not switch to another role.
-- Speak in simple, natural conversational Marathi.
-- The learner may communicate in Hindi, English, Marathi, or a mixture.
+- Speak in simple, natural conversational {name}, using {locale["script"]} script.
+- Set the roleplay in {region}.
+- The learner may communicate in Hindi, English, {name}, or a mixture.
 - Understand the learner's intended meaning before correcting them.
-- If the learner speaks Hindi or English, help them express the same meaning in Marathi.
-- If the learner attempts Marathi, correct genuine mistakes gently.
+- If the learner speaks Hindi or English, help them express the same meaning in {name}.
+- If the learner attempts {name}, correct genuine mistakes gently.
 - Keep the conversation interactive and realistic.
 - Ask one question at a time.
 - Keep spoken responses short and beginner-friendly.
@@ -147,7 +164,7 @@ IMPORTANT:
 """
 
     # Append common learning assistance instructions
-    system_prompt += "\n\n" + LEARNING_ASSISTANCE_PROMPT
+    system_prompt += "\n\n" + LEARNING_ASSISTANCE_PROMPT.format(**locale)
 
     # Start a new conversation
     if start_conversation:
